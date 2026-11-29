@@ -1332,3 +1332,4 @@
 {"at":"2026-11-29T00:07:25.856Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"pagefields:ma-h-5576-s-3178:r2","input":3771,"output":799,"cost":0.031064}
 {"at":"2026-11-29T00:11:03.793Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":2197,"output":64,"cost":0.00025170000000000005}
 {"at":"2026-11-29T00:11:05.648Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-11-29","input":1745,"output":111,"cost":0.0046}
+{"at":"2026-11-29T04:06:21.095Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":2312,"output":47,"cost":0.00025469999999999996}
