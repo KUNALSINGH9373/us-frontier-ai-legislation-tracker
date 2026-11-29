@@ -1689,6 +1689,43 @@
     }
    ],
    "check": "Checked against the introduced bill text."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "federal",
+   "title": "Nvidia CEO Jensen Huang due before House committees and Congress this week",
+   "body": "The Washington Post reports Huang is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday. The Verge adds that Nvidia General Counsel Tim Teter will face questioning from select House committee members in a closed-door session on Wednesday.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "The Washington Post: Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
+     "u": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+    },
+    {
+     "t": "The Verge: Jensen Huang scheduled to testify before Congress this week",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ],
+   "check": "From press reports (The Washington Post, The Verge); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-11-29T22:43:30Z",
+    "run_id": "update-20261129-2243",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday.",
+     "source_url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+    },
+    {
+     "field": "body",
+     "quote": "Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+     "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ]
   }
  ]
 }

@@ -1,6 +1,17 @@
 {
  "_note": "Press-based news (news/press-news.mjs): groups already tried and the leads they used. Do not edit by hand.",
- "groups": {},
+ "groups": {
+  "4d1a124dfcd4cca5": {
+   "at": "2026-11-29",
+   "decision": "publishable",
+   "event": "Jensen Huang's scheduled congressional appearances this week, including transcribed interviews with House committees and a public hearing.",
+   "keys": [
+    "washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know",
+    "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+   ],
+   "why": null
+  }
+ },
  "used": {
   "nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html": "out_of_scope",
   "bloomberg.com/news/videos/2026-11-26/us-chip-curbs-stall-asia-data-center-financing-video": "out_of_scope",
@@ -10,6 +21,8 @@
   "bloomberg.com/news/videos/2026-11-27/blackwell-chips-found-at-alice-huang-linked-china-site-video": "out_of_scope",
   "bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang": "out_of_scope",
   "washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony": "out_of_scope",
-  "bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress": "out_of_scope"
+  "bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress": "out_of_scope",
+  "washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know": "4d1a124dfcd4cca5",
+  "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": "4d1a124dfcd4cca5"
  }
 }
