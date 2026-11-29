@@ -9,7 +9,7 @@
    "publisher": "weekly completeness check",
    "date": "2026-11-20",
    "first_seen": "2026-11-26",
-   "runs": 26,
+   "runs": 27,
    "request_flag": false,
    "from_audit": true,
    "alerted": "2026-11-26",
@@ -32,7 +32,7 @@
    "publisher": "MIT Technology Review",
    "date": "2026-11-12",
    "first_seen": "2026-11-26",
-   "runs": 25,
+   "runs": 26,
    "request_flag": false,
    "primary": false,
    "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…",
@@ -57,7 +57,7 @@
    "publisher": "The Independent",
    "date": "2026-11-27",
    "first_seen": "2026-11-28",
-   "runs": 12,
+   "runs": 13,
    "request_flag": false,
    "primary": false,
    "summary": "Republican-led hearings will only scratch the surface, Alex Woodward writes",
@@ -82,7 +82,7 @@
    "publisher": "NIST",
    "date": "2026-08-04",
    "first_seen": "2026-11-28",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -107,7 +107,7 @@
    "publisher": "NIST",
    "date": "2026-05-29",
    "first_seen": "2026-11-28",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -132,7 +132,7 @@
    "publisher": "NIST",
    "date": "2026-02-17",
    "first_seen": "2026-11-28",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -148,6 +148,56 @@
     "checked": "2026-11-28",
     "covered_by": null,
     "why": "No site items within the window, so nothing covers the AI Agent Standards Initiative."
+   }
+  },
+  "https://nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update": {
+   "key": "https://nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
+   "title": "NIST Mathematical Proof Supports Transition to a Continuous-Monitor-and-Update Security Model for AI Systems",
+   "link": "https://nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
+   "publisher": "NIST",
+   "date": "2026-06-09",
+   "first_seen": "2026-11-29",
+   "runs": 1,
+   "request_flag": false,
+   "primary": false,
+   "summary": "",
+   "from_audit": false,
+   "alerted": null,
+   "triage": {
+    "v": 3,
+    "relevant": true,
+    "reason": "NIST (federal agency) published technical work supporting a security model for AI systems; agency guidance/research on AI security, leaning relevant when unsure.",
+    "at": "2026-11-29"
+   },
+   "coverage": {
+    "checked": "2026-11-29",
+    "covered_by": null,
+    "why": "No listed item reports the NIST mathematical proof on a continuous-monitor-and-update security model; the listed items cover a NJ bill, a discussion draft, an EO publication, and an export directive."
+   }
+  },
+  "https://nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology": {
+   "key": "https://nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology",
+   "title": "NIST Allocates Over $3 Million to Small Businesses Advancing AI, Biotechnology, Semiconductors, Quantum and More",
+   "link": "https://nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology",
+   "publisher": "NIST",
+   "date": "2026-02-10",
+   "first_seen": "2026-11-29",
+   "runs": 1,
+   "request_flag": false,
+   "primary": false,
+   "summary": "",
+   "from_audit": false,
+   "alerted": null,
+   "triage": {
+    "v": 3,
+    "relevant": true,
+    "reason": "NIST agency funding award covering AI, semiconductors and other advanced tech; government action touching AI and chips, kept as a lead when unsure.",
+    "at": "2026-11-29"
+   },
+   "coverage": {
+    "checked": "2026-11-29",
+    "covered_by": null,
+    "why": "No listed item reports NIST's small business funding allocation; the items are Arizona and Nebraska state bill actions."
    }
   }
  }
