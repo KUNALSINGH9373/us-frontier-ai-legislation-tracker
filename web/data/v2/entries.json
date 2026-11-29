@@ -729,8 +729,8 @@
   "title": "H.5576 — \"An Act relative to economic development in the commonwealth\" (Senate AI language = amendment S.3178; lineage: S.37 → S.2630 → S.3178)",
   "short_name": "MA H.5576 / S.3178",
   "sponsor_text": "Sen. Barry Finegold (D); Sen. Mike Rush filed an amendment for stronger evaluations",
-  "mechanism": "The AI language is only in the Senate version (S.3178); the House version passed July 8 has no AI-safety language, only funding. A conference committee must reconcile the two. The Senate version would require a frontier AI framework; risk reports every 180 days; reports of critical safety incidents to the Attorney General within 15 days (24 hours if there is imminent risk of death); and a yearly independent third-party audit. It would also require an independent review of catastrophic risk at least every 120 days, more often than any other bill tracked here. It would protect whistleblowers: covered employees could ask a superior court for an order, and a winning employee could recover lawyers' fees and court costs. It would set up a commission on further AI rules. The Attorney General would enforce it in civil court, with penalties up to $1,000,000 for a first violation and $3,000,000 for later ones. The Senate version would add a new Chapter 93M to the General Laws, effective July 1, 2027.",
-  "thresholds": "Senate text: frontier model = foundation model trained using >10^26 integer or floating-point operations (including fine-tuning and other modifications); large frontier developer = >$500,000,000 annual gross revenues together with affiliates; catastrophic risk 50+ deaths or $1B",
+  "mechanism": "The AI language is only in the Senate version (S.3178); the House version passed July 8 has no AI-safety language, only funding. A conference committee must reconcile the two. The Senate version would require a frontier AI framework; risk reports every 180 days; reports of critical safety incidents to the Attorney General within 15 days (24 hours if there is imminent risk of death); and a yearly independent third-party audit. It would also require an independent review of catastrophic risk at least every 120 days, more often than any other bill tracked here. It would protect whistleblowers: covered employees could ask a superior court for an order, and a winning employee could recover lawyers' fees and court costs. It would set up a commission on further AI rules. The Attorney General would enforce it in civil court, with penalties up to $1,000,000 for a first violation and $3,000,000 for later ones. The Senate version would add a new Chapter 93M to the General Laws, effective July 1, 2027. Large frontier developers would also send the attorney general a summary of internal-use catastrophic risk assessments every 3 months.",
+  "thresholds": "Senate text: frontier model = foundation model trained using >10^26 integer or floating-point operations (including fine-tuning and other modifications); large frontier developer = >$500,000,000 annual gross revenues together with affiliates; catastrophic risk 50+ deaths or $1B; single-incident capability test: expert-level weapons help, cyberattack or crime without human oversight, or evading control",
   "penalties": null,
   "status_text": "The House passed the bill 148-2 on July 8, 2026. On July 24 the Senate replaced its text with S.3178 (reprinted as S.3228). The House refused to agree on July 30, and a conference committee was named that day (Senate: Finegold, Rodrigues, Durant; House: Michlewitz, Fiola, Soter). The formal session ended July 31; informal sessions can still act but cannot override a veto. As of Nov 12, 2026, the official bill history (read through LegiScan) showed no action since July 30. Not enacted. Earlier House text: the Joint Committee on Economic Development and Emerging Technologies reported H.5527 on June 22, 2026 (its redraft of the Governor's H.5386), which included a Chapter 93M \"Transparency in Frontier Artificial Intelligence Act\" (frontier model trained on more than 10^26 operations). S.3224 (Sen. Rush, filed July 23, 2026) is a floor amendment to the Senate Ways and Means text S.3178, not a separate bill; whether it was adopted could not be confirmed.",
   "signed_text": null,
@@ -854,12 +854,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-10-30T00:05:47Z",
-   "run_id": "update-20261030-0005",
+   "checked_at": "2026-11-29T00:05:51Z",
+   "run_id": "update-20261129-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-12",
-  "last_changed": "2026-10-31",
+  "last_checked": "2026-11-29",
+  "last_changed": "2026-11-29",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-5576-an-act-relative-to-economic-development-in-the-commonwealth-sen",
    "section_name": "Pending, stalled and failed state bills"
@@ -961,12 +961,27 @@
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "In a civil action brought pursuant to this section, a covered employee may petition",
+    "quote": "A large frontier developer shall transmit to the attorney general a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every 3 months",
     "source_url": "https://malegislature.gov/Bills/194/S3228"
    },
    {
-    "field": "mechanism",
-    "quote": "The court may award reasonable attorney’s fees and court costs to a plaintiff who",
+    "field": "thresholds",
+    "quote": "a single incident involving a frontier model that: (i) provides",
+    "source_url": "https://malegislature.gov/Bills/194/S3228"
+   },
+   {
+    "field": "thresholds",
+    "quote": "expert-level assistance in the creation or release of a chemical, biological, radiological or nuclear weapon",
+    "source_url": "https://malegislature.gov/Bills/194/S3228"
+   },
+   {
+    "field": "thresholds",
+    "quote": "conduct with no meaningful human oversight, intervention or",
+    "source_url": "https://malegislature.gov/Bills/194/S3228"
+   },
+   {
+    "field": "thresholds",
+    "quote": "evades the control of its frontier developer or user",
     "source_url": "https://malegislature.gov/Bills/194/S3228"
    }
   ],
@@ -981,22 +996,21 @@
     ]
    }
   },
-  "summary_line": "The Senate version would require large frontier AI developers to publish safety frameworks, report incidents and get audits; the House version has no AI language.",
-  "thirty_seconds": {
-   "a": "Frontier AI developers training models with more than 10^26 operations; \"large\" developers have over $500,000,000 in annual gross revenues with affiliates.",
-   "b": "Senate version only: publish a safety framework and risk reports every 180 days, report critical incidents to the Attorney General within 15 days, and get a yearly independent audit.",
-   "c": "The Attorney General can bring a civil action for up to $1,000,000 for a first violation and $3,000,000 for later ones."
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-11-29T00:05:51Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "9b6186c4fcefe1deef003af8dee24f2f3da8de2e88e6b85f58d28fa573ac0e2a"
   },
+  "summary_line": "Would require large frontier AI developers to publish safety frameworks, report critical incidents and get yearly independent audits, with Attorney General enforcement.",
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "c2e03e54e490a72aa01651aae09d5bb54fa95d4640f2ca99f8f7bb5af9eedfbb"
-  },
-  "display_name": "Massachusetts frontier AI bill (economic development bill)"
+  "thirty_seconds": {
+   "a": "Frontier AI developers, with extra duties for large ones earning over $500,000,000 a year; only the Senate version (S.3178) has this AI language.",
+   "b": "Would require a published frontier AI framework, risk reports every 180 days, incident reports to the Attorney General within 15 days, and a yearly independent audit.",
+   "c": "The Attorney General could sue in civil court, seeking penalties up to $1,000,000 for a first violation and $3,000,000 for later ones."
+  }
  },
  {
   "id": 5,

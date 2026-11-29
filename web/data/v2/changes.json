@@ -1398,6 +1398,28 @@
    "run_id": "update-20261128-0005",
    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3506&GAID=18&DocTypeID=HB&LegId=162191&SessionID=114",
    "tier": "C"
+  },
+  {
+   "entry_key": "ma-h-5576-s-3178",
+   "field": "mechanism",
+   "old": "The AI language is only in the Senate version (S.3178); the House version passed July 8 has no AI-safety language, only funding. A conference committee must reconcile the two. The Senate version would require a frontier AI framework; risk reports every 180 days; reports of critical safety incidents to the Attorney General within 15 days (24 hours if there is imminent risk of death); and a yearly independent third-party audit. It would also require an independent review of catastrophic risk at least every 120 days, more often than any other bill tracked here. It would protect whistleblowers: covered employees could ask a superior court for an order, and a winning employee could recover lawyers' fees and court costs. It would set up a commission on further AI rules. The Attorney General would enforce it in civil court, with penalties up to $1,000,000 for a first violation and $3,000,000 for later ones. The Senate version would add a new Chapter 93M to the General Laws, effective July 1, 2027.",
+   "new": "The AI language is only in the Senate version (S.3178); the House version passed July 8 has no AI-safety language, only funding. A conference committee must reconcile the two. The Senate version would require a frontier AI framework; risk reports every 180 days; reports of critical safety incidents to the Attorney General within 15 days (24 hours if there is imminent risk of death); and a yearly independent third-party audit. It would also require an independent review of catastrophic risk at least every 120 days, more often than any other bill tracked here. It would protect whistleblowers: covered employees could ask a superior court for an order, and a winning employee could recover lawyers' fees and court costs. It would set up a commission on further AI rules. The Attorney General would enforce it in civil court, with penalties up to $1,000,000 for a first violation and $3,000,000 for later ones. The Senate version would add a new Chapter 93M to the General Laws, effective July 1, 2027. Large frontier developers would also send the attorney general a summary of internal-use catastrophic risk assessments every 3 months.",
+   "date": "2026-11-29",
+   "run_id": "update-20261129-0005",
+   "source_url": "https://malegislature.gov/Bills/194/S3228",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits the Senate text's requirement that large frontier developers send the attorney general summaries of internal-use catastrophic risk assessments every 3 months. Quote: \"A large frontier developer shall transmit to the attorney general a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every 3 months\""
+  },
+  {
+   "entry_key": "ma-h-5576-s-3178",
+   "field": "thresholds",
+   "old": "Senate text: frontier model = foundation model trained using >10^26 integer or floating-point operations (including fine-tuning and other modifications); large frontier developer = >$500,000,000 annual gross revenues together with affiliates; catastrophic risk 50+ deaths or $1B",
+   "new": "Senate text: frontier model = foundation model trained using >10^26 integer or floating-point operations (including fine-tuning and other modifications); large frontier developer = >$500,000,000 annual gross revenues together with affiliates; catastrophic risk 50+ deaths or $1B; single-incident capability test: expert-level weapons help, cyberattack or crime without human oversight, or evading control",
+   "date": "2026-11-29",
+   "run_id": "update-20261129-0005",
+   "source_url": "https://malegislature.gov/Bills/194/S3228",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits the capability definition of catastrophic risk, which requires a single incident involving a frontier model with one of the listed capabilities. Quote: \"a single incident involving a frontier model that: (i) provides\""
   }
  ]
 }
