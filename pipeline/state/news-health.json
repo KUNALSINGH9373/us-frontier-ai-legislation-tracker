@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T08:05:52.930Z",
+ "updated_at": "2026-11-30T08:37:58.480Z",
  "sources": {
   "congress_gov": {
-   "last_run": "2026-11-30T08:05:52.930Z",
-   "last_fetch": "2026-11-30T08:05:52.930Z",
-   "last_ok": "2026-11-30T08:05:52.930Z",
+   "last_run": "2026-11-30T08:37:58.480Z",
+   "last_fetch": "2026-11-30T08:37:58.480Z",
+   "last_ok": "2026-11-30T08:37:58.480Z",
    "ok": true,
    "newest": "2026-11-20",
    "run_newest": null,
@@ -31,9 +31,9 @@
    "future_items": []
   },
   "legiscan": {
-   "last_run": "2026-11-30T08:05:52.930Z",
-   "last_fetch": "2026-11-30T08:05:52.930Z",
-   "last_ok": "2026-11-30T08:05:52.930Z",
+   "last_run": "2026-11-30T08:37:58.480Z",
+   "last_fetch": "2026-11-30T08:37:58.480Z",
+   "last_ok": "2026-11-30T08:37:58.480Z",
    "ok": true,
    "newest": "2026-11-23",
    "run_newest": null,
@@ -60,9 +60,9 @@
    "future_items": []
   },
   "courtlistener": {
-   "last_run": "2026-11-30T08:05:52.930Z",
-   "last_fetch": "2026-11-30T08:05:52.930Z",
-   "last_ok": "2026-11-30T08:05:52.930Z",
+   "last_run": "2026-11-30T08:37:58.480Z",
+   "last_fetch": "2026-11-30T08:37:58.480Z",
+   "last_ok": "2026-11-30T08:37:58.480Z",
    "ok": true,
    "newest": "2026-11-06",
    "run_newest": null,
@@ -115,7 +115,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "whitehouse": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -144,7 +145,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "govinfo": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -173,7 +175,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "regulations_gov": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -202,7 +205,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "congress_extra": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -231,7 +235,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "nist": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -260,7 +265,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "cbo": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -289,7 +295,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "ca_ag": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -318,7 +325,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "nysenate": {
    "last_run": "2026-11-30T08:05:52.930Z",
@@ -347,7 +355,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "openstates": {
    "last_run": "2026-11-30T00:05:55.894Z",
@@ -381,7 +390,7 @@
    ],
    "consecutive_failures": 2,
    "future_items": [],
-   "last_skipped": "2026-11-30T08:05:52.930Z"
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "nj_ag": {
    "last_run": "2026-11-29T12:05:51.292Z",
@@ -401,7 +410,7 @@
    "errors": [],
    "consecutive_failures": 0,
    "future_items": [],
-   "last_skipped": "2026-11-30T08:05:52.930Z"
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   },
   "wa_ag": {
    "last_run": "2026-11-29T12:05:51.292Z",
@@ -421,7 +430,7 @@
    "errors": [],
    "consecutive_failures": 0,
    "future_items": [],
-   "last_skipped": "2026-11-30T08:05:52.930Z"
+   "last_skipped": "2026-11-30T08:37:58.480Z"
   }
  }
 }
