@@ -3610,7 +3610,7 @@
   "title": "H.B. 2800 — Artificial Intelligence Risk Prevention Act",
   "short_name": "PA H.B. 2800 AI Risk Prevention Act",
   "sponsor_text": "Rep. Melissa Shusterman (D) and 14 Democratic co-sponsors",
-  "mechanism": "A stand-alone act on the California SB 53 pattern, with registration added (printer's number 3904, 26 pages). Large frontier developers would file a registration form and ownership disclosure with the Pennsylvania Emergency Management Agency (PEMA) and pay a yearly fee. They would publish and follow a frontier AI framework, review it at least yearly, and re-publish it within 30 days of a material change. Developers would publish transparency reports before deployment, and large ones would get a yearly third-party audit of compliance, with limits to keep auditors independent. Critical safety incidents would be reported to PEMA and the Attorney General within 72 hours, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury. Whistleblower protections keep the state Whistleblower Law in place. PEMA and the Attorney General would enforce it: civil penalties up to $1,000,000 for a first violation and $3,000,000 for a later one, PEMA penalties up to $1,000 a day after notice and a hearing, and court orders.",
+  "mechanism": "A stand-alone act on the California SB 53 pattern, with registration added (printer's number 3904, 26 pages). Large frontier developers would file a registration form and ownership disclosure with the Pennsylvania Emergency Management Agency (PEMA) and pay a yearly fee. They would publish and follow a frontier AI framework, review it at least yearly, and re-publish it within 30 days of a material change. Developers would publish transparency reports before deployment, and large ones would get a yearly third-party audit of compliance, with limits to keep auditors independent. Critical safety incidents would be reported to PEMA and the Attorney General within 72 hours, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury. Whistleblower protections keep the state Whistleblower Law in place. PEMA and the Attorney General would enforce it: civil penalties up to $1,000,000 for a first violation and $3,000,000 for a later one, PEMA penalties up to $1,000 a day after notice and a hearing, and court orders. Private right of action precluded.",
   "thresholds": "Frontier model = trained on more than 10^26 operations, counting the original run and later fine-tuning and reinforcement learning; large frontier developer = more than $500,000,000 annual gross revenue with affiliates; catastrophic risk = death or serious injury to more than 50 people or more than $1,000,000,000 in property damage from a single incident",
   "penalties": null,
   "status_text": "Introduced Sept 22, 2026 and referred to the House Communications & Technology Committee Sept 23, 2026. Update (checked Nov 12, 2026): the official bill page lists a committee public hearing on HB 2800 and HB 2829 (\"Mitigating Risks from Frontier AI Models\") for Oct 19, 2026; no committee vote or other action is recorded after Sept 23, 2026.",
@@ -3675,12 +3675,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-01T08:05:43Z",
-   "run_id": "update-20261101-0805",
+   "checked_at": "2026-11-30T00:05:55Z",
+   "run_id": "update-20261130-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-12",
-  "last_changed": "2026-11-01",
+  "last_checked": "2026-11-30",
+  "last_changed": "2026-11-30",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-b-2800-artificial-intelligence-risk-prevention-act-u",
    "section_name": "Pending, stalled and failed state bills"
@@ -3785,7 +3785,7 @@
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "perform an independent audit of compliance with the requirements of this act",
+    "quote": "Nothing in this act shall be construed to establish a private right of action",
     "source_url": "https://www.palegis.us/legislation/bills/2025/hb2800"
    }
   ],
@@ -3797,20 +3797,15 @@
     ]
    }
   },
-  "summary_line": "Would require large frontier AI developers to register, publish safety frameworks, undergo annual audits, and report critical safety incidents, with civil penalties for violations.",
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-11-30T00:05:55Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "1bd1258226a4d1e8803a2d95edea5a7128c42101b44edf49cb8651dc801c90a8"
+  },
+  "summary_line": "Would require large frontier AI developers to register, publish safety frameworks, report critical incidents, and get yearly third-party audits.",
   "key_facts": {
    "enforced_by": "Pennsylvania Emergency Management Agency, Attorney General"
-  },
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "f3f4ad1dd1086646b948f3be0531dc0e8c425d698df0ef116c15a9ae438ce5fb"
-  },
-  "thirty_seconds": {
-   "a": "Frontier AI developers training models with more than 10^26 operations; large ones (more than $500,000,000 in annual gross revenue) have added duties.",
-   "b": "Large developers would register with the state, publish a safety framework and get a yearly audit; all would report critical safety incidents within 72 hours (24 hours if imminent risk).",
-   "c": "The Attorney General could seek up to $1,000,000 for a first violation and $3,000,000 for later ones; the emergency agency could fine $1,000 a day."
   }
  },
  {
@@ -4319,7 +4314,7 @@
   "title": "H.B. 628 — License AI risk mitigation organizations",
   "short_name": "OH HB 628",
   "sponsor_text": "Rep. Ty Mathews (R)",
-  "mechanism": "Would create a voluntary license for independent verification organizations (IVOs), issued by the Attorney General. Each IVO would propose which specific risks it will verify. No developer would have to seek verification, but a model verified by a licensed IVO would get a rebuttable presumption against liability in personal-injury and property-damage suits. The presumption could be overcome by clear and convincing evidence of misconduct or misrepresentation by the defendant.",
+  "mechanism": "Would create a voluntary license for independent verification organizations (IVOs), issued by the Attorney General. Each IVO would propose which specific risks it will verify. No developer would have to seek verification, but a model verified by a licensed IVO would get a rebuttable presumption against liability in personal-injury and property-damage suits. The presumption could be overcome by clear and convincing evidence of misconduct or misrepresentation by the defendant. Requires verification at injury time, for a licensed risk and segment. Rebuttal also needs proximate cause of injuries.",
   "thresholds": null,
   "penalties": null,
   "status_text": "Status: Introduced Dec 11, 2025; referred to House Technology & Innovation Feb 4, 2026; hearings Mar 3, Mar 11 and Mar 17, 2026; no vote",
@@ -4402,12 +4397,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-10-31T00:05:56Z",
-   "run_id": "update-20261031-0005",
+   "checked_at": "2026-11-30T00:05:55Z",
+   "run_id": "update-20261130-0005",
    "rounds": 1
   },
-  "last_checked": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "last_checked": "2026-11-30",
+  "last_changed": "2026-11-30",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-b-628-license-ai-risk-mitigation-organizations",
    "section_name": "State IVO / AI-auditor licensing measures"
@@ -4415,12 +4410,17 @@
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "Nothing in this chapter requires an artificial intelligence model or artificial intelligence application to seek verification",
+    "quote": "verified by a licensed independent verification organization at the time of the plaintiff's alleged injuries",
     "source_url": "https://www.legislature.ohio.gov/legislation/136/hb628"
    },
    {
     "field": "mechanism",
-    "quote": "The presumption against liability described in division (A) of this section may be rebutted upon showing, by clear and convincing evidence, both of the following",
+    "quote": "The plaintiff's alleged injury arose from a risk that",
+    "source_url": "https://www.legislature.ohio.gov/legislation/136/hb628"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The conduct described in division (B)(1) of this section was a proximate cause of the plaintiff's alleged injuries",
     "source_url": "https://www.legislature.ohio.gov/legislation/136/hb628"
    }
   ],
@@ -4432,20 +4432,20 @@
     ]
    }
   },
-  "summary_line": "Would let the Attorney General license independent verification organizations and give models they verify a rebuttable presumption against liability in injury and property suits.",
-  "thirty_seconds": {
-   "a": "Independent verification organizations (IVOs) that choose to get a license from the Attorney General, and AI developers who choose to have their models verified.",
-   "b": "Nothing requires a developer to seek verification. A licensed IVO proposes which specific risks it will verify.",
-   "c": "No penalties. Models verified by a licensed IVO would get a rebuttable presumption against liability in injury and property-damage suits."
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-11-30T00:05:55Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "ae9e3fca95e4bdc369acfd389e94f57842f452267ae0fda55f73ba8727be2a45"
   },
+  "summary_line": "Would create a voluntary Attorney General license for independent verification organizations, giving verified AI models a rebuttable presumption against liability.",
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "79e32f08869697014569d555cbbb33038d3c964d6c04418cad5a90a650f7a48e"
+  "thirty_seconds": {
+   "a": "Independent verification organizations (IVOs) that get a license from the Attorney General; developers may choose to have models verified, but none must.",
+   "b": "Each IVO would propose which specific risks it will verify. No developer would have to seek verification.",
+   "c": "A model verified at injury time by a licensed IVO, for a licensed risk and segment, would get a presumption against liability in personal-injury and property-damage suits. Overcoming it needs clear and convincing evidence of the defendant's misconduct or misrepresentation, plus proximate cause of the injuries."
   }
  },
  {

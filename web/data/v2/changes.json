@@ -1420,6 +1420,28 @@
    "source_url": "https://malegislature.gov/Bills/194/S3228",
    "tier": "C",
    "note": "self-correction (omission): The entry omits the capability definition of catastrophic risk, which requires a single incident involving a frontier model with one of the listed capabilities. Quote: \"a single incident involving a frontier model that: (i) provides\""
+  },
+  {
+   "entry_key": "oh-hb-628",
+   "field": "mechanism",
+   "old": "Would create a voluntary license for independent verification organizations (IVOs), issued by the Attorney General. Each IVO would propose which specific risks it will verify. No developer would have to seek verification, but a model verified by a licensed IVO would get a rebuttable presumption against liability in personal-injury and property-damage suits. The presumption could be overcome by clear and convincing evidence of misconduct or misrepresentation by the defendant.",
+   "new": "Would create a voluntary license for independent verification organizations (IVOs), issued by the Attorney General. Each IVO would propose which specific risks it will verify. No developer would have to seek verification, but a model verified by a licensed IVO would get a rebuttable presumption against liability in personal-injury and property-damage suits. The presumption could be overcome by clear and convincing evidence of misconduct or misrepresentation by the defendant. Requires verification at injury time, for a licensed risk and segment. Rebuttal also needs proximate cause of injuries.",
+   "date": "2026-11-30",
+   "run_id": "update-20261130-0005",
+   "source_url": "https://www.legislature.ohio.gov/legislation/136/hb628",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits the conditions for the presumption (verification at the time of injury, a licensed risk, and any licensed market segment) and the proximate-cause requirement for rebuttal, all stated in Sec. 3755.11. Quote: \"verified by a licensed independent verification organization at the time of the plaintiff's alleged injuries\""
+  },
+  {
+   "entry_key": "pa-h-b-2800-ai-risk-prevention-act",
+   "field": "mechanism",
+   "old": "A stand-alone act on the California SB 53 pattern, with registration added (printer's number 3904, 26 pages). Large frontier developers would file a registration form and ownership disclosure with the Pennsylvania Emergency Management Agency (PEMA) and pay a yearly fee. They would publish and follow a frontier AI framework, review it at least yearly, and re-publish it within 30 days of a material change. Developers would publish transparency reports before deployment, and large ones would get a yearly third-party audit of compliance, with limits to keep auditors independent. Critical safety incidents would be reported to PEMA and the Attorney General within 72 hours, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury. Whistleblower protections keep the state Whistleblower Law in place. PEMA and the Attorney General would enforce it: civil penalties up to $1,000,000 for a first violation and $3,000,000 for a later one, PEMA penalties up to $1,000 a day after notice and a hearing, and court orders.",
+   "new": "A stand-alone act on the California SB 53 pattern, with registration added (printer's number 3904, 26 pages). Large frontier developers would file a registration form and ownership disclosure with the Pennsylvania Emergency Management Agency (PEMA) and pay a yearly fee. They would publish and follow a frontier AI framework, review it at least yearly, and re-publish it within 30 days of a material change. Developers would publish transparency reports before deployment, and large ones would get a yearly third-party audit of compliance, with limits to keep auditors independent. Critical safety incidents would be reported to PEMA and the Attorney General within 72 hours, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury. Whistleblower protections keep the state Whistleblower Law in place. PEMA and the Attorney General would enforce it: civil penalties up to $1,000,000 for a first violation and $3,000,000 for a later one, PEMA penalties up to $1,000 a day after notice and a hearing, and court orders. Private right of action precluded.",
+   "date": "2026-11-30",
+   "run_id": "update-20261130-0005",
+   "source_url": "https://www.palegis.us/legislation/bills/2025/hb2800",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits that the act precludes a private right of action, which SOURCE states in Section 1304(e); a reader needs this to know only the agency and Attorney General can enforce it. Quote: \"Nothing in this act shall be construed to establish a private right of action\""
   }
  ]
 }
