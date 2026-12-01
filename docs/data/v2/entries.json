@@ -16813,5 +16813,1904 @@
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "42380f10440a3f9e3a24fd62bad283463160dac175474f10447e5222a2a9293c"
   }
+ },
+ {
+  "id": 117,
+  "key": "h-r-11069-secure-it-act",
+  "section": "F",
+  "type": "bill",
+  "level": "federal",
+  "jurisdiction": "Federal",
+  "state": null,
+  "status": "pending",
+  "title": "H.R. 11069 — SECURE IT Act",
+  "short_name": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Tech",
+  "sponsor_text": "Rep. Andrew Ogles (R-TN)",
+  "mechanism": "The Director may not presume that any such entity has access to, control over, or responsibility for all systems, data, or activities within a facility or service.; The bill says 'The Directory' may not disseminate customer system information derived from security testing if it identifies or could identify the customer, except with the customer's consent or as required by law.; The Director may use existing processes for identifying significant systems and assets as appropriate, but may not establish under this section any regulatory designation, public ranking, or mandatory inventory of sector entities or their systems and assets.; Cryptographic upgrade activities must account for product support periods, supplier readiness, and availability risks, and may not establish a mandatory migration schedule or a separate cryptographic standard.; Assistance and guidance under this section may not presume that using multiple providers, relocating workloads, or replacing an integrated platform is necessary or feasible in every case.; Non-Federal entities' participation is voluntary; the Director may not condition assistance on unrelated information, treat non-participation as evidence of deficient security or noncompliance, or require or request AI model weights, model parameters, or proprietary source code.; In providing a briefing, the Director may not disclose actionable exploitation details or unmitigated security vulnerabilities in any unclassified session.; The Department must be the Sector Risk Management Agency for the information technology sector, in accordance with its designation under National Security Memorandum-22.; The Secretary, acting through the Director, must carry out the Department's responsibilities as Sector Risk Management Agency for the information technology sector, including those in section 2218 and this section.; The Director must, within 90 days after enactment of this section, designate a senior official of the Agency to oversee implementation and serve as the Department's principal point of contact for the sector.; The Director must assign personnel who have, or have access to, sector expertise, including in data centers, cloud computing, supply chains, artificial intelligence, quantum computing, cybersecurity, security testing, and physical security.; In engagement, assessments and assistance, the Director must account for the operational control, access, and security responsibilities of facility owners, suppliers, cloud and managed service providers, software and AI developers and deployers, security testers, and customers.; The Director must address the sector's dependence on other critical infrastructure sectors, and their dependence on it, through the coordination under section 2218(b).; The Director must serve as the Department's day-to-day interface for sector security and resilience activities and as chair of the Federal Government coordinating council for the sector.; The Director must offer sector entities, on a voluntary basis and with priority to those with limited resources, vulnerability and physical security assessments, architecture reviews, security control evaluations, and other technical assistance.; The Director must facilitate timely sharing of cyber threat indicators, defensive measures, and threat information among the Agency, sector entities, and the Homeland Security Enterprise.; The Director must, in consultation with sector entities, identify their threat information needs and provide responsive threat information with practical mitigations, at the lowest classification level consistent with protecting sources and methods.; The Director must make available and routinely review the security clearance application process for appropriate sector representatives, and facilitate access to classified threat briefings by appropriately cleared representatives.; The Director must support incident management, restoration, and asset response activities affecting the sector and coordinate with affected entities and their customers, without displacing their operational control over their own systems and assets.; The Director must conduct, or facilitate sector entities' participation in, voluntary exercises on disruption and recovery of products, services, and providers that multiple sectors depend on, and use the lessons learned.; The Director must support resilience, continuity and recovery planning, including by promoting voluntary preparedness standards, that accounts for dependencies among facilities, services, and providers.; The Director must collaborate with sector entities to prioritize limited resources toward the risks with the greatest potential consequences to the sector and to the critical infrastructure sectors that depend on it.; The Director must promote sector entities' use of existing voluntary consensus standards, security practices, and guidance, and work to reduce duplicative or conflicting security recommendations.; The Director must coordinate, as appropriate, with SLTT entities and emergency response providers on emergency preparedness, physical security, incident response, and recovery affecting sector systems in their jurisdictions.; The Director must collaborate with the Information Technology Sector Coordinating Council, as the Department's private sector counterpart, in identifying priorities and developing, implementing, and evaluating activities under this section.; The Director must seek input, as relevant to each activity, from sector entities of different sizes and capabilities, including small and midsize entities, data center operators, AI and quantum developers, open source maintainers, security testers, and researchers.; The Secretary and the Director must, to the maximum extent practicable, carry out this section through existing partnerships, government coordinating councils, and advisory mechanisms.; The bill says the Federal Government coordinating council chair for the sector must be composed of representatives of executive agencies with sector security responsibilities, and may include representatives of SLTT entities.; The Director must, to the maximum extent practicable, share information with sector entities, let them help shape and review plans and voluntary guidance, provide a point of contact, reduce duplicate requests during incidents, and account for their resources and capabilities.; The Director must maintain a capability, using existing systems and to the maximum extent practicable, for participating sector entities to exchange threat information with Agency analysts; it may not require a particular platform or continuous access to participants' systems.; The Director must facilitate existing channels for voluntary sharing of incident and vulnerability information, tell sharing entities how it is protected, and, to the extent practicable, give them analysis and feedback.; The Director must, in consultation with NIST's Director and in collaboration with developers, providers and researchers, improve the Agency's coordinated vulnerability disclosure processes and develop a secure mechanism for sharing vulnerability information among trusted partners before disclosure.; The improvements and mechanism must account for mechanisms to protect good-faith security researchers and independent AI safety evaluators doing testing under established voluntary disclosure policies from civil or criminal liability.; The Director must, within 18 months after enactment of this section and in collaboration with the Information Technology Sector Coordinating Council, develop a sector risk assessment and a sector risk management plan informed by it.; The Director must review and update the assessment and plan at least once every two years after they are first developed.; The Director must provide targeted updates between reviews when a material change in risk warrants one.; Each assessment must identify and prioritize the most significant risks to the sector's security or resilience, based on threats and hazards, vulnerabilities, likelihood and consequences of disruption or compromise, and existing mitigations.; In each assessment the Director must use relevant lawfully available information, without requiring any entity to prepare a separate assessment or submit information under this section.; Each assessment must consider, to the extent relevant, cybersecurity risks to AI systems, including unauthorized access to model weights and actions by such systems beyond their authorized access or intended operational boundaries.; Each assessment must consider, to the extent relevant, the use of AI by threat actors to find and exploit vulnerabilities at scale, to inform defensive uses of AI and improve detection, mitigation, and recovery.; Each assessment must consider, to the extent relevant, insider threats, including deceptive hiring practices by people acting for covered foreign adversaries and insider threats posed by AI agents.; Each plan must include activities to address risks to data centers, AI compute infrastructure, AI systems, supply chains, internet infrastructure, or quantum computing, as warranted by the most recent assessment.; Each plan must include the Department's prioritized activities to address the most significant risks, the responsible officials, milestones, and the personnel and resources available or needed.; The Director must align each assessment and plan with national critical infrastructure risk management planning, including planning under National Security Memorandum-22 or any successor document.; The Director may make a one-time adjustment of not more than six months to the update schedule, to align with a national planning cycle, after giving the appropriate congressional committees a notice explaining it.; The Director must use each assessment and plan to prioritize voluntary assistance based on potential consequences, dependencies, existing mitigations, or need for Federal support, including among entities with limited resources.; The Director must, based on the latest assessment and plan and in consultation with data center and AI compute operators, develop, adapt, or make available voluntary guidance on physical and cyber security risks across the life of such facilities.; The voluntary data center and AI compute guidance must include the protection of model weights and other sensitive data against unauthorized access, theft, or exfiltration.; The Director must provide threat briefings, including classified briefings for appropriately cleared personnel, to owners and operators of data centers and AI compute infrastructure on cybersecurity and physical threats.; The Director must facilitate access by eligible data center and AI compute operators to relevant voluntary Agency programs, such as CyberSentry, consistent with each program's eligibility, consent, and resource limits.; The Director must, with NIST's Director and AI developers and deployers, develop or make available voluntary guidance on cybersecurity risks to AI systems: model weights, supply integrity, access controls, detecting and containing systems that exceed authorized access, and mechanisms to halt AI used for security testing.; The Director must support voluntary collaboration among sector entities on supply chain compromise risk through existing partnerships, addressing component integrity and provenance, foreign adversary control, limited alternatives, and mitigation costs.; The Director must facilitate access to existing standards and guidance, and offer voluntary assistance, on cryptographic dependencies, migration, and upgrades to quantum-resistant algorithms.; The Director must account for differences in entities' size, capabilities, environments, and resources, supplier and customer responsibilities, and the need to validate changes and avoid unnecessary interruption of essential services.; Any access to or monitoring of a non-Federal entity's information system to provide assistance requires the entity's express consent and a written agreement on scope, purposes, information handling, and how access ends.; The Director must maintain procedures that limit collection and use of information, protect sensitive information including AI model weights and evaluation data, apply access controls and retention limits, and disseminate analysis without identifying the submitting entity.; The Director must carry out this section in consultation with the senior official appointed under section 222 and the Department's Officer for Civil Rights and Civil Liberties.; The Director must, within 180 days after enactment of this section, brief the appropriate congressional committees on the designated official, the partnerships, and the milestones and resources needed to implement this section.; The Director must submit each assessment and plan to the appropriate congressional committees within 30 days after completing or updating it, in unclassified form to the extent practicable, with a classified annex allowed.; The Director must publish a summary of each plan and update, and make additional actionable information available to sector entities consistent with applicable protections; a summary may not disclose vulnerabilities, sensitive dependencies, or any entity's confidential information.; The Director must brief the appropriate congressional committees on sector cybersecurity and physical threats and Department activities, starting within 30 days after the first briefing and at least once every 90 days after that.; At least once each year, a quarterly briefing must include any recommendation of the Director for legislative or administrative action to improve the security or resilience of the sector.; The Secretary must include in the Department's budget justification materials for each fiscal year the amounts and full-time equivalent positions requested to carry out this section.; In providing a briefing to the appropriate congressional committees, the Director must protect the identity and confidential information of any sector entity that voluntarily shared information under this section, unless the entity expressly consents to disclosure.; In providing a briefing, the Director must give any named or identifiable sector entity a reasonable opportunity to verify the technical accuracy of information on its products or services before the briefing.; In each briefing, the Director must describe each significant incident, ransomware attack, or supply chain compromise without identifying an affected entity whose involvement has not been publicly disclosed, unless an appropriate congressional committee requests identification.",
+  "thresholds": "The sector functions the Director must address include the design, development, or provision of hardware, firmware, or software used to create, process, store, secure, or exchange data through information systems.; The sector functions the Director must address include operating data centers and AI compute infrastructure that provide computing, storage, or data processing capacity.; The sector functions the Director must address include products or services provided by cloud service providers or managed service providers.; The sector functions the Director must address include the development, provision, or security of AI models and AI systems, and the software and services that support them.; The sector functions the Director must address include developing, providing, or operating quantum computing systems or services or other emerging computing technologies.; The sector functions the Director must address include identity management, authentication, cryptographic key management, digital certificate services, and other services that establish or verify trust.; The sector functions the Director must address include cybersecurity products or services, including security testing, whether performed by individuals or AI systems.; The sector functions the Director must address include software development, maintenance, or distribution, including open-source software, repositories, build systems, and update mechanisms.; The sector functions the Director must address include domain name resolution and other internet infrastructure services, to the extent they are specific functions of the information technology sector.; The sector functions the Director must address include other functions the Director, in collaboration with the Information Technology Sector Coordinating Council, identifies as critical functions of the sector.; An information technology sector entity is an owner or operator of systems or assets within the information technology sector, or a provider of products, services, or functions described in subsection (b)(1).; The information technology sector is the sector identified as such in National Security Memorandum-22, issued April 30, 2024, or any successor document, and includes the systems, assets, key resources, and functions described in subsection (b).; An artificial intelligence system is artificial intelligence, or a system, software, hardware, model, tool, or other utility that operates in whole or in part through the utilization of artificial intelligence.; An AI agent is a software system that uses AI to plan or sequence actions toward an assigned objective, has been granted access or permissions to act within or through an information system, and can act without human approval of each action.; Model weights are the numerical parameters of an AI model, including biases and other learned parameters, derived through training that, with the model's architecture, are sufficient to enable it to function.; AI compute infrastructure means specialized computing hardware and its associated networking, storage, power, cooling, and control systems that are used at scale to train, evaluate, or operate AI models.; A data center is a facility or group of facilities, or part of one, primarily used to house and operate information systems providing computing, storage, or data processing, with supporting systems the owner or operator controls.. Excludes: Nothing in section 2218A applies to a national security system.; An AI agent does not include software that runs only predetermined instructions, or an AI system that only produces content, recommendations, or analysis for human review and cannot itself act within or through an information system.; A data center does not include a communications network, electric utility system, or other infrastructure solely because it serves the facility.; The Director must apply the listed functions without regard to any particular technology or deployment model, and may not treat an entity as part of the sector solely because it uses an information system or AI.",
+  "penalties": null,
+  "status_text": "Introduced / status: Nov 18, 2026; Referred to the House Committee on Homeland Security (Nov 18, 2026)",
+  "signed_text": null,
+  "effective_text": "Not stated in the bill for the Act as a whole; the Director must designate a senior official within 90 days and develop the assessment and plan within 18 months after enactment of the section",
+  "events": [
+   {
+    "date": "2026-11-18",
+    "precision": "day",
+    "type": "Introduced / published",
+    "text": "H.R. 11069 introduced",
+    "inferred_year": false,
+    "scheduled": false
+   }
+  ],
+  "sources": [
+   {
+    "label": "Congress.gov record: SECURE IT Act",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11069",
+    "kind": "primary",
+    "retrieved_at": "2026-12-01T20:06:26Z"
+   }
+  ],
+  "confidence": {
+   "level": "HIGH",
+   "basis": "primary_record"
+  },
+  "tags": {
+   "found_via": "api",
+   "updated_after_verification": true
+  },
+  "evidence": [
+   {
+    "field": "thresholds",
+    "quote": "The design, development, or provision of hardware, firmware, or software, including processors, accelerators, and other computing components, used to create, process, store, secure, or exchange data through information systems.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The operation of data centers and artificial intelligence compute infrastructure that provide computing, storage, or data processing capacity.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The provision of products or services by cloud service providers or managed service providers.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The development, provision, or security of artificial intelligence models and artificial intelligence systems, and of the software and services that support such models and systems.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The development, provision, or operation of quantum computing systems or services or other emerging computing technologies.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Identity management, authentication, cryptographic key management, digital certificate services, or other services that establish or verify trust in users, devices, software, or automated processes.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Cybersecurity products or services, including threat intelligence, incident response, managed security services, and security testing (including penetration testing, red teaming, and adversary evaluation), whether performed by individuals or artificial intelligence systems.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Software development, maintenance, or distribution, including open-source software, software repositories, build systems, and the mechanisms used to deliver software updates.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Domain name resolution and other internet infrastructure services that support the routing and resolution of internet traffic, to the extent such services are specific functions of the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Such other functions as the Director, in collaboration with the Information Technology Sector Coordinating Council, identifies as critical functions of the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `information technology sector entity' means an owner or operator of systems or assets within the information technology sector, or a provider of products, services, or functions described in subsection (b)(1).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `information technology sector' means the critical infrastructure sector identified as the Information Technology Sector in National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience), or any successor document, and includes the systems, assets, key resources, and functions described in subsection (b).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `artificial intelligence system' means any of the following: ``(A) Artificial intelligence. ``(B) A system, software, hardware, model, tool, or other utility that operates in whole or in part through the utilization of artificial intelligence.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `artificial intelligence agent' means a software system that-- ``(i) uses artificial intelligence to plan, select, or sequence actions toward an objective assigned by a user, organization, or other system; ``(ii) has been granted access, credentials, or permissions that enable such agent to carry out such actions within or through an information system, including by invoking tools, calling application programming interfaces, operating a software user interface, accessing or modifying data, or directing other software; and ``(iii) can carry out such actions without requiring human approval of each such action;",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `model weights' means the numerical parameters, including biases and other learned parameters, of an artificial intelligence model that are derived through training and that, in combination with the architecture of such model, are sufficient to enable the functioning of such model.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `artificial intelligence compute infrastructure' means processors, accelerators, and other specialized computing hardware, together with the associated networking, storage, power distribution, cooling, and control systems, that are used at scale to train, evaluate, or operate artificial intelligence models.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `data center' means a facility, a group of interconnected facilities, or a portion of a facility, that is primarily used to house and operate information systems that provide computing, storage, or data processing capacity, including a facility that provides co-location services, together with the industrial control systems, physical security systems, power distribution and cooling systems, and other supporting systems of such facility to the extent such systems are under the operational control of the owner or operator of such facility.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Nothing in this section applies to a national security system.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The term `artificial intelligence agent' does not include-- ``(i) software that executes only predetermined instructions without the use of artificial intelligence to determine the actions of such agent; or ``(ii) an artificial intelligence system that only generates content, recommendations, or analysis for review by a human user and cannot itself take action within or through an information system.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "Such term does not include a communications network, an electric utility system, or other internal or external infrastructure solely because such network, system, or infrastructure serves such a facility.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "thresholds",
+    "quote": "The Director shall carry out paragraph (1) without regard to any particular technology, architecture, or deployment model used to perform a function described in such paragraph, and may not treat an entity as part of the information technology sector solely on the basis that such entity uses an information system or artificial intelligence.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Department shall be the Sector Risk Management Agency for the information technology sector, in accordance with the designation of the Department as the Sector Risk Management Agency for such sector pursuant to National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Secretary, acting through the Director, shall carry out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector, including the responsibilities described in section 2218 and this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not later than 90 days after the date of the enactment of this section, the Director shall designate a senior official of the Agency who shall oversee the implementation of this section on behalf of the Director, and who shall serve as the principal point of contact of the Department for the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall assign personnel to carry out this section who have, or have access to, expertise in the operations of the information technology sector, including expertise relating to data centers, cloud computing, hardware and software supply chains, artificial intelligence, quantum computing, cybersecurity and threat analysis, security testing and adversary emulation (including testing performed with artificial intelligence systems), and physical security.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out engagement and assessments and in providing assistance under this section, the Director shall account for the respective operational control, access, and security responsibilities of facility owners and operators, equipment suppliers, cloud service providers, managed service providers, software developers and maintainers, developers and deployers of artificial intelligence systems, providers of security testing services acting under the authorization of a customer, and customers, including tenants of data centers and customers of cloud services.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director may not presume that any such entity has access to, control over, or responsibility for all systems, data, or activities within a facility or service.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall address the dependence of the information technology sector on other critical infrastructure sectors, and the dependence of other critical infrastructure sectors on the Information Technology Sector, through the coordination carried out under section 2218(b).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Serve as the day-to-day interface of the Department for the prioritization and coordination of activities relating to the security and resilience of the information technology sector, and as the chair of the Federal Government coordinating council for such sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Offer to information technology sector entities, on a voluntary basis, and giving priority to such entities with limited resources, vulnerability assessments, physical security assessments, architecture reviews, evaluations of security controls, and other technical assistance, prioritized in accordance with subsection (f)(7).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Facilitate the timely sharing of cyber threat indicators, defensive measures, and information relating to cybersecurity threats and physical threats among the Agency, information technology sector entities, and the Homeland Security Enterprise, including through Information Sharing and Analysis Organizations, the national cybersecurity and communications integration center established under section 2209, and the office established under section 2216.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Identify, in consultation with information technology sector entities, the threat information needs and priorities of such entities and of the information technology sector as a whole, and provide threat information responsive to such needs and priorities that includes practical mitigations and, where available, the level of confidence in and the limitations of the underlying analysis, at the lowest classification level consistent with the protection of sources and methods.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Make available and routinely review the process of application for security clearances under section 2212 to appropriate representatives of information technology sector entities, and facilitate access to classified threat briefings by appropriately cleared representatives of such entities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Support incident management, restoration, and national cybersecurity asset response activities affecting the information technology sector, including activities carried out under subtitle C with respect to a significant incident declared under section 2233, and coordinate with affected information technology sector entities and the customers of such entities in carrying out such activities, without displacing the operational control of any such entity or customer over its own systems and assets.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Conduct, or facilitate the participation of information technology sector entities in voluntary exercises, including under the National Cyber Exercise Program established under section 2220B, that address the disruption and recovery of products, services, and providers on which multiple critical infrastructure sectors depend, and use the lessons learned from such exercises to improve assistance and planning under this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Support resilience, continuity and recovery planning, including through the promotion of voluntary preparedness standards, that accounts for dependencies among facilities, services, and providers, including restoration sequencing, the availability of backup and replacement capabilities, and the risk that services that appear to be redundant depend on the same underlying systems.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Collaborate with information technology sector entities to prioritize the use of the limited resources of the Agency and of such entities to address the risks that present the greatest potential consequences to the following: ``(A) The information technology sector. ``(B) Critical infrastructure sectors that depend on the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Promote the use by information technology sector entities of existing voluntary consensus standards, security practices (including practices for continuous security validation and testing), and guidance, and work to reduce duplicative or conflicting security recommendations applicable to such entities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Coordinate, as appropriate, with SLTT entities and emergency response providers, including through Cybersecurity State Coordinators appointed under section 2217, regarding emergency preparedness, physical security, incident response, and recovery affecting systems and assets of the information technology sector located within the jurisdictions of such SLTT entities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall collaborate with the Information Technology Sector Coordinating Council as the private sector counterpart of the Department for the information technology sector in identifying priorities and developing, implementing, and evaluating activities under this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall seek input from information technology sector entities of different sizes, business models, and technical capabilities, as relevant to each activity under this section, including from small and midsize entities, owners and operators of data centers, cloud service providers, providers of hardware and software, developers of artificial intelligence and quantum computing technologies, maintainers of open source software, providers of security testing services (including penetration testing, red teaming, and adversary emulation services), and security researchers.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Secretary and the Director shall, to the maximum extent practicable, carry out this section through existing sector and cross-sector partnerships, government coordinating councils, and advisory mechanisms, including any framework of advisory committees established pursuant to section 871.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Federal Government coordinating council chair for the information technology sector pursuant to section 2218(c)(3)(B) shall be composed of representatives of executive agencies with responsibilities relating to the security and resilience of the information technology sector, and may include representatives of SLTT entities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out this section, the Director shall, to the maximum extent practicable, carry out the following: ``(A) Provide timely, actionable, and bidirectional sharing of information with information technology sector entities. ``(B) Provide the Information Technology Sector Coordinating Council and other relevant information technology sector entities a reasonable opportunity to help identify the objectives and practical requirements of a sector-specific risk management plan or voluntary guidance under this section before such plan or guidance, as the case may be, is developed, and to review such draft before issuance, and communicate how significant technical concerns raised by such entities were addressed. ``(C) Provide an identifiable point of contact within the Agency for assistance under this section, consolidate requests for information directed to information technology sector entities across components of the Department, and use information previously provided to the Department when such information is lawfully available, sufficiently current, and used consistent with any restrictions that apply to such information. ``(D) During an incident, lead coordination with other components of the Department and with other executive agencies to carry out the following: ``(i) Reduce duplicative requests to information technology sector entities affected by such incident and to the customers of such entities. ``(ii) Avoid conflicting operational communications and outreach. ``(E) Account for the resources, capabilities, and operational demands of information technology sector entities, including small and midsize entities and maintainers of open-source software with limited resources. ``(F) Recognize and leverage the security investments, capabilities, and expertise of information technology sector entities, including the capabilities of such entities to carry out the following: ``(i) Detect and respond to cybersecurity threats. ``(ii) Identify and validate exploitable security vulnerabilities, at scale, including through the use of artificial intelligence.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall maintain a capability, using existing systems and partnerships, including the Agency's Threat Intelligence Enterprise Services program or successor program, to the maximum extent practicable, through which participating information technology sector entities and Information Sharing and Analysis Organizations may exchange timely threat information with analysts of the Agency, identify shared analytic priorities, and receive analysis and mitigation information responsive to such priorities in near real time where practicable. Such capability-- ``(A) shall-- ``(i) support automated exchange where useful and practicable; ``(ii) support bidirectional information sharing and operational collaboration; and ``(iii) be designed to be interoperable with the processes of the Agency for receiving, analyzing, and sharing information under subtitle D; and ``(B) may not require the use of a particular platform or continuous access to the information systems of any participant.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall carry out the following: ``(i) Facilitate the use of existing channels for the voluntary sharing of information relating to incidents, attempted intrusions, supply chain compromises, security vulnerabilities, insider threat activities, and other activities relevant to cybersecurity risks or physical threats, including activities that did not result in a compromise of an information system. ``(ii) Inform entities that share information under subparagraph (A) of the handling procedures and protections that apply to such information. ``(iii) To the extent practicable, provide such entities with analysis derived from such information and feedback on how such information was used.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Directory may not disseminate information relating to the system of a customer of an information technology sector entity that is derived from security testing performed for such customer if such information is in a form that identifies, or could reasonably be used to identify, such customer, except with the consent of such customer or as otherwise required by law.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director, in consultation with the Director of the National Institute of Standards and Technology and existing vulnerability coordination initiatives, shall, in collaboration with relevant developers, providers, maintainers, security researchers, trusted cybersecurity partners, providers of security testing services, providers of vulnerability management services, and other appropriate participants, improve the coordinated vulnerability disclosure processes of the Agency to address increases in the speed and volume of the discovery and exploitation of security vulnerabilities, including through the use of artificial intelligence, and develop a secure mechanism for sharing vulnerability information among trusted cybersecurity partners prior to vulnerability disclosure, for the purpose of developing and deploying compensating controls such as advanced virtual patching.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Mechanisms to protect good-faith security researchers and independent artificial intelligence safety evaluators engaged in coordinated vulnerability testing, red-teaming, or model robustness evaluations conducted in accordance with established voluntary disclosure policies from civil or criminal liability.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Such improvements and mechanism shall account for the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not later than 18 months after the date of the enactment of this section, the Director, in collaboration with the Information Technology Sector Coordinating Council, shall develop a sector-specific risk assessment for the information technology sector and a sector-specific risk management plan for such sector that is informed by such assessment.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not less frequently than once every two years after the development of the assessment and plan under paragraph (1), the Director shall review and update such assessment and plan in accordance with such paragraph.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall provide targeted updates between such reviews when a material change in risk warrants such an update.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each assessment under this subsection shall identify and prioritize the most significant risks to the security or resilience of the information technology sector and its critical functions, based on threats and hazards, security vulnerabilities, the likelihood and consequences of disruption or compromise, and existing mitigations.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Use relevant information lawfully available to the Director, including existing assessments, threat intelligence, voluntarily shared information, and information available under subtitle D subject to subsection (e)(4), without requiring any entity to prepare a separate assessment or to submit information under this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In conducting each such assessment, the Director shall carry out the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Cybersecurity risks to artificial intelligence systems or the environments in which such systems are developed or operated, including unauthorized access to or alteration of model weights, training and evaluation data, credentials, or associated software, and actions taken by such systems beyond their authorized access or intended operational boundaries.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The use of artificial intelligence by threat actors to discover and exploit security vulnerabilities at scale, in order to-- ``(i) inform opportunities to use artificial intelligence to identify and validate such exploitable security vulnerabilities before such vulnerabilities are so exploited; and ``(ii) improve detection, mitigation, and recovery related to such use.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Insider threats, including the use of fraudulent or deceptive employment or contracting practices by individuals acting on behalf of covered foreign adversaries to obtain access to information technology sector entities, and including insider threats posed by artificial intelligence agents.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Activities to address risks to data centers, artificial intelligence compute infrastructure, artificial intelligence systems, hardware or software supply chains, internet infrastructure, or quantum computing or other emerging computing technologies, as warranted by the most recent assessment.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each plan under this subsection shall include the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The prioritized activities the Department will carry out to address the most significant risks identified in the most recent assessment, the officials responsible for such activities, milestones, and the personnel and resources available or needed to carry out such activities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Each plan under this subsection shall include the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall align each assessment and plan under this subsection with national critical infrastructure risk management planning, including planning under National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience), or any successor document.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director may make a one-time adjustment of not more than six months to the schedule under paragraph (2) to align such schedule with a national planning cycle, after providing notice to the appropriate congressional committees that explains such adjustment.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall use each assessment and plan under this subsection to prioritize voluntary assistance based on potential consequences, dependencies, existing mitigations, or the need for Federal support, including among information technology sector entities with limited resources.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director may use existing processes for identifying significant systems and assets, as appropriate, but may not establish under this section any regulatory designation, public ranking, or mandatory inventory of information technology sector entities or of the systems and assets of such entities.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Based on the most recent assessment and plan under subsection (f), the Director shall develop, adapt, or make available voluntary assistance and guidance, in consultation with owners and operators of data centers and artificial intelligence compute infrastructure, that addresses physical security risks or cybersecurity risks during the planning, design, construction, operation, maintenance, or decommissioning of data centers or artificial intelligence compute infrastructure, including relating to the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The protection of model weights and other sensitive data against unauthorized access, theft, or exfiltration.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Based on the most recent assessment and plan under subsection (f), the Director shall develop, adapt, or make available voluntary assistance and guidance, in consultation with owners and operators of data centers and artificial intelligence compute infrastructure, that addresses physical security risks or cybersecurity risks during the planning, design, construction, operation, maintenance, or decommissioning of data centers or artificial intelligence compute infrastructure, including relating to the following:",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall provide threat briefings, including classified briefings for appropriately cleared personnel, to owners and operators of data centers and artificial intelligence compute infrastructure regarding cybersecurity threats and physical threats, including terrorism threats to the United States and threats posed by covered foreign adversaries.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall facilitate access by eligible owners and operators of data centers and artificial intelligence compute infrastructure to relevant voluntary programs of the Agency, including the CyberSentry program established under section 2220C, consistent with the eligibility criteria, consent requirements, and availability of resources applicable to each such program.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director, in consultation with the Director of the National Institute of Standards and Technology, in accordance with existing Federal voluntary frameworks, and in alignment with industry-standard artificial intelligence safety frameworks, shall develop, adapt, or make available voluntary assistance and guidance, in consultation with cybersecurity providers and developers, and developers and deployers of artificial intelligence systems, that addresses cybersecurity risks to artificial intelligence systems, their components, or the environments in which such systems are developed or operated, including relating to the following: ``(1) The unauthorized acquisition, alteration, or disclosure of model weights, proprietary training data, source code, or other sensitive information. ``(2) The integrity of data, software dependencies, artificial intelligence models, or updates obtained from third parties. ``(3) Access controls, credentials, isolation, or least-privilege execution environments or monitoring appropriate to artificial intelligence systems that are capable of taking actions within or through other information systems. ``(4) The detection, containment, or recovery of artificial intelligence systems that exceed their authorized access or intended operational boundaries. ``(5) Differences among development or deployment arrangements, including artificial intelligence models with publicly available model weights, except that the authorized release or use of publicly available model weights shall not be treated as an incident solely on such basis. ``(6) Practices for authorizing, scoping, logging, or constraining artificial intelligence systems used to conduct authorized security testing, including written rules of engagement, mechanisms to halt such systems, and audit records.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall support voluntary collaboration among information technology sector entities relating to the risk of supply chain compromise through existing partnerships, including existing mechanisms that address risks affecting multiple critical infrastructure sectors. Such collaboration shall address the following: ``(1) The integrity and provenance of hardware, firmware, software, and updates, including risks associated with components sourced from covered foreign countries and the risk that components from trusted sources are compromised. ``(2) Risks associated with access to or control over products, services, or suppliers by covered foreign adversaries. ``(3) Dependencies on components or suppliers for which limited alternatives exist. ``(4) The practical costs, lead times, support requirements, and operational consequences of mitigation measures.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall facilitate access by information technology sector entities to existing standards and guidance, and shall offer voluntary assistance, relating to the identification of cryptographic dependencies, the prioritization of migration, interoperability testing, and the ability to replace or adapt cryptographic mechanisms while maintaining security and operations, including the upgrade to cryptographic algorithms that are resistant to attack by quantum computers.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Activities under this subsection shall account for product support periods, supplier readiness, and risks to availability, and may not establish a mandatory migration schedule or a separate cryptographic standard.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In carrying out this section, the Director shall account for differences in the size, technical capabilities, operating environments, or resources of information technology sector entities, the respective responsibilities of suppliers and customers, and the need to validate changes and avoid unnecessary interruption of essential services.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Assistance and guidance under this section may not presume that the use of multiple providers, the relocation of workloads, or the replacement of an integrated platform is necessary or feasible in every case.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Participation by any non-Federal entity in an activity under this section shall be voluntary. The Director may not-- ``(A) condition assistance under this section on the disclosure of information unrelated to the assistance requested; ``(B) treat a decision to not so participate as evidence of deficient security or of noncompliance with law; or ``(C) require, request, or condition assistance upon the submission, transfer, or custody of artificial intelligence model weights, model parameters, or proprietary source code.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Any access to, or monitoring of, an information system of a non-Federal entity to provide assistance under this section shall be subject to the express consent of an entity authorized to provide such consent and a written agreement that identifies the scope and purposes of such access or monitoring, as the case may be, the handling of information, and the means of ending such access or monitoring, as the case may be.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall maintain procedures for information obtained under this section that carry out the following: ``(A) Limit the collection and use of such information to information reasonably necessary to carry out this section or for a cybersecurity purpose, and use aggregated or otherwise less sensitive information when adequate. ``(B) Protect critical infrastructure information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, and other sensitive information against unauthorized access, use, retention, or disclosure, consistent with applicable law, and ensure that any such information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, or other sensitive information provided voluntarily to the Department shall be exempt from disclosure under section 552 of title 5, United States Code (commonly referred to as the `Freedom of Information Act'). ``(C) Apply access controls, retention schedules, and restrictions on further dissemination appropriate to such information, and preserve the protections and restrictions that apply under the authority through which such information was obtained. ``(D) Provide for the dissemination of analysis in a form that does not identify a submitting entity or expose its confidential information, except with the authorization of such entity or as otherwise required or authorized by law.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall carry out this section in consultation with the senior official appointed under section 222 and the Officer for Civil Rights and Civil Liberties of the Department.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not later than 180 days after the date of the enactment of this section, the Director shall brief the appropriate congressional committees on the designation of the official under subsection (a)(3), the partnerships under subsection (d), and the milestones and resources necessary to implement this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not later than 30 days after completing or updating an assessment and plan under subsection (f), the Director shall submit such assessment and plan to the appropriate congressional committees. Each such assessment and plan shall be submitted in unclassified form to the extent practicable, but may include a classified annex.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall publish a summary of each plan and update under subsection (f) that describes priorities, planned activities, progress, and how to obtain assistance, and shall make additional actionable information available to information technology sector entities consistent with applicable protections. Each such summary may not disclose security vulnerabilities, sensitive dependencies, or confidential information of any specific information technology sector entity.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not later than 30 days after the briefing under paragraph (1) and not less frequently than once every 90 days thereafter, the Director shall brief the appropriate congressional committees on cybersecurity risks, cybersecurity threats, or physical threats to the information technology sector, including terrorism threats to the United States, and on the activities of the Department under this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Not less frequently than once each year, a briefing under subparagraph (A) shall include any recommendation of the Director for legislative or administrative action to improve the security or resilience of the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "may not disclose actionable exploitation details or unmitigated security vulnerabilities in any unclassified session.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Secretary shall include in the budget justification materials submitted to Congress in support of the budget of the Department for each fiscal year an identification of the amounts and full-time equivalent positions requested to carry out this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "protect the identity and confidential information of any information technology sector entity that voluntarily shared information under this section, unless such entity expressly consents to disclosure",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In providing a briefing under subparagraph (A), the Director-- ``(I) shall--",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "provide any named or identifiable information technology sector entity a reasonable opportunity to verify the technical accuracy of information relating to its products or services prior to such a briefing",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "In providing a briefing under subparagraph (A), the Director-- ``(I) shall--",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Director shall describe each such incident, attack, or compromise in a manner that does not identify an affected entity the involvement of which has not been publicly disclosed, unless any appropriate congressional committee requests such identification.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "effective_text",
+    "quote": "Not later than 90 days after the date of the enactment of this section",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "effective_text",
+    "quote": "Not later than 18 months after the date of the enactment of this section",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "effective_text",
+    "quote": "Not later than 180 days after the date of the enactment of this section",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The process for reviewing critical infrastructure sector designations, subsector designations, and Sector Risk Management Agency designations under section 9002(b) of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (6 U.S.C. 652a(b)) shall continue to apply, except that the Department shall remain the Sector Risk Management Agency for the information technology sector pursuant to paragraph (1).",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The functions described in paragraph (1) do not establish a new critical infrastructure sector or subsector, and do not transfer any system, asset, key resource, or function from another critical infrastructure sector to the information technology sector.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Nothing in this subsection may be construed to determine whether an entity is subject to any requirement under subtitle D or any other provision of law.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Nothing in this subsection may be construed to authorize the Director to direct or control the organization, membership, or governance of such Council or of any Information Sharing and Analysis Organization.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Membership of any such entity in any particular council or organization shall not be a condition of receiving assistance or information under this subsection.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Paragraph (5)(B) shall not require the disclosure of protected information or delay any warning, response, or other action necessary to address a time sensitive threat, security vulnerability, or disruption.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Voluntary sharing under this subsection does not satisfy or alter any reporting obligation under subtitle D or any other provision of law, except to the extent provided by such law. Information obtained under subtitle D may be used to carry out this section only in accordance with the purposes, protections, and restrictions of such subtitle.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "An entity may submit information in connection with an activity under this section as critical infrastructure information under subtitle B when the conditions of such subtitle are satisfied, and information so submitted shall receive the protections provided under section 2224. Information shared pursuant to the Cybersecurity Information Sharing Act of 2015 (6 U.S.C. 1501 et seq.) shall be handled in accordance with such Act. This section does not expand the categories of information protected under such subtitle or such Act, as the case may be, or waive any condition for receiving such protections.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Protect critical infrastructure information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, and other sensitive information against unauthorized access, use, retention, or disclosure, consistent with applicable law, and ensure that any such information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, or other sensitive information provided voluntarily to the Department shall be exempt from disclosure under section 552 of title 5, United States Code (commonly referred to as the `Freedom of Information Act').",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Nothing in this subsection requires the establishment of a new partnership, council, committee, task force, working group, or other advisory mechanism, and the establishment of any such partnership, council, committee, task force, working group, or other advisory mechanism, as the case may be, shall not be a prerequisite to engagement under this subsection.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "short_name",
+    "quote": "This Act may be cited as the ``Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act'' or the ``SECURE IT Act''.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   },
+   {
+    "field": "section",
+    "quote": "Cybersecurity products or services, including threat intelligence, incident response, managed security services, and security testing (including penetration testing, red teaming, and adversary evaluation), whether performed by individuals or artificial intelligence systems.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   }
+  ],
+  "origin": "automated",
+  "identifiers": {
+   "external": {
+    "congress_gov": [
+     "119/hr/11069"
+    ]
+   },
+   "session": "119th Congress"
+  },
+  "legacy": {
+   "section_name": "Adjacent and sectoral federal bills"
+  },
+  "verification": {
+   "method": "agent",
+   "checked_at": "2026-12-01T20:06:44Z",
+   "run_id": "run-20261201-2006-c5c0",
+   "rounds": 3
+  },
+  "last_checked": "2026-12-01",
+  "last_changed": "2026-12-01",
+  "duties": {
+   "framework": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "transparency_report": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "incident_reporting": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "imminent_risk_reporting": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "third_party_audit": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "whistleblower": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "registration": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "shutdown": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "compute_threshold": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "revenue_threshold": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "harm_threshold": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "penalties": {
+    "value": "not_in_bill",
+    "summary": "Not in the bill text."
+   },
+   "effective_date": {
+    "value": "partial",
+    "summary": "No effective date is stated for the Act as a whole; Director deadlines run from enactment: 90 days for a senior official, 18 months for the risk assessment and plan, 180 days for a briefing.",
+    "section": "Sec. 2218A(a)(3)",
+    "quote": "Not later than 90 days after the date of the enactment of this section",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+   }
+  },
+  "duties_basis": {
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069",
+   "sha256": "b4717ddcfe88597c10c0307f136539d23b7ed79b92796b97ab6a45f39e45df2b",
+   "chars": 60472,
+   "method": "agent",
+   "checked_at": "2026-12-01T20:06:44Z"
+  },
+  "plain": {
+   "name_quote": "This Act may be cited as the ``Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act'' or the ``SECURE IT Act''.",
+   "box": {
+    "applies_to": "Federal government only: the Department, the Secretary and the Director. No duties on private parties; participation by any non-Federal entity, including information technology sector entities, is voluntary.",
+    "requires_lead": "Directs",
+    "requires": "the Department to serve as Sector Risk Management Agency for the information technology sector; the Director to develop a sector risk assessment and plan within 18 months after enactment, and voluntary guidance on securing AI systems, among other duties",
+    "enforcement": "none",
+    "effective": "Not stated in the bill for the Act as a whole; the Director must designate a senior official within 90 days and develop the assessment and plan within 18 months after enactment of the section"
+   },
+   "items": {
+    "coverage": [
+     {
+      "id": "c1",
+      "text": "The sector functions the Director must address include the design, development, or provision of hardware, firmware, or software used to create, process, store, secure, or exchange data through information systems.",
+      "quote": "The design, development, or provision of hardware, firmware, or software, including processors, accelerators, and other computing components, used to create, process, store, secure, or exchange data through information systems.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(A)",
+      "party": "information technology sector entities",
+      "conditions": [
+       "used to create, process, store, secure, or exchange data through information systems"
+      ]
+     },
+     {
+      "id": "c2",
+      "text": "The sector functions the Director must address include operating data centers and AI compute infrastructure that provide computing, storage, or data processing capacity.",
+      "quote": "The operation of data centers and artificial intelligence compute infrastructure that provide computing, storage, or data processing capacity.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(B)",
+      "party": "information technology sector entities",
+      "conditions": [
+       "that provide computing, storage, or data processing capacity"
+      ]
+     },
+     {
+      "id": "c3",
+      "text": "The sector functions the Director must address include products or services provided by cloud service providers or managed service providers.",
+      "quote": "The provision of products or services by cloud service providers or managed service providers.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(C)",
+      "party": "information technology sector entities"
+     },
+     {
+      "id": "c4",
+      "text": "The sector functions the Director must address include the development, provision, or security of AI models and AI systems, and the software and services that support them.",
+      "quote": "The development, provision, or security of artificial intelligence models and artificial intelligence systems, and of the software and services that support such models and systems.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(D)",
+      "party": "information technology sector entities"
+     },
+     {
+      "id": "c5",
+      "text": "The sector functions the Director must address include developing, providing, or operating quantum computing systems or services or other emerging computing technologies.",
+      "quote": "The development, provision, or operation of quantum computing systems or services or other emerging computing technologies.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(E)",
+      "party": "information technology sector entities"
+     },
+     {
+      "id": "c6",
+      "text": "The sector functions the Director must address include identity management, authentication, cryptographic key management, digital certificate services, and other services that establish or verify trust.",
+      "quote": "Identity management, authentication, cryptographic key management, digital certificate services, or other services that establish or verify trust in users, devices, software, or automated processes.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(F)",
+      "party": "information technology sector entities"
+     },
+     {
+      "id": "c7",
+      "text": "The sector functions the Director must address include cybersecurity products or services, including security testing, whether performed by individuals or AI systems.",
+      "quote": "Cybersecurity products or services, including threat intelligence, incident response, managed security services, and security testing (including penetration testing, red teaming, and adversary evaluation), whether performed by individuals or artificial intelligence systems.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(G)",
+      "party": "information technology sector entities",
+      "conditions": [
+       "whether performed by individuals or artificial intelligence systems"
+      ]
+     },
+     {
+      "id": "c8",
+      "text": "The sector functions the Director must address include software development, maintenance, or distribution, including open-source software, repositories, build systems, and update mechanisms.",
+      "quote": "Software development, maintenance, or distribution, including open-source software, software repositories, build systems, and the mechanisms used to deliver software updates.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(H)",
+      "party": "information technology sector entities"
+     },
+     {
+      "id": "c9",
+      "text": "The sector functions the Director must address include domain name resolution and other internet infrastructure services, to the extent they are specific functions of the information technology sector.",
+      "quote": "Domain name resolution and other internet infrastructure services that support the routing and resolution of internet traffic, to the extent such services are specific functions of the information technology sector.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(I)",
+      "party": "information technology sector entities",
+      "conditions": [
+       "to the extent such services are specific functions of the information technology sector"
+      ]
+     },
+     {
+      "id": "c10",
+      "text": "The sector functions the Director must address include other functions the Director, in collaboration with the Information Technology Sector Coordinating Council, identifies as critical functions of the sector.",
+      "quote": "Such other functions as the Director, in collaboration with the Information Technology Sector Coordinating Council, identifies as critical functions of the information technology sector.",
+      "lead_in": "In carrying out this section, the Director shall address the security and resilience of the systems and assets, whether physical or virtual, and the key resources of the information technology sector that perform or support the following:",
+      "sec": "Sec. 2218A(b)(1)(J)",
+      "party": "information technology sector entities",
+      "conditions": [
+       "identified by the Director in collaboration with the Information Technology Sector Coordinating Council"
+      ]
+     }
+    ],
+    "definitions": [
+     {
+      "id": "d1",
+      "text": "An information technology sector entity is an owner or operator of systems or assets within the information technology sector, or a provider of products, services, or functions described in subsection (b)(1).",
+      "quote": "The term `information technology sector entity' means an owner or operator of systems or assets within the information technology sector, or a provider of products, services, or functions described in subsection (b)(1).",
+      "sec": "Sec. 2218A(o)(13)",
+      "term": "information technology sector entity"
+     },
+     {
+      "id": "d2",
+      "text": "The information technology sector is the sector identified as such in National Security Memorandum-22, issued April 30, 2024, or any successor document, and includes the systems, assets, key resources, and functions described in subsection (b).",
+      "quote": "The term `information technology sector' means the critical infrastructure sector identified as the Information Technology Sector in National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience), or any successor document, and includes the systems, assets, key resources, and functions described in subsection (b).",
+      "sec": "Sec. 2218A(o)(11)",
+      "term": "information technology sector"
+     },
+     {
+      "id": "d3",
+      "text": "An artificial intelligence system is artificial intelligence, or a system, software, hardware, model, tool, or other utility that operates in whole or in part through the utilization of artificial intelligence.",
+      "quote": "The term `artificial intelligence system' means any of the following: ``(A) Artificial intelligence. ``(B) A system, software, hardware, model, tool, or other utility that operates in whole or in part through the utilization of artificial intelligence.",
+      "sec": "Sec. 2218A(o)(6)",
+      "term": "artificial intelligence system"
+     },
+     {
+      "id": "d4",
+      "text": "An AI agent is a software system that uses AI to plan or sequence actions toward an assigned objective, has been granted access or permissions to act within or through an information system, and can act without human approval of each action.",
+      "quote": "The term `artificial intelligence agent' means a software system that-- ``(i) uses artificial intelligence to plan, select, or sequence actions toward an objective assigned by a user, organization, or other system; ``(ii) has been granted access, credentials, or permissions that enable such agent to carry out such actions within or through an information system, including by invoking tools, calling application programming interfaces, operating a software user interface, accessing or modifying data, or directing other software; and ``(iii) can carry out such actions without requiring human approval of each such action;",
+      "sec": "Sec. 2218A(o)(3)(A)",
+      "term": "artificial intelligence agent"
+     },
+     {
+      "id": "d5",
+      "text": "Model weights are the numerical parameters of an AI model, including biases and other learned parameters, derived through training that, with the model's architecture, are sufficient to enable it to function.",
+      "quote": "The term `model weights' means the numerical parameters, including biases and other learned parameters, of an artificial intelligence model that are derived through training and that, in combination with the architecture of such model, are sufficient to enable the functioning of such model.",
+      "sec": "Sec. 2218A(o)(14)",
+      "term": "model weights"
+     },
+     {
+      "id": "d6",
+      "text": "AI compute infrastructure means specialized computing hardware and its associated networking, storage, power, cooling, and control systems that are used at scale to train, evaluate, or operate AI models.",
+      "quote": "The term `artificial intelligence compute infrastructure' means processors, accelerators, and other specialized computing hardware, together with the associated networking, storage, power distribution, cooling, and control systems, that are used at scale to train, evaluate, or operate artificial intelligence models.",
+      "sec": "Sec. 2218A(o)(4)",
+      "term": "artificial intelligence compute infrastructure"
+     },
+     {
+      "id": "d7",
+      "text": "A data center is a facility or group of facilities, or part of one, primarily used to house and operate information systems providing computing, storage, or data processing, with supporting systems the owner or operator controls.",
+      "quote": "The term `data center' means a facility, a group of interconnected facilities, or a portion of a facility, that is primarily used to house and operate information systems that provide computing, storage, or data processing capacity, including a facility that provides co-location services, together with the industrial control systems, physical security systems, power distribution and cooling systems, and other supporting systems of such facility to the extent such systems are under the operational control of the owner or operator of such facility.",
+      "sec": "Sec. 2218A(o)(10)",
+      "term": "data center"
+     }
+    ],
+    "exclusions": [
+     {
+      "id": "x1",
+      "text": "Nothing in section 2218A applies to a national security system.",
+      "quote": "Nothing in this section applies to a national security system.",
+      "sec": "Sec. 2218A(n)"
+     },
+     {
+      "id": "x2",
+      "text": "An AI agent does not include software that runs only predetermined instructions, or an AI system that only produces content, recommendations, or analysis for human review and cannot itself act within or through an information system.",
+      "quote": "The term `artificial intelligence agent' does not include-- ``(i) software that executes only predetermined instructions without the use of artificial intelligence to determine the actions of such agent; or ``(ii) an artificial intelligence system that only generates content, recommendations, or analysis for review by a human user and cannot itself take action within or through an information system.",
+      "sec": "Sec. 2218A(o)(3)(B)"
+     },
+     {
+      "id": "x3",
+      "text": "A data center does not include a communications network, electric utility system, or other infrastructure solely because it serves the facility.",
+      "quote": "Such term does not include a communications network, an electric utility system, or other internal or external infrastructure solely because such network, system, or infrastructure serves such a facility.",
+      "sec": "Sec. 2218A(o)(10)"
+     },
+     {
+      "id": "x4",
+      "text": "The Director must apply the listed functions without regard to any particular technology or deployment model, and may not treat an entity as part of the sector solely because it uses an information system or AI.",
+      "quote": "The Director shall carry out paragraph (1) without regard to any particular technology, architecture, or deployment model used to perform a function described in such paragraph, and may not treat an entity as part of the information technology sector solely on the basis that such entity uses an information system or artificial intelligence.",
+      "sec": "Sec. 2218A(b)(2)(A)"
+     }
+    ],
+    "duties": [
+     {
+      "id": "u1",
+      "text": "The Department must be the Sector Risk Management Agency for the information technology sector, in accordance with its designation under National Security Memorandum-22.",
+      "quote": "The Department shall be the Sector Risk Management Agency for the information technology sector, in accordance with the designation of the Department as the Sector Risk Management Agency for such sector pursuant to National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience).",
+      "sec": "Sec. 2218A(a)(1)",
+      "party": "the Department",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "in accordance with the designation pursuant to National Security Memorandum-22, issued April 30, 2024"
+      ]
+     },
+     {
+      "id": "u2",
+      "text": "The Secretary, acting through the Director, must carry out the Department's responsibilities as Sector Risk Management Agency for the information technology sector, including those in section 2218 and this section.",
+      "quote": "The Secretary, acting through the Director, shall carry out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector, including the responsibilities described in section 2218 and this section.",
+      "sec": "Sec. 2218A(a)(2)",
+      "party": "the Secretary, acting through the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "acting through the Director"
+      ]
+     },
+     {
+      "id": "u3",
+      "text": "The Director must, within 90 days after enactment of this section, designate a senior official of the Agency to oversee implementation and serve as the Department's principal point of contact for the sector.",
+      "quote": "Not later than 90 days after the date of the enactment of this section, the Director shall designate a senior official of the Agency who shall oversee the implementation of this section on behalf of the Director, and who shall serve as the principal point of contact of the Department for the information technology sector.",
+      "sec": "Sec. 2218A(a)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "deadline": "Not later than 90 days after the date of the enactment of this section",
+      "conditions": [
+       "not later than 90 days after the date of the enactment of this section"
+      ]
+     },
+     {
+      "id": "u4",
+      "text": "The Director must assign personnel who have, or have access to, sector expertise, including in data centers, cloud computing, supply chains, artificial intelligence, quantum computing, cybersecurity, security testing, and physical security.",
+      "quote": "The Director shall assign personnel to carry out this section who have, or have access to, expertise in the operations of the information technology sector, including expertise relating to data centers, cloud computing, hardware and software supply chains, artificial intelligence, quantum computing, cybersecurity and threat analysis, security testing and adversary emulation (including testing performed with artificial intelligence systems), and physical security.",
+      "sec": "Sec. 2218A(a)(4)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "personnel who have, or have access to, expertise in the operations of the information technology sector"
+      ]
+     },
+     {
+      "id": "u5",
+      "text": "In engagement, assessments and assistance, the Director must account for the operational control, access, and security responsibilities of facility owners, suppliers, cloud and managed service providers, software and AI developers and deployers, security testers, and customers.",
+      "quote": "In carrying out engagement and assessments and in providing assistance under this section, the Director shall account for the respective operational control, access, and security responsibilities of facility owners and operators, equipment suppliers, cloud service providers, managed service providers, software developers and maintainers, developers and deployers of artificial intelligence systems, providers of security testing services acting under the authorization of a customer, and customers, including tenants of data centers and customers of cloud services.",
+      "sec": "Sec. 2218A(b)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "in carrying out engagement and assessments and in providing assistance under this section"
+      ]
+     },
+     {
+      "id": "u6",
+      "text": "The Director may not presume that any such entity has access to, control over, or responsibility for all systems, data, or activities within a facility or service.",
+      "quote": "The Director may not presume that any such entity has access to, control over, or responsibility for all systems, data, or activities within a facility or service.",
+      "sec": "Sec. 2218A(b)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban"
+     },
+     {
+      "id": "u7",
+      "text": "The Director must address the sector's dependence on other critical infrastructure sectors, and their dependence on it, through the coordination under section 2218(b).",
+      "quote": "The Director shall address the dependence of the information technology sector on other critical infrastructure sectors, and the dependence of other critical infrastructure sectors on the Information Technology Sector, through the coordination carried out under section 2218(b).",
+      "sec": "Sec. 2218A(b)(4)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "through the coordination carried out under section 2218(b)"
+      ]
+     },
+     {
+      "id": "u8",
+      "text": "The Director must serve as the Department's day-to-day interface for sector security and resilience activities and as chair of the Federal Government coordinating council for the sector.",
+      "quote": "Serve as the day-to-day interface of the Department for the prioritization and coordination of activities relating to the security and resilience of the information technology sector, and as the chair of the Federal Government coordinating council for such sector.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u9",
+      "text": "The Director must offer sector entities, on a voluntary basis and with priority to those with limited resources, vulnerability and physical security assessments, architecture reviews, security control evaluations, and other technical assistance.",
+      "quote": "Offer to information technology sector entities, on a voluntary basis, and giving priority to such entities with limited resources, vulnerability assessments, physical security assessments, architecture reviews, evaluations of security controls, and other technical assistance, prioritized in accordance with subsection (f)(7).",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "on a voluntary basis",
+       "giving priority to such entities with limited resources",
+       "prioritized in accordance with subsection (f)(7)"
+      ]
+     },
+     {
+      "id": "u10",
+      "text": "The Director must facilitate timely sharing of cyber threat indicators, defensive measures, and threat information among the Agency, sector entities, and the Homeland Security Enterprise.",
+      "quote": "Facilitate the timely sharing of cyber threat indicators, defensive measures, and information relating to cybersecurity threats and physical threats among the Agency, information technology sector entities, and the Homeland Security Enterprise, including through Information Sharing and Analysis Organizations, the national cybersecurity and communications integration center established under section 2209, and the office established under section 2216.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u11",
+      "text": "The Director must, in consultation with sector entities, identify their threat information needs and provide responsive threat information with practical mitigations, at the lowest classification level consistent with protecting sources and methods.",
+      "quote": "Identify, in consultation with information technology sector entities, the threat information needs and priorities of such entities and of the information technology sector as a whole, and provide threat information responsive to such needs and priorities that includes practical mitigations and, where available, the level of confidence in and the limitations of the underlying analysis, at the lowest classification level consistent with the protection of sources and methods.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(4)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "in consultation with information technology sector entities",
+       "at the lowest classification level consistent with the protection of sources and methods"
+      ]
+     },
+     {
+      "id": "u12",
+      "text": "The Director must make available and routinely review the security clearance application process for appropriate sector representatives, and facilitate access to classified threat briefings by appropriately cleared representatives.",
+      "quote": "Make available and routinely review the process of application for security clearances under section 2212 to appropriate representatives of information technology sector entities, and facilitate access to classified threat briefings by appropriately cleared representatives of such entities.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(5)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u13",
+      "text": "The Director must support incident management, restoration, and asset response activities affecting the sector and coordinate with affected entities and their customers, without displacing their operational control over their own systems and assets.",
+      "quote": "Support incident management, restoration, and national cybersecurity asset response activities affecting the information technology sector, including activities carried out under subtitle C with respect to a significant incident declared under section 2233, and coordinate with affected information technology sector entities and the customers of such entities in carrying out such activities, without displacing the operational control of any such entity or customer over its own systems and assets.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(6)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "without displacing the operational control of any such entity or customer over its own systems and assets"
+      ]
+     },
+     {
+      "id": "u14",
+      "text": "The Director must conduct, or facilitate sector entities' participation in, voluntary exercises on disruption and recovery of products, services, and providers that multiple sectors depend on, and use the lessons learned.",
+      "quote": "Conduct, or facilitate the participation of information technology sector entities in voluntary exercises, including under the National Cyber Exercise Program established under section 2220B, that address the disruption and recovery of products, services, and providers on which multiple critical infrastructure sectors depend, and use the lessons learned from such exercises to improve assistance and planning under this section.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(7)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary exercises"
+      ]
+     },
+     {
+      "id": "u15",
+      "text": "The Director must support resilience, continuity and recovery planning, including by promoting voluntary preparedness standards, that accounts for dependencies among facilities, services, and providers.",
+      "quote": "Support resilience, continuity and recovery planning, including through the promotion of voluntary preparedness standards, that accounts for dependencies among facilities, services, and providers, including restoration sequencing, the availability of backup and replacement capabilities, and the risk that services that appear to be redundant depend on the same underlying systems.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(8)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary preparedness standards"
+      ]
+     },
+     {
+      "id": "u16",
+      "text": "The Director must collaborate with sector entities to prioritize limited resources toward the risks with the greatest potential consequences to the sector and to the critical infrastructure sectors that depend on it.",
+      "quote": "Collaborate with information technology sector entities to prioritize the use of the limited resources of the Agency and of such entities to address the risks that present the greatest potential consequences to the following: ``(A) The information technology sector. ``(B) Critical infrastructure sectors that depend on the information technology sector.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(9)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u17",
+      "text": "The Director must promote sector entities' use of existing voluntary consensus standards, security practices, and guidance, and work to reduce duplicative or conflicting security recommendations.",
+      "quote": "Promote the use by information technology sector entities of existing voluntary consensus standards, security practices (including practices for continuous security validation and testing), and guidance, and work to reduce duplicative or conflicting security recommendations applicable to such entities.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(10)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "existing voluntary consensus standards"
+      ]
+     },
+     {
+      "id": "u18",
+      "text": "The Director must coordinate, as appropriate, with SLTT entities and emergency response providers on emergency preparedness, physical security, incident response, and recovery affecting sector systems in their jurisdictions.",
+      "quote": "Coordinate, as appropriate, with SLTT entities and emergency response providers, including through Cybersecurity State Coordinators appointed under section 2217, regarding emergency preparedness, physical security, incident response, and recovery affecting systems and assets of the information technology sector located within the jurisdictions of such SLTT entities.",
+      "lead_in": "In carrying out the responsibilities of the Department as the Sector Risk Management Agency for the information technology sector under section 2218, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(c)(11)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "as appropriate"
+      ]
+     },
+     {
+      "id": "u19",
+      "text": "The Director must collaborate with the Information Technology Sector Coordinating Council, as the Department's private sector counterpart, in identifying priorities and developing, implementing, and evaluating activities under this section.",
+      "quote": "The Director shall collaborate with the Information Technology Sector Coordinating Council as the private sector counterpart of the Department for the information technology sector in identifying priorities and developing, implementing, and evaluating activities under this section.",
+      "sec": "Sec. 2218A(d)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u20",
+      "text": "The Director must seek input, as relevant to each activity, from sector entities of different sizes and capabilities, including small and midsize entities, data center operators, AI and quantum developers, open source maintainers, security testers, and researchers.",
+      "quote": "The Director shall seek input from information technology sector entities of different sizes, business models, and technical capabilities, as relevant to each activity under this section, including from small and midsize entities, owners and operators of data centers, cloud service providers, providers of hardware and software, developers of artificial intelligence and quantum computing technologies, maintainers of open source software, providers of security testing services (including penetration testing, red teaming, and adversary emulation services), and security researchers.",
+      "sec": "Sec. 2218A(d)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "as relevant to each activity under this section"
+      ]
+     },
+     {
+      "id": "u21",
+      "text": "The Secretary and the Director must, to the maximum extent practicable, carry out this section through existing partnerships, government coordinating councils, and advisory mechanisms.",
+      "quote": "The Secretary and the Director shall, to the maximum extent practicable, carry out this section through existing sector and cross-sector partnerships, government coordinating councils, and advisory mechanisms, including any framework of advisory committees established pursuant to section 871.",
+      "sec": "Sec. 2218A(d)(3)",
+      "party": "the Secretary and the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "to the maximum extent practicable"
+      ]
+     },
+     {
+      "id": "u22",
+      "text": "The bill says the Federal Government coordinating council chair for the sector must be composed of representatives of executive agencies with sector security responsibilities, and may include representatives of SLTT entities.",
+      "quote": "The Federal Government coordinating council chair for the information technology sector pursuant to section 2218(c)(3)(B) shall be composed of representatives of executive agencies with responsibilities relating to the security and resilience of the information technology sector, and may include representatives of SLTT entities.",
+      "sec": "Sec. 2218A(d)(4)",
+      "party": "the Federal Government coordinating council chair for the information technology sector",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "may include representatives of SLTT entities"
+      ]
+     },
+     {
+      "id": "u23",
+      "text": "The Director must, to the maximum extent practicable, share information with sector entities, let them help shape and review plans and voluntary guidance, provide a point of contact, reduce duplicate requests during incidents, and account for their resources and capabilities.",
+      "quote": "In carrying out this section, the Director shall, to the maximum extent practicable, carry out the following: ``(A) Provide timely, actionable, and bidirectional sharing of information with information technology sector entities. ``(B) Provide the Information Technology Sector Coordinating Council and other relevant information technology sector entities a reasonable opportunity to help identify the objectives and practical requirements of a sector-specific risk management plan or voluntary guidance under this section before such plan or guidance, as the case may be, is developed, and to review such draft before issuance, and communicate how significant technical concerns raised by such entities were addressed. ``(C) Provide an identifiable point of contact within the Agency for assistance under this section, consolidate requests for information directed to information technology sector entities across components of the Department, and use information previously provided to the Department when such information is lawfully available, sufficiently current, and used consistent with any restrictions that apply to such information. ``(D) During an incident, lead coordination with other components of the Department and with other executive agencies to carry out the following: ``(i) Reduce duplicative requests to information technology sector entities affected by such incident and to the customers of such entities. ``(ii) Avoid conflicting operational communications and outreach. ``(E) Account for the resources, capabilities, and operational demands of information technology sector entities, including small and midsize entities and maintainers of open-source software with limited resources. ``(F) Recognize and leverage the security investments, capabilities, and expertise of information technology sector entities, including the capabilities of such entities to carry out the following: ``(i) Detect and respond to cybersecurity threats. ``(ii) Identify and validate exploitable security vulnerabilities, at scale, including through the use of artificial intelligence.",
+      "sec": "Sec. 2218A(d)(5)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "to the maximum extent practicable"
+      ]
+     },
+     {
+      "id": "u24",
+      "text": "The Director must maintain a capability, using existing systems and to the maximum extent practicable, for participating sector entities to exchange threat information with Agency analysts; it may not require a particular platform or continuous access to participants' systems.",
+      "quote": "The Director shall maintain a capability, using existing systems and partnerships, including the Agency's Threat Intelligence Enterprise Services program or successor program, to the maximum extent practicable, through which participating information technology sector entities and Information Sharing and Analysis Organizations may exchange timely threat information with analysts of the Agency, identify shared analytic priorities, and receive analysis and mitigation information responsive to such priorities in near real time where practicable. Such capability-- ``(A) shall-- ``(i) support automated exchange where useful and practicable; ``(ii) support bidirectional information sharing and operational collaboration; and ``(iii) be designed to be interoperable with the processes of the Agency for receiving, analyzing, and sharing information under subtitle D; and ``(B) may not require the use of a particular platform or continuous access to the information systems of any participant.",
+      "sec": "Sec. 2218A(e)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "using existing systems and partnerships",
+       "to the maximum extent practicable",
+       "participating entities",
+       "near real time where practicable"
+      ]
+     },
+     {
+      "id": "u25",
+      "text": "The Director must facilitate existing channels for voluntary sharing of incident and vulnerability information, tell sharing entities how it is protected, and, to the extent practicable, give them analysis and feedback.",
+      "quote": "The Director shall carry out the following: ``(i) Facilitate the use of existing channels for the voluntary sharing of information relating to incidents, attempted intrusions, supply chain compromises, security vulnerabilities, insider threat activities, and other activities relevant to cybersecurity risks or physical threats, including activities that did not result in a compromise of an information system. ``(ii) Inform entities that share information under subparagraph (A) of the handling procedures and protections that apply to such information. ``(iii) To the extent practicable, provide such entities with analysis derived from such information and feedback on how such information was used.",
+      "sec": "Sec. 2218A(e)(2)(A)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary sharing",
+       "to the extent practicable (analysis and feedback)"
+      ]
+     },
+     {
+      "id": "u26",
+      "text": "The bill says 'The Directory' may not disseminate customer system information derived from security testing if it identifies or could identify the customer, except with the customer's consent or as required by law.",
+      "quote": "The Directory may not disseminate information relating to the system of a customer of an information technology sector entity that is derived from security testing performed for such customer if such information is in a form that identifies, or could reasonably be used to identify, such customer, except with the consent of such customer or as otherwise required by law.",
+      "sec": "Sec. 2218A(e)(2)(B)",
+      "party": "the Directory (as printed; apparently the Director)",
+      "kind": "agency",
+      "force": "ban",
+      "conditions": [
+       "if the information identifies, or could reasonably be used to identify, the customer",
+       "except with the consent of such customer or as otherwise required by law"
+      ]
+     },
+     {
+      "id": "u27",
+      "text": "The Director must, in consultation with NIST's Director and in collaboration with developers, providers and researchers, improve the Agency's coordinated vulnerability disclosure processes and develop a secure mechanism for sharing vulnerability information among trusted partners before disclosure.",
+      "quote": "The Director, in consultation with the Director of the National Institute of Standards and Technology and existing vulnerability coordination initiatives, shall, in collaboration with relevant developers, providers, maintainers, security researchers, trusted cybersecurity partners, providers of security testing services, providers of vulnerability management services, and other appropriate participants, improve the coordinated vulnerability disclosure processes of the Agency to address increases in the speed and volume of the discovery and exploitation of security vulnerabilities, including through the use of artificial intelligence, and develop a secure mechanism for sharing vulnerability information among trusted cybersecurity partners prior to vulnerability disclosure, for the purpose of developing and deploying compensating controls such as advanced virtual patching.",
+      "sec": "Sec. 2218A(e)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "in consultation with the Director of the National Institute of Standards and Technology and existing vulnerability coordination initiatives",
+       "in collaboration with relevant developers, providers, maintainers, security researchers, and other participants"
+      ]
+     },
+     {
+      "id": "u28",
+      "text": "The improvements and mechanism must account for mechanisms to protect good-faith security researchers and independent AI safety evaluators doing testing under established voluntary disclosure policies from civil or criminal liability.",
+      "quote": "Mechanisms to protect good-faith security researchers and independent artificial intelligence safety evaluators engaged in coordinated vulnerability testing, red-teaming, or model robustness evaluations conducted in accordance with established voluntary disclosure policies from civil or criminal liability.",
+      "lead_in": "Such improvements and mechanism shall account for the following:",
+      "sec": "Sec. 2218A(e)(3)(K)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "good-faith security researchers and independent AI safety evaluators",
+       "testing conducted in accordance with established voluntary disclosure policies"
+      ]
+     },
+     {
+      "id": "u29",
+      "text": "The Director must, within 18 months after enactment of this section and in collaboration with the Information Technology Sector Coordinating Council, develop a sector risk assessment and a sector risk management plan informed by it.",
+      "quote": "Not later than 18 months after the date of the enactment of this section, the Director, in collaboration with the Information Technology Sector Coordinating Council, shall develop a sector-specific risk assessment for the information technology sector and a sector-specific risk management plan for such sector that is informed by such assessment.",
+      "sec": "Sec. 2218A(f)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "deadline": "Not later than 18 months after the date of the enactment of this section",
+      "conditions": [
+       "in collaboration with the Information Technology Sector Coordinating Council",
+       "not later than 18 months after the date of the enactment of this section"
+      ]
+     },
+     {
+      "id": "u30",
+      "text": "The Director must review and update the assessment and plan at least once every two years after they are first developed.",
+      "quote": "Not less frequently than once every two years after the development of the assessment and plan under paragraph (1), the Director shall review and update such assessment and plan in accordance with such paragraph.",
+      "sec": "Sec. 2218A(f)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "not less frequently than once every two years after the development of the assessment and plan"
+      ]
+     },
+     {
+      "id": "u31",
+      "text": "The Director must provide targeted updates between reviews when a material change in risk warrants one.",
+      "quote": "The Director shall provide targeted updates between such reviews when a material change in risk warrants such an update.",
+      "sec": "Sec. 2218A(f)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "when a material change in risk warrants such an update"
+      ]
+     },
+     {
+      "id": "u32",
+      "text": "Each assessment must identify and prioritize the most significant risks to the sector's security or resilience, based on threats and hazards, vulnerabilities, likelihood and consequences of disruption or compromise, and existing mitigations.",
+      "quote": "Each assessment under this subsection shall identify and prioritize the most significant risks to the security or resilience of the information technology sector and its critical functions, based on threats and hazards, security vulnerabilities, the likelihood and consequences of disruption or compromise, and existing mitigations.",
+      "sec": "Sec. 2218A(f)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u33",
+      "text": "In each assessment the Director must use relevant lawfully available information, without requiring any entity to prepare a separate assessment or submit information under this section.",
+      "quote": "Use relevant information lawfully available to the Director, including existing assessments, threat intelligence, voluntarily shared information, and information available under subtitle D subject to subsection (e)(4), without requiring any entity to prepare a separate assessment or to submit information under this section.",
+      "lead_in": "In conducting each such assessment, the Director shall carry out the following:",
+      "sec": "Sec. 2218A(f)(3)(D)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "relevant information lawfully available to the Director",
+       "without requiring any entity to prepare a separate assessment or to submit information under this section"
+      ]
+     },
+     {
+      "id": "u34",
+      "text": "Each assessment must consider, to the extent relevant, cybersecurity risks to AI systems, including unauthorized access to model weights and actions by such systems beyond their authorized access or intended operational boundaries.",
+      "quote": "Cybersecurity risks to artificial intelligence systems or the environments in which such systems are developed or operated, including unauthorized access to or alteration of model weights, training and evaluation data, credentials, or associated software, and actions taken by such systems beyond their authorized access or intended operational boundaries.",
+      "lead_in": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+      "sec": "Sec. 2218A(f)(4)(F)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "to the extent relevant to the most significant risks to the information technology sector"
+      ]
+     },
+     {
+      "id": "u35",
+      "text": "Each assessment must consider, to the extent relevant, the use of AI by threat actors to find and exploit vulnerabilities at scale, to inform defensive uses of AI and improve detection, mitigation, and recovery.",
+      "quote": "The use of artificial intelligence by threat actors to discover and exploit security vulnerabilities at scale, in order to-- ``(i) inform opportunities to use artificial intelligence to identify and validate such exploitable security vulnerabilities before such vulnerabilities are so exploited; and ``(ii) improve detection, mitigation, and recovery related to such use.",
+      "lead_in": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+      "sec": "Sec. 2218A(f)(4)(G)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "to the extent relevant to the most significant risks to the information technology sector"
+      ]
+     },
+     {
+      "id": "u36",
+      "text": "Each assessment must consider, to the extent relevant, insider threats, including deceptive hiring practices by people acting for covered foreign adversaries and insider threats posed by AI agents.",
+      "quote": "Insider threats, including the use of fraudulent or deceptive employment or contracting practices by individuals acting on behalf of covered foreign adversaries to obtain access to information technology sector entities, and including insider threats posed by artificial intelligence agents.",
+      "lead_in": "Each assessment under this subsection shall consider, to the extent relevant to the most significant risks to the information technology sector, the following:",
+      "sec": "Sec. 2218A(f)(4)(D)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "to the extent relevant to the most significant risks to the information technology sector"
+      ]
+     },
+     {
+      "id": "u37",
+      "text": "Each plan must include activities to address risks to data centers, AI compute infrastructure, AI systems, supply chains, internet infrastructure, or quantum computing, as warranted by the most recent assessment.",
+      "quote": "Activities to address risks to data centers, artificial intelligence compute infrastructure, artificial intelligence systems, hardware or software supply chains, internet infrastructure, or quantum computing or other emerging computing technologies, as warranted by the most recent assessment.",
+      "lead_in": "Each plan under this subsection shall include the following:",
+      "sec": "Sec. 2218A(f)(5)(D)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "as warranted by the most recent assessment"
+      ]
+     },
+     {
+      "id": "u38",
+      "text": "Each plan must include the Department's prioritized activities to address the most significant risks, the responsible officials, milestones, and the personnel and resources available or needed.",
+      "quote": "The prioritized activities the Department will carry out to address the most significant risks identified in the most recent assessment, the officials responsible for such activities, milestones, and the personnel and resources available or needed to carry out such activities.",
+      "lead_in": "Each plan under this subsection shall include the following:",
+      "sec": "Sec. 2218A(f)(5)(A)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u39",
+      "text": "The Director must align each assessment and plan with national critical infrastructure risk management planning, including planning under National Security Memorandum-22 or any successor document.",
+      "quote": "The Director shall align each assessment and plan under this subsection with national critical infrastructure risk management planning, including planning under National Security Memorandum-22, issued April 30, 2024 (relating to critical infrastructure security and resilience), or any successor document.",
+      "sec": "Sec. 2218A(f)(6)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u40",
+      "text": "The Director may make a one-time adjustment of not more than six months to the update schedule, to align with a national planning cycle, after giving the appropriate congressional committees a notice explaining it.",
+      "quote": "The Director may make a one-time adjustment of not more than six months to the schedule under paragraph (2) to align such schedule with a national planning cycle, after providing notice to the appropriate congressional committees that explains such adjustment.",
+      "sec": "Sec. 2218A(f)(6)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "power",
+      "conditions": [
+       "one-time",
+       "of not more than six months",
+       "after providing notice to the appropriate congressional committees that explains such adjustment"
+      ]
+     },
+     {
+      "id": "u41",
+      "text": "The Director must use each assessment and plan to prioritize voluntary assistance based on potential consequences, dependencies, existing mitigations, or need for Federal support, including among entities with limited resources.",
+      "quote": "The Director shall use each assessment and plan under this subsection to prioritize voluntary assistance based on potential consequences, dependencies, existing mitigations, or the need for Federal support, including among information technology sector entities with limited resources.",
+      "sec": "Sec. 2218A(f)(7)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u42",
+      "text": "The Director may use existing processes for identifying significant systems and assets as appropriate, but may not establish under this section any regulatory designation, public ranking, or mandatory inventory of sector entities or their systems and assets.",
+      "quote": "The Director may use existing processes for identifying significant systems and assets, as appropriate, but may not establish under this section any regulatory designation, public ranking, or mandatory inventory of information technology sector entities or of the systems and assets of such entities.",
+      "sec": "Sec. 2218A(f)(7)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban",
+      "conditions": [
+       "under this section"
+      ]
+     },
+     {
+      "id": "u43",
+      "text": "The Director must, based on the latest assessment and plan and in consultation with data center and AI compute operators, develop, adapt, or make available voluntary guidance on physical and cyber security risks across the life of such facilities.",
+      "quote": "Based on the most recent assessment and plan under subsection (f), the Director shall develop, adapt, or make available voluntary assistance and guidance, in consultation with owners and operators of data centers and artificial intelligence compute infrastructure, that addresses physical security risks or cybersecurity risks during the planning, design, construction, operation, maintenance, or decommissioning of data centers or artificial intelligence compute infrastructure, including relating to the following:",
+      "sec": "Sec. 2218A(g)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "based on the most recent assessment and plan under subsection (f)",
+       "voluntary assistance and guidance",
+       "in consultation with owners and operators of data centers and AI compute infrastructure"
+      ]
+     },
+     {
+      "id": "u44",
+      "text": "The voluntary data center and AI compute guidance must include the protection of model weights and other sensitive data against unauthorized access, theft, or exfiltration.",
+      "quote": "The protection of model weights and other sensitive data against unauthorized access, theft, or exfiltration.",
+      "lead_in": "Based on the most recent assessment and plan under subsection (f), the Director shall develop, adapt, or make available voluntary assistance and guidance, in consultation with owners and operators of data centers and artificial intelligence compute infrastructure, that addresses physical security risks or cybersecurity risks during the planning, design, construction, operation, maintenance, or decommissioning of data centers or artificial intelligence compute infrastructure, including relating to the following:",
+      "sec": "Sec. 2218A(g)(1)(C)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary assistance and guidance"
+      ]
+     },
+     {
+      "id": "u45",
+      "text": "The Director must provide threat briefings, including classified briefings for appropriately cleared personnel, to owners and operators of data centers and AI compute infrastructure on cybersecurity and physical threats.",
+      "quote": "The Director shall provide threat briefings, including classified briefings for appropriately cleared personnel, to owners and operators of data centers and artificial intelligence compute infrastructure regarding cybersecurity threats and physical threats, including terrorism threats to the United States and threats posed by covered foreign adversaries.",
+      "sec": "Sec. 2218A(g)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u46",
+      "text": "The Director must facilitate access by eligible data center and AI compute operators to relevant voluntary Agency programs, such as CyberSentry, consistent with each program's eligibility, consent, and resource limits.",
+      "quote": "The Director shall facilitate access by eligible owners and operators of data centers and artificial intelligence compute infrastructure to relevant voluntary programs of the Agency, including the CyberSentry program established under section 2220C, consistent with the eligibility criteria, consent requirements, and availability of resources applicable to each such program.",
+      "sec": "Sec. 2218A(g)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "eligible owners and operators",
+       "consistent with the eligibility criteria, consent requirements, and availability of resources applicable to each such program"
+      ]
+     },
+     {
+      "id": "u47",
+      "text": "The Director must, with NIST's Director and AI developers and deployers, develop or make available voluntary guidance on cybersecurity risks to AI systems: model weights, supply integrity, access controls, detecting and containing systems that exceed authorized access, and mechanisms to halt AI used for security testing.",
+      "quote": "The Director, in consultation with the Director of the National Institute of Standards and Technology, in accordance with existing Federal voluntary frameworks, and in alignment with industry-standard artificial intelligence safety frameworks, shall develop, adapt, or make available voluntary assistance and guidance, in consultation with cybersecurity providers and developers, and developers and deployers of artificial intelligence systems, that addresses cybersecurity risks to artificial intelligence systems, their components, or the environments in which such systems are developed or operated, including relating to the following: ``(1) The unauthorized acquisition, alteration, or disclosure of model weights, proprietary training data, source code, or other sensitive information. ``(2) The integrity of data, software dependencies, artificial intelligence models, or updates obtained from third parties. ``(3) Access controls, credentials, isolation, or least-privilege execution environments or monitoring appropriate to artificial intelligence systems that are capable of taking actions within or through other information systems. ``(4) The detection, containment, or recovery of artificial intelligence systems that exceed their authorized access or intended operational boundaries. ``(5) Differences among development or deployment arrangements, including artificial intelligence models with publicly available model weights, except that the authorized release or use of publicly available model weights shall not be treated as an incident solely on such basis. ``(6) Practices for authorizing, scoping, logging, or constraining artificial intelligence systems used to conduct authorized security testing, including written rules of engagement, mechanisms to halt such systems, and audit records.",
+      "sec": "Sec. 2218A(h)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary assistance and guidance",
+       "in consultation with the Director of the National Institute of Standards and Technology",
+       "in consultation with cybersecurity providers and developers, and developers and deployers of AI systems",
+       "in accordance with existing Federal voluntary frameworks",
+       "authorized release or use of publicly available model weights not treated as an incident solely on that basis"
+      ]
+     },
+     {
+      "id": "u48",
+      "text": "The Director must support voluntary collaboration among sector entities on supply chain compromise risk through existing partnerships, addressing component integrity and provenance, foreign adversary control, limited alternatives, and mitigation costs.",
+      "quote": "The Director shall support voluntary collaboration among information technology sector entities relating to the risk of supply chain compromise through existing partnerships, including existing mechanisms that address risks affecting multiple critical infrastructure sectors. Such collaboration shall address the following: ``(1) The integrity and provenance of hardware, firmware, software, and updates, including risks associated with components sourced from covered foreign countries and the risk that components from trusted sources are compromised. ``(2) Risks associated with access to or control over products, services, or suppliers by covered foreign adversaries. ``(3) Dependencies on components or suppliers for which limited alternatives exist. ``(4) The practical costs, lead times, support requirements, and operational consequences of mitigation measures.",
+      "sec": "Sec. 2218A(i)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary collaboration",
+       "through existing partnerships"
+      ]
+     },
+     {
+      "id": "u49",
+      "text": "The Director must facilitate access to existing standards and guidance, and offer voluntary assistance, on cryptographic dependencies, migration, and upgrades to quantum-resistant algorithms.",
+      "quote": "The Director shall facilitate access by information technology sector entities to existing standards and guidance, and shall offer voluntary assistance, relating to the identification of cryptographic dependencies, the prioritization of migration, interoperability testing, and the ability to replace or adapt cryptographic mechanisms while maintaining security and operations, including the upgrade to cryptographic algorithms that are resistant to attack by quantum computers.",
+      "sec": "Sec. 2218A(j)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "voluntary assistance"
+      ]
+     },
+     {
+      "id": "u50",
+      "text": "Cryptographic upgrade activities must account for product support periods, supplier readiness, and availability risks, and may not establish a mandatory migration schedule or a separate cryptographic standard.",
+      "quote": "Activities under this subsection shall account for product support periods, supplier readiness, and risks to availability, and may not establish a mandatory migration schedule or a separate cryptographic standard.",
+      "sec": "Sec. 2218A(j)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban"
+     },
+     {
+      "id": "u51",
+      "text": "The Director must account for differences in entities' size, capabilities, environments, and resources, supplier and customer responsibilities, and the need to validate changes and avoid unnecessary interruption of essential services.",
+      "quote": "In carrying out this section, the Director shall account for differences in the size, technical capabilities, operating environments, or resources of information technology sector entities, the respective responsibilities of suppliers and customers, and the need to validate changes and avoid unnecessary interruption of essential services.",
+      "sec": "Sec. 2218A(k)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u52",
+      "text": "Assistance and guidance under this section may not presume that using multiple providers, relocating workloads, or replacing an integrated platform is necessary or feasible in every case.",
+      "quote": "Assistance and guidance under this section may not presume that the use of multiple providers, the relocation of workloads, or the replacement of an integrated platform is necessary or feasible in every case.",
+      "sec": "Sec. 2218A(k)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban"
+     },
+     {
+      "id": "u53",
+      "text": "Non-Federal entities' participation is voluntary; the Director may not condition assistance on unrelated information, treat non-participation as evidence of deficient security or noncompliance, or require or request AI model weights, model parameters, or proprietary source code.",
+      "quote": "Participation by any non-Federal entity in an activity under this section shall be voluntary. The Director may not-- ``(A) condition assistance under this section on the disclosure of information unrelated to the assistance requested; ``(B) treat a decision to not so participate as evidence of deficient security or of noncompliance with law; or ``(C) require, request, or condition assistance upon the submission, transfer, or custody of artificial intelligence model weights, model parameters, or proprietary source code.",
+      "sec": "Sec. 2218A(l)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban",
+      "conditions": [
+       "participation by any non-Federal entity is voluntary"
+      ]
+     },
+     {
+      "id": "u54",
+      "text": "Any access to or monitoring of a non-Federal entity's information system to provide assistance requires the entity's express consent and a written agreement on scope, purposes, information handling, and how access ends.",
+      "quote": "Any access to, or monitoring of, an information system of a non-Federal entity to provide assistance under this section shall be subject to the express consent of an entity authorized to provide such consent and a written agreement that identifies the scope and purposes of such access or monitoring, as the case may be, the handling of information, and the means of ending such access or monitoring, as the case may be.",
+      "sec": "Sec. 2218A(l)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "express consent of an entity authorized to provide such consent",
+       "a written agreement identifying scope, purposes, handling of information, and means of ending access"
+      ]
+     },
+     {
+      "id": "u55",
+      "text": "The Director must maintain procedures that limit collection and use of information, protect sensitive information including AI model weights and evaluation data, apply access controls and retention limits, and disseminate analysis without identifying the submitting entity.",
+      "quote": "The Director shall maintain procedures for information obtained under this section that carry out the following: ``(A) Limit the collection and use of such information to information reasonably necessary to carry out this section or for a cybersecurity purpose, and use aggregated or otherwise less sensitive information when adequate. ``(B) Protect critical infrastructure information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, and other sensitive information against unauthorized access, use, retention, or disclosure, consistent with applicable law, and ensure that any such information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, or other sensitive information provided voluntarily to the Department shall be exempt from disclosure under section 552 of title 5, United States Code (commonly referred to as the `Freedom of Information Act'). ``(C) Apply access controls, retention schedules, and restrictions on further dissemination appropriate to such information, and preserve the protections and restrictions that apply under the authority through which such information was obtained. ``(D) Provide for the dissemination of analysis in a form that does not identify a submitting entity or expose its confidential information, except with the authorization of such entity or as otherwise required or authorized by law.",
+      "sec": "Sec. 2218A(l)(4)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "information obtained under this section"
+      ]
+     },
+     {
+      "id": "u56",
+      "text": "The Director must carry out this section in consultation with the senior official appointed under section 222 and the Department's Officer for Civil Rights and Civil Liberties.",
+      "quote": "The Director shall carry out this section in consultation with the senior official appointed under section 222 and the Officer for Civil Rights and Civil Liberties of the Department.",
+      "sec": "Sec. 2218A(l)(5)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty"
+     },
+     {
+      "id": "u57",
+      "text": "The Director must, within 180 days after enactment of this section, brief the appropriate congressional committees on the designated official, the partnerships, and the milestones and resources needed to implement this section.",
+      "quote": "Not later than 180 days after the date of the enactment of this section, the Director shall brief the appropriate congressional committees on the designation of the official under subsection (a)(3), the partnerships under subsection (d), and the milestones and resources necessary to implement this section.",
+      "sec": "Sec. 2218A(m)(1)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "deadline": "Not later than 180 days after the date of the enactment of this section",
+      "conditions": [
+       "not later than 180 days after the date of the enactment of this section"
+      ]
+     },
+     {
+      "id": "u58",
+      "text": "The Director must submit each assessment and plan to the appropriate congressional committees within 30 days after completing or updating it, in unclassified form to the extent practicable, with a classified annex allowed.",
+      "quote": "Not later than 30 days after completing or updating an assessment and plan under subsection (f), the Director shall submit such assessment and plan to the appropriate congressional committees. Each such assessment and plan shall be submitted in unclassified form to the extent practicable, but may include a classified annex.",
+      "sec": "Sec. 2218A(m)(2)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "deadline": "Not later than 30 days after completing or updating an assessment and plan under subsection (f)",
+      "conditions": [
+       "not later than 30 days after completing or updating an assessment and plan",
+       "unclassified form to the extent practicable",
+       "may include a classified annex"
+      ]
+     },
+     {
+      "id": "u59",
+      "text": "The Director must publish a summary of each plan and update, and make additional actionable information available to sector entities consistent with applicable protections; a summary may not disclose vulnerabilities, sensitive dependencies, or any entity's confidential information.",
+      "quote": "The Director shall publish a summary of each plan and update under subsection (f) that describes priorities, planned activities, progress, and how to obtain assistance, and shall make additional actionable information available to information technology sector entities consistent with applicable protections. Each such summary may not disclose security vulnerabilities, sensitive dependencies, or confidential information of any specific information technology sector entity.",
+      "sec": "Sec. 2218A(m)(3)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "additional information consistent with applicable protections",
+       "summary may not disclose security vulnerabilities, sensitive dependencies, or confidential information of any specific sector entity"
+      ]
+     },
+     {
+      "id": "u60",
+      "text": "The Director must brief the appropriate congressional committees on sector cybersecurity and physical threats and Department activities, starting within 30 days after the first briefing and at least once every 90 days after that.",
+      "quote": "Not later than 30 days after the briefing under paragraph (1) and not less frequently than once every 90 days thereafter, the Director shall brief the appropriate congressional committees on cybersecurity risks, cybersecurity threats, or physical threats to the information technology sector, including terrorism threats to the United States, and on the activities of the Department under this section.",
+      "sec": "Sec. 2218A(m)(4)(A)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "deadline": "Not later than 30 days after the briefing under paragraph (1) and not less frequently than once every 90 days thereafter",
+      "conditions": [
+       "not later than 30 days after the briefing under paragraph (1)",
+       "not less frequently than once every 90 days thereafter"
+      ]
+     },
+     {
+      "id": "u61",
+      "text": "At least once each year, a quarterly briefing must include any recommendation of the Director for legislative or administrative action to improve the security or resilience of the sector.",
+      "quote": "Not less frequently than once each year, a briefing under subparagraph (A) shall include any recommendation of the Director for legislative or administrative action to improve the security or resilience of the information technology sector.",
+      "sec": "Sec. 2218A(m)(4)(C)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "not less frequently than once each year",
+       "any recommendation of the Director"
+      ]
+     },
+     {
+      "id": "u62",
+      "text": "In providing a briefing, the Director may not disclose actionable exploitation details or unmitigated security vulnerabilities in any unclassified session.",
+      "quote": "may not disclose actionable exploitation details or unmitigated security vulnerabilities in any unclassified session.",
+      "sec": "Sec. 2218A(m)(4)(D)(iii)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "ban",
+      "conditions": [
+       "in any unclassified session"
+      ]
+     },
+     {
+      "id": "u63",
+      "text": "The Secretary must include in the Department's budget justification materials for each fiscal year the amounts and full-time equivalent positions requested to carry out this section.",
+      "quote": "The Secretary shall include in the budget justification materials submitted to Congress in support of the budget of the Department for each fiscal year an identification of the amounts and full-time equivalent positions requested to carry out this section.",
+      "sec": "Sec. 2218A(m)(5)",
+      "party": "the Secretary",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "for each fiscal year"
+      ]
+     },
+     {
+      "id": "u64",
+      "text": "In providing a briefing to the appropriate congressional committees, the Director must protect the identity and confidential information of any sector entity that voluntarily shared information under this section, unless the entity expressly consents to disclosure.",
+      "quote": "protect the identity and confidential information of any information technology sector entity that voluntarily shared information under this section, unless such entity expressly consents to disclosure",
+      "lead_in": "In providing a briefing under subparagraph (A), the Director-- ``(I) shall--",
+      "sec": "Sec. 2218A(m)(4)(D)(ii)(I)(aa)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "any information technology sector entity that voluntarily shared information under this section",
+       "unless such entity expressly consents to disclosure"
+      ]
+     },
+     {
+      "id": "u65",
+      "text": "In providing a briefing, the Director must give any named or identifiable sector entity a reasonable opportunity to verify the technical accuracy of information on its products or services before the briefing.",
+      "quote": "provide any named or identifiable information technology sector entity a reasonable opportunity to verify the technical accuracy of information relating to its products or services prior to such a briefing",
+      "lead_in": "In providing a briefing under subparagraph (A), the Director-- ``(I) shall--",
+      "sec": "Sec. 2218A(m)(4)(D)(ii)(I)(bb)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "any named or identifiable information technology sector entity",
+       "prior to such a briefing"
+      ]
+     },
+     {
+      "id": "u66",
+      "text": "In each briefing, the Director must describe each significant incident, ransomware attack, or supply chain compromise without identifying an affected entity whose involvement has not been publicly disclosed, unless an appropriate congressional committee requests identification.",
+      "quote": "The Director shall describe each such incident, attack, or compromise in a manner that does not identify an affected entity the involvement of which has not been publicly disclosed, unless any appropriate congressional committee requests such identification.",
+      "sec": "Sec. 2218A(m)(4)(B)(i)",
+      "party": "the Director",
+      "kind": "agency",
+      "force": "duty",
+      "conditions": [
+       "affected entity the involvement of which has not been publicly disclosed",
+       "unless any appropriate congressional committee requests such identification"
+      ]
+     }
+    ],
+    "penalties": [],
+    "effective": [
+     {
+      "id": "e1",
+      "text": "The Director must designate a senior official not later than 90 days after the date of the enactment of this section.",
+      "quote": "Not later than 90 days after the date of the enactment of this section",
+      "sec": "Sec. 2218A(a)(3)"
+     },
+     {
+      "id": "e2",
+      "text": "The Director must develop the sector risk assessment and plan not later than 18 months after the date of the enactment of this section.",
+      "quote": "Not later than 18 months after the date of the enactment of this section",
+      "sec": "Sec. 2218A(f)(1)"
+     },
+     {
+      "id": "e3",
+      "text": "The Director must give the implementation briefing not later than 180 days after the date of the enactment of this section.",
+      "quote": "Not later than 180 days after the date of the enactment of this section",
+      "sec": "Sec. 2218A(m)(1)"
+     }
+    ],
+    "other_provisions": [
+     {
+      "id": "o1",
+      "text": "The existing process for reviewing sector and Sector Risk Management Agency designations continues to apply, except that the Department remains the Sector Risk Management Agency for the information technology sector.",
+      "quote": "The process for reviewing critical infrastructure sector designations, subsector designations, and Sector Risk Management Agency designations under section 9002(b) of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (6 U.S.C. 652a(b)) shall continue to apply, except that the Department shall remain the Sector Risk Management Agency for the information technology sector pursuant to paragraph (1).",
+      "sec": "Sec. 2218A(a)(5)",
+      "kind": "relation_to_other_law"
+     },
+     {
+      "id": "o2",
+      "text": "The listed functions do not create a new critical infrastructure sector or subsector and do not move any system, asset, key resource, or function from another sector into the information technology sector.",
+      "quote": "The functions described in paragraph (1) do not establish a new critical infrastructure sector or subsector, and do not transfer any system, asset, key resource, or function from another critical infrastructure sector to the information technology sector.",
+      "sec": "Sec. 2218A(b)(2)(A)",
+      "kind": "other"
+     },
+     {
+      "id": "o3",
+      "text": "Nothing in subsection (b) may be construed to determine whether an entity is subject to any requirement under subtitle D or any other law.",
+      "quote": "Nothing in this subsection may be construed to determine whether an entity is subject to any requirement under subtitle D or any other provision of law.",
+      "sec": "Sec. 2218A(b)(2)(B)",
+      "kind": "relation_to_other_law"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing in subsection (d) authorizes the Director to direct or control the organization, membership, or governance of the Sector Coordinating Council or any Information Sharing and Analysis Organization.",
+      "quote": "Nothing in this subsection may be construed to authorize the Director to direct or control the organization, membership, or governance of such Council or of any Information Sharing and Analysis Organization.",
+      "sec": "Sec. 2218A(d)(1)",
+      "kind": "other"
+     },
+     {
+      "id": "o5",
+      "text": "Membership of a sector entity in any particular council or organization is not a condition of receiving assistance or information under subsection (d).",
+      "quote": "Membership of any such entity in any particular council or organization shall not be a condition of receiving assistance or information under this subsection.",
+      "sec": "Sec. 2218A(d)(2)",
+      "kind": "other"
+     },
+     {
+      "id": "o6",
+      "text": "The advance-review opportunity in paragraph (5)(B) does not require disclosure of protected information or delay any action needed to address a time sensitive threat, vulnerability, or disruption.",
+      "quote": "Paragraph (5)(B) shall not require the disclosure of protected information or delay any warning, response, or other action necessary to address a time sensitive threat, security vulnerability, or disruption.",
+      "sec": "Sec. 2218A(d)(6)",
+      "kind": "other"
+     },
+     {
+      "id": "o7",
+      "text": "Voluntary sharing under subsection (e) does not satisfy or alter any reporting obligation under subtitle D or other law, except as that law provides; subtitle D information may be used only in line with that subtitle's purposes, protections, and restrictions.",
+      "quote": "Voluntary sharing under this subsection does not satisfy or alter any reporting obligation under subtitle D or any other provision of law, except to the extent provided by such law. Information obtained under subtitle D may be used to carry out this section only in accordance with the purposes, protections, and restrictions of such subtitle.",
+      "sec": "Sec. 2218A(e)(4)",
+      "kind": "relation_to_other_law"
+     },
+     {
+      "id": "o8",
+      "text": "An entity may submit information as critical infrastructure information under subtitle B when its conditions are met and it then gets section 2224 protections; this section does not expand protected categories or waive any condition for those protections.",
+      "quote": "An entity may submit information in connection with an activity under this section as critical infrastructure information under subtitle B when the conditions of such subtitle are satisfied, and information so submitted shall receive the protections provided under section 2224. Information shared pursuant to the Cybersecurity Information Sharing Act of 2015 (6 U.S.C. 1501 et seq.) shall be handled in accordance with such Act. This section does not expand the categories of information protected under such subtitle or such Act, as the case may be, or waive any condition for receiving such protections.",
+      "sec": "Sec. 2218A(l)(3)",
+      "kind": "relation_to_other_law"
+     },
+     {
+      "id": "o9",
+      "text": "The Director must ensure that sensitive information, including AI model weights, evaluation datasets, and benchmark results, provided voluntarily to the Department is exempt from disclosure under the Freedom of Information Act.",
+      "quote": "Protect critical infrastructure information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, and other sensitive information against unauthorized access, use, retention, or disclosure, consistent with applicable law, and ensure that any such information, trade secrets, proprietary information, personal information, artificial intelligence model weights, evaluation datasets, benchmark results, security or technical metadata relating to artificial intelligence model weights, or other sensitive information provided voluntarily to the Department shall be exempt from disclosure under section 552 of title 5, United States Code (commonly referred to as the `Freedom of Information Act').",
+      "sec": "Sec. 2218A(l)(4)(B)",
+      "kind": "disclosure_exemption"
+     },
+     {
+      "id": "o10",
+      "text": "Subsection (d) does not require creating any new partnership, council, committee, task force, working group, or advisory mechanism, and creating one is not a prerequisite to engagement.",
+      "quote": "Nothing in this subsection requires the establishment of a new partnership, council, committee, task force, working group, or other advisory mechanism, and the establishment of any such partnership, council, committee, task force, working group, or other advisory mechanism, as the case may be, shall not be a prerequisite to engagement under this subsection.",
+      "sec": "Sec. 2218A(d)(3)",
+      "kind": "other"
+     }
+    ]
+   },
+   "text_problems": [
+    "Sec. 2218A(d)(4): the bill says the Federal Government coordinating council chair 'shall be composed of representatives'; a chair is not normally composed of representatives, and the bill is reported as written.",
+    "Sec. 2218A(e)(2)(B): the bill says 'The Directory may not disseminate'; it is read here as the Director, but the bill prints 'Directory'.",
+    "Sec. 2218A(m)(4)(D)(ii): subclause (I) is followed directly by clause (iii) with no (II); the structure of this passage is unclear in the printed text.",
+    "Sec. 2218A(a)(3), (f)(1), (m)(1): the bill does not state an effective date for the Act as a whole; deadlines run from 'the date of the enactment of this section'."
+   ]
+  },
+  "summary_line": "Would make the Department the Sector Risk Management Agency for the information technology sector and require voluntary support, risk assessments and plans, with no mandates on companies.",
+  "thirty_seconds": {
+   "a": "The Secretary, acting through the Director, must serve the information technology sector, including data centers, cloud, AI and quantum computing firms. Company participation is voluntary.",
+   "b": "The Director must offer voluntary assistance, share threat information, develop a sector risk assessment and plan within 18 months, and brief congressional committees.",
+   "c": ""
+  },
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-12-01T20:05:58Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "0602f5f6807a53f15b0d7459163f468feb92ca2144f6b4617baebc1db00f3293"
+  }
  }
 ]
