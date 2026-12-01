@@ -10,6 +10,18 @@
     "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
    ],
    "why": null
+  },
+  "73a788b073713dc3": {
+   "at": "2026-12-01",
+   "decision": "publishable",
+   "event": "Jensen Huang testifies before House lawmakers in a closed-door hearing on national security concerns over his relationship with Alice Huang",
+   "keys": [
+    "bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
+    "bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
+    "theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement"
+   ],
+   "why": null
   }
  },
  "used": {
@@ -37,6 +49,11 @@
   "bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video": "out_of_scope",
   "politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780": "out_of_scope",
   "bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach": "out_of_scope",
-  "bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation": "out_of_scope"
+  "bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation": "out_of_scope",
+  "bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning": "73a788b073713dc3",
+  "bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video": "73a788b073713dc3",
+  "theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": "73a788b073713dc3",
+  "bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement": "73a788b073713dc3",
+  "politico.com/news/2026/12/01/huang-nvidia-congress-testimony-china-chips-01185876": "out_of_scope"
  }
 }

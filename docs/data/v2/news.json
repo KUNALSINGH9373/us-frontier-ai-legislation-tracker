@@ -1726,6 +1726,51 @@
      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "federal",
+   "title": "Nvidia CEO Huang tells House lawmakers he did not share sensitive data with alleged Chinese spy",
+   "body": "Bloomberg reports that Nvidia CEO Jensen Huang told lawmakers at a closed-door hearing on Tuesday that he does not believe he provided sensitive information to an alleged Chinese spy. The Verge reports his opening remarks said he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Bloomberg: Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning"
+    },
+    {
+     "t": "Bloomberg: Nvidia’s Huang Tells Lawmakers He Did Not Share Sensitive Info With Alice Huang",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video"
+    },
+    {
+     "t": "The Verge: Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "u": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+    },
+    {
+     "t": "Bloomberg: Nvidia CEO Jensen Huang Addresses Alice Huang Relationship: Read His Statement",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement"
+    }
+   ],
+   "check": "From press reports (Bloomberg, The Verge); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-01T16:06:17Z",
+    "run_id": "update-20261201-1606",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "told lawmakers that he does not believe he provided sensitive information to an alleged Chinese spy at a closed-door hearing on Tuesday",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning"
+    },
+    {
+     "field": "body",
+     "quote": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her.",
+     "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+    }
+   ]
   }
  ]
 }
