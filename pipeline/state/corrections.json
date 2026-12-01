@@ -1,6 +1,6 @@
 {
  "_note": "Self-correction state (correct/run.mjs): the text each entry was last checked against and the outcome. Do not edit by hand.",
- "last_run": "2026-11-30",
+ "last_run": "2026-12-01",
  "items": {
   "h-r-9925-frontier-act": {
    "text_sha": "23c093a5a52488c819a4ad60817deb064bb466e07952e88856f36d542bf764e5",
@@ -13,7 +13,7 @@
   "ny-raise-act-ch-699-ch-96": {
    "text_sha": "5f052aa84141e09a0e8c5213443fa9869ec6159f872eadc308319050bb707993",
    "text_url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
-   "checked_at": "2026-11-01",
+   "checked_at": "2026-12-01",
    "outcome": "corrected",
    "retry": false,
    "retries": 0
@@ -299,7 +299,7 @@
   "il-hb-4705-sb-3261": {
    "text_sha": "13ee257db4d3ac55491211b104c8c0e5974d97eccea71f8b9bfd0b7eb55fcadf",
    "text_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114",
-   "checked_at": "2026-11-02",
+   "checked_at": "2026-12-01",
    "outcome": "corrected",
    "retry": false,
    "retries": 0
@@ -380,10 +380,11 @@
   "ct-p-a-26-15-omnibus": {
    "text_sha": "b928b7ab5df94d48ff02d3852373552145256074a7edaeb70f51b7c8e34c3929",
    "text_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026",
-   "checked_at": "2026-11-01",
+   "checked_at": "2026-12-01",
    "outcome": "corrected",
    "retry": false,
-   "retries": 0
+   "retries": 0,
+   "reason": "not confirmed: The problem is not real: the removed sentence is not shown to be wrong, since SOURCE's civil penalty applies only to whistleblower provisions in subsections (b) to (d), and SOURCE contains no developer framework, transparency-report, incident-reporting or audit mandate, so the current"
   },
   "s-2615-vet-artificial-intelligence-act": {
    "text_sha": "847a586d3193d0852adc39248be8c5e01c0bb7b4e9cbe8c9b5ed654017d3dfe1",

@@ -9,7 +9,7 @@
    "publisher": "weekly completeness check",
    "date": "2026-11-20",
    "first_seen": "2026-11-26",
-   "runs": 39,
+   "runs": 40,
    "request_flag": false,
    "from_audit": true,
    "alerted": "2026-11-26",
@@ -32,7 +32,7 @@
    "publisher": "MIT Technology Review",
    "date": "2026-11-12",
    "first_seen": "2026-11-26",
-   "runs": 38,
+   "runs": 39,
    "request_flag": false,
    "primary": false,
    "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…",
@@ -50,31 +50,6 @@
     "why": "None of the listed items concern Nvidia's private confirmation that it could track chips to counter smuggling; the nearby items cover a lawsuit status report, the BIS Affiliates Rule suspension, a Cal"
    }
   },
-  "independent.co.uk/news/world/americas/us-politics/jensen-huang-howard-lutnick-nvidia-congress-hearings-b3093047.html": {
-   "key": "independent.co.uk/news/world/americas/us-politics/jensen-huang-howard-lutnick-nvidia-congress-hearings-b3093047.html",
-   "title": "Lutnick and Huang are testifying about Trump’s Nvidia scandal. Here’s what Congress needs to ask",
-   "link": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-howard-lutnick-nvidia-congress-hearings-b3093047.html",
-   "publisher": "The Independent",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-28",
-   "runs": 25,
-   "request_flag": false,
-   "primary": false,
-   "summary": "Republican-led hearings will only scratch the surface, Alex Woodward writes",
-   "from_audit": false,
-   "alerted": "2026-11-28",
-   "triage": {
-    "v": 3,
-    "relevant": true,
-    "reason": "Reports congressional hearings in which Commerce Secretary Lutnick and Nvidia's Huang testify, on Nvidia chips and export policy. The piece is an opinion-style framing, but the hearings are government",
-    "at": "2026-11-28"
-   },
-   "coverage": {
-    "checked": "2026-11-28",
-    "covered_by": null,
-    "why": "The lead is about Lutnick and Huang testifying over Nvidia; none of the listed items concern that testimony or Nvidia. They cover a lawsuit's response deadline and the introduction of the RSI Safety A"
-   }
-  },
   "https://nist.gov/news-events/news/2026/08/nist-joins-national-genesis-mission-accelerate-ai-innovation": {
    "key": "https://nist.gov/news-events/news/2026/08/nist-joins-national-genesis-mission-accelerate-ai-innovation",
    "title": "NIST Joins National Genesis Mission to Accelerate AI Innovation",
@@ -82,7 +57,7 @@
    "publisher": "NIST",
    "date": "2026-08-04",
    "first_seen": "2026-11-28",
-   "runs": 22,
+   "runs": 23,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -95,9 +70,9 @@
     "at": "2026-11-28"
    },
    "coverage": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "covered_by": null,
-    "why": "No listed item reports NIST joining the Genesis Mission; the items concern a Massachusetts bill, Trump remarks, and a frontier model review framework."
+    "why": "No item reports NIST joining the Genesis Mission; the nearby items cover other developments."
    }
   },
   "https://nist.gov/news-events/news/2026/05/nist-expands-ai-consortiums-scope-calls-new-members": {
@@ -107,7 +82,7 @@
    "publisher": "NIST",
    "date": "2026-05-29",
    "first_seen": "2026-11-28",
-   "runs": 22,
+   "runs": 23,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -120,9 +95,9 @@
     "at": "2026-11-28"
    },
    "coverage": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "covered_by": null,
-    "why": "None of the items concern NIST expanding its AI consortium's scope or seeking new members; they cover state laws, a military AI bill, an EO, and a lawsuit."
+    "why": "No item covers NIST expanding the AI consortium's scope or recruiting members."
    }
   },
   "https://nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure": {
@@ -132,7 +107,7 @@
    "publisher": "NIST",
    "date": "2026-02-17",
    "first_seen": "2026-11-28",
-   "runs": 22,
+   "runs": 23,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -145,9 +120,9 @@
     "at": "2026-11-28"
    },
    "coverage": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "covered_by": null,
-    "why": "No site items within the window, so nothing covers the AI Agent Standards Initiative."
+    "why": "No site items are dated near this announcement."
    }
   },
   "https://nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update": {
@@ -157,7 +132,7 @@
    "publisher": "NIST",
    "date": "2026-06-09",
    "first_seen": "2026-11-29",
-   "runs": 13,
+   "runs": 14,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -182,7 +157,7 @@
    "publisher": "NIST",
    "date": "2026-02-10",
    "first_seen": "2026-11-29",
-   "runs": 13,
+   "runs": 14,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -207,7 +182,7 @@
    "publisher": "The Washington Post",
    "date": "2026-11-29",
    "first_seen": "2026-11-29",
-   "runs": 12,
+   "runs": 13,
    "request_flag": false,
    "primary": false,
    "summary": "The Nvidia CEO, who has never publicly testified before Congress, will field questions as multiple investigations look into his personal and business conduct.",
@@ -232,7 +207,7 @@
    "publisher": "The Washington Post",
    "date": "2026-11-29",
    "first_seen": "2026-11-29",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "Kevin Hassett, the National Economic Council director, addressed the Nvidia situation on CNN’s “State of the Union.”",
@@ -257,7 +232,7 @@
    "publisher": "The Washington Post",
    "date": "2026-11-29",
    "first_seen": "2026-11-29",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "Rep. Michael McCaul (Texas), a former Foreign Affairs Committee chair, called the president’s effort “unprecedented” and said he was motivated by economic considerations.",
@@ -282,7 +257,7 @@
    "publisher": "Bloomberg",
    "date": "2026-11-29",
    "first_seen": "2026-11-29",
-   "runs": 9,
+   "runs": 10,
    "request_flag": false,
    "primary": false,
    "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
@@ -307,7 +282,7 @@
    "publisher": "California Attorney General",
    "date": "2026-11-24",
    "first_seen": "2026-11-30",
-   "runs": 5,
+   "runs": 6,
    "request_flag": false,
    "primary": false,
    "summary": "",
@@ -332,7 +307,7 @@
    "publisher": "The Independent",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 3,
+   "runs": 4,
    "request_flag": false,
    "primary": false,
    "summary": "Republican Sen. Bernie Moreno told California Rep. Ro Khanna to sell his stocks ‘immediately’",
@@ -357,7 +332,7 @@
    "publisher": "The Verge",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 2,
+   "runs": 3,
    "request_flag": false,
    "primary": false,
    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
@@ -382,7 +357,7 @@
    "publisher": "Bloomberg",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 2,
+   "runs": 3,
    "request_flag": false,
    "primary": false,
    "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of its next AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.",
@@ -407,7 +382,7 @@
    "publisher": "Bloomberg",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 2,
+   "runs": 3,
    "request_flag": false,
    "primary": false,
    "summary": "UK Prime Minister Andy Burnham said the UK will redouble efforts toward establishing global guardrails on artificial intelligence, as he confirmed that a cyber-attack that’s taken some government systems offline was facilitated by AI.",
@@ -432,12 +407,12 @@
    "publisher": "Route Fifty",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 1,
+   "runs": 2,
    "request_flag": false,
    "primary": false,
    "summary": "As she signed legislation banning artificial intelligence chatbot toys, the governor made clear she won’t stop reining in AI any time soon.",
    "from_audit": false,
-   "alerted": null,
+   "alerted": "2026-12-01",
    "triage": {
     "v": 3,
     "relevant": true,
@@ -457,12 +432,12 @@
    "publisher": "Bloomberg",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 1,
+   "runs": 2,
    "request_flag": false,
    "primary": false,
    "summary": "Republican Representative Darrell Issa of California talked about Jensen Huang’s upcoming congressional hearings. Issa, who serves as the vice chair on the House Foreign Affairs Committee, said that it is still unclear 'who dropped the ball' on Nvidia's chip exports and that despite allegations against Huang, he is 'important for now' in the AI fight. (Source: Bloomberg)",
    "from_audit": false,
-   "alerted": null,
+   "alerted": "2026-12-01",
    "triage": {
     "v": 3,
     "relevant": true,
@@ -475,26 +450,6 @@
     "why": "Rep. Issa's comments on who dropped the ball on Nvidia chips are a different step, not the announcement of Huang's appearance."
    }
   },
-  "bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video": {
-   "key": "bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
-   "title": "Nvidia Enhances National Security, Export Control Compliance",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
-   "publisher": "Bloomberg",
-   "date": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "runs": 1,
-   "request_flag": false,
-   "primary": false,
-   "summary": "Nvidia Corp. is overhauling its export control and national-security-related compliance procedures on the eve of Chief Executive Officer Jensen Huang’s appearance before Congress, a step toward addressing concerns that its advanced AI chips have ended up in China. Bloomberg's Mandeep Singh joins to discuss. (Source: Bloomberg)",
-   "from_audit": false,
-   "alerted": null,
-   "triage": null,
-   "coverage": {
-    "checked": "2026-11-30",
-    "covered_by": null,
-    "why": "Nvidia's export control compliance announcement is a distinct company announcement, not the hearing notice."
-   }
-  },
   "bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video": {
    "key": "bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video",
    "title": "Anthropic CEO Amodei Calls for Federal AI Regulation",
@@ -502,17 +457,72 @@
    "publisher": "Bloomberg",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
-   "runs": 1,
+   "runs": 2,
    "request_flag": false,
    "primary": false,
    "summary": "Anthropic CEO Dario Amodei is urging Washington to impose new guardrails on frontier AI and says his company delayed training its next models by at least six weeks to improve safety and security. Bloomberg’s Michael Shepard discusses Amodei’s push for regulation and tighter restrictions on advanced AI chips to China with Ed Ludlow on \"Bloomberg Tech.\" (Source: Bloomberg)",
    "from_audit": false,
-   "alerted": null,
-   "triage": null,
+   "alerted": "2026-12-01",
+   "triage": {
+    "v": 3,
+    "relevant": true,
+    "reason": "Anthropic CEO pitches federal frontier AI regulation and tighter restrictions to Washington; developer pitching policy to lawmakers",
+    "at": "2026-12-01"
+   },
    "coverage": {
     "checked": "2026-11-30",
     "covered_by": null,
     "why": "Amodei's call for federal AI regulation is unrelated to either item."
+   }
+  },
+  "washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai": {
+   "key": "washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai",
+   "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
+   "link": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
+   "publisher": "The Washington Post",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "runs": 1,
+   "request_flag": false,
+   "primary": false,
+   "summary": "Dario Amodei's suggestions include a potential “speed limit” to prevent AI models from building their own successors too rapidly.",
+   "from_audit": false,
+   "alerted": null,
+   "triage": {
+    "v": 3,
+    "relevant": true,
+    "reason": "Anthropic CEO proposes Congress act on a speed limit for self-improving AI; developer pitching legislation to lawmakers",
+    "at": "2026-12-01"
+   },
+   "coverage": {
+    "checked": "2026-12-01",
+    "covered_by": null,
+    "why": "The Anthropic CEO's call for Congress to slow self-improving AI is not covered; the Huang item is a different event."
+   }
+  },
+  "bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video": {
+   "key": "bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+   "publisher": "Bloomberg",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "runs": 1,
+   "request_flag": false,
+   "primary": false,
+   "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. In a wide-ranging essay released Monday, Amodei outlined what he saw as the top priorities for AI safety legislation that US lawmakers should take up. We discuss with Maggie Eastland, Bloomberg News Tech Reporter. (Source: Bloomberg)",
+   "from_audit": false,
+   "alerted": null,
+   "triage": {
+    "v": 3,
+    "relevant": true,
+    "reason": "Anthropic CEO calls for US government to be empowered to halt advanced AI development; developer pitching policy to government",
+    "at": "2026-12-01"
+   },
+   "coverage": {
+    "checked": "2026-12-01",
+    "covered_by": null,
+    "why": "Anthropic delaying its model and urging rules is not covered by any listed item."
    }
   }
  }

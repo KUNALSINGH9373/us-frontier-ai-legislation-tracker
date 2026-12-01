@@ -1442,6 +1442,50 @@
    "source_url": "https://www.palegis.us/legislation/bills/2025/hb2800",
    "tier": "C",
    "note": "self-correction (omission): The entry omits that the act precludes a private right of action, which SOURCE states in Section 1304(e); a reader needs this to know only the agency and Attorney General can enforce it. Quote: \"Nothing in this act shall be construed to establish a private right of action\""
+  },
+  {
+   "entry_key": "ct-p-a-26-15-omnibus",
+   "field": "thresholds",
+   "old": null,
+   "new": "Frontier developer: a person doing business in the state that trains or intends to train a foundation model using over 10^26 integer or floating-point operations, including for fine-tuning or other material modifications. Large frontier developer: a frontier developer that, together with all persons under common control with it, had annual gross revenues in excess of five hundred million dollars for the most recently completed calendar year.",
+   "date": "2026-12-01",
+   "run_id": "update-20261201-0005",
+   "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026",
+   "tier": "C",
+   "note": "self-correction (omission): The thresholds field is empty; SOURCE defines the frontier developer compute threshold (over 10^26 operations, including fine-tuning and material modifications) and the large frontier developer revenue threshold, measured with commonly controlled persons. Quote: \"uses, or intends to use, a quantity of computing power that is greater than 10^26 integer or\""
+  },
+  {
+   "entry_key": "ny-raise-act-ch-699-ch-96",
+   "field": "thresholds",
+   "old": "10²⁶ ops incl. fine-tuning/RL/material modifications (§1420(9)); >$500M revenue with affiliates, preceding calendar year (§1420(10)); catastrophic risk >50 deaths/serious injury or >$1B; catastrophic risk involves expert-level assistance in creating a chemical, biological, radiological, or nuclear weapon, cyberattack or crime without meaningful human oversight, or evading developer control (§1420(3)(a)); equity-value loss excluded (§1423)",
+   "new": "10²⁶ ops incl. fine-tuning/RL/material modifications (§1420(9)); >$500M revenue with affiliates, preceding calendar year (§1420(10)); catastrophic risk >50 deaths/serious injury or >$1B; catastrophic risk involves expert-level assistance in creating a chemical, biological, radiological, or nuclear weapon, cyberattack or crime without meaningful human oversight, or evading developer control (§1420(3)(a)); equity-value loss excluded (§1423); frontier model is a foundation model trained on a broad data set (§1420(6), §1420(9)(a))",
+   "date": "2026-12-01",
+   "run_id": "update-20261201-0005",
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits that a frontier model must be a foundation model (§1420(6)), which SOURCE defines as trained on a broad data set; the foundation-model test is a coverage condition. Quote: \"\"Foundation model\" means an artificial intelligence model that is all of the following\""
+  },
+  {
+   "entry_key": "ny-raise-act-ch-699-ch-96",
+   "field": "penalties",
+   "old": "$1M first / $3M subsequent violation, scaled to severity (AG civil action, §1427(1)) for unpublished/untransmitted compliant documents, false statements, unreported incidents, or breaching own framework; DFS office may, after notice and hearing, levy one thousand dollars per day for no disclosure statement or uncorrected false information, plus assessments owed (§1428(5)); no private right of action (§1427(2)); good-faith exception for false statements (§1421(4)(b))",
+   "new": "$1M first / $3M subsequent violation, scaled to severity (AG civil action, §1427(1)) for unpublished/untransmitted compliant documents, false statements, unreported incidents, or breaching own framework; DFS office may, after notice and hearing, levy one thousand dollars per day for no disclosure statement or uncorrected false information, plus assessments owed (§1428(5)); no private right of action (§1427(2)); good-faith exception for false statements (§1421(4)(b)); failing to meet a designated federal incident-reporting standard also shall constitute a violation (§1422(9)(b)(ii))",
+   "date": "2026-12-01",
+   "run_id": "update-20261201-0005",
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits that failing to meet a designated federal incident-reporting standard is itself a violation under §1422(9)(b)(ii), which SOURCE states. Quote: \"the failure by a frontier developer to meet the standards of, or comply with the requirements stated by\""
+  },
+  {
+   "entry_key": "il-hb-4705-sb-3261",
+   "field": "mechanism",
+   "old": "A hybrid bill. Large frontier developers and large chatbot providers would publish a public-safety and child-protection plan and post any changes within 30 days. Frontier developers would report critical safety incidents to the Attorney General within 15 days, or within 24 hours to an appropriate authority if there is imminent risk of death or serious physical injury. Chatbot providers would report child-safety incidents to the Attorney General within 15 days. It adds whistleblower protections, yearly third-party audits of large frontier developers, and Attorney General rulemaking. A large frontier developer could not use or deploy a frontier model if doing so would pose an unreasonable catastrophic risk. Civil penalties: up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers.",
+   "new": "A hybrid bill. Large frontier developers and large chatbot providers would publish a public-safety and child-protection plan and post any changes within 30 days. Frontier developers would report critical safety incidents to the Attorney General within 15 days, or within 24 hours to an appropriate authority if there is imminent risk of death or serious physical injury. Chatbot providers would report child-safety incidents to the Attorney General within 15 days. It adds whistleblower protections, yearly third-party audits of large frontier developers, and Attorney General rulemaking. A large frontier developer could not use or deploy a frontier model if doing so would pose an unreasonable catastrophic risk. Civil penalties: up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers. Civil penalties are recovered in a civil action brought by the Attorney General.",
+   "date": "2026-12-01",
+   "run_id": "update-20261201-0005",
+   "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits that civil penalties are recovered in a civil action brought by the Attorney General, which SOURCE states in Section 40(c); the current text is kept unchanged and this sentence is appended. Quote: \"A civil penalty described in this Section shall be recovered in a civil action brought by the Attorney General.\""
   }
  ]
 }

@@ -225,8 +225,8 @@
   "short_name": "NY RAISE Act (Ch. 699 → Ch. 96)",
   "sponsor_text": "Sen. Andrew Gounardes (D); Asm. Alex Bores (D)",
   "mechanism": "Chapter 96 repeals the original General Business Law Article 44-B and enacts a new Article 44-B (§§1420–1429). It copies California's TFAIA frontier AI framework (§1421(1)) and transparency report (§1421(3)); publishing these inside a system or model card counts. Critical safety incidents go to the new state office within 72 hours, or to law enforcement within 24 hours if there is imminent risk (§1422(3)). Developers send quarterly summaries of catastrophic risk from internal use (§1422(2)). Large developers file a disclosure statement naming 5%/50% owners, renewed every 2 years, with a pro-rata assessment and $1,000 a day for not filing (§1428). A new office within the Department of Financial Services (DFS) gets broad rulemaking power, including \"additional reporting or publication requirements\" (§1429). Scope is limited to models \"developed, deployed, or operating in whole or in part in New York\" (§1425). Accredited colleges and universities and the Empire AI Consortium are exempt (§1426). §1427(3) keeps a developer's right to argue another party caused the harm. Its federal reciprocity covers incident reporting only (§1422(8)–(9)), narrower than Illinois. It has no whistleblower section and no audit requirement; both were in the June 2025 version and were removed.",
-  "thresholds": "10²⁶ ops incl. fine-tuning/RL/material modifications (§1420(9)); >$500M revenue with affiliates, preceding calendar year (§1420(10)); catastrophic risk >50 deaths/serious injury or >$1B; catastrophic risk involves expert-level assistance in creating a chemical, biological, radiological, or nuclear weapon, cyberattack or crime without meaningful human oversight, or evading developer control (§1420(3)(a)); equity-value loss excluded (§1423)",
-  "penalties": "$1M first / $3M subsequent violation, scaled to severity (AG civil action, §1427(1)) for unpublished/untransmitted compliant documents, false statements, unreported incidents, or breaching own framework; DFS office may, after notice and hearing, levy one thousand dollars per day for no disclosure statement or uncorrected false information, plus assessments owed (§1428(5)); no private right of action (§1427(2)); good-faith exception for false statements (§1421(4)(b))",
+  "thresholds": "10²⁶ ops incl. fine-tuning/RL/material modifications (§1420(9)); >$500M revenue with affiliates, preceding calendar year (§1420(10)); catastrophic risk >50 deaths/serious injury or >$1B; catastrophic risk involves expert-level assistance in creating a chemical, biological, radiological, or nuclear weapon, cyberattack or crime without meaningful human oversight, or evading developer control (§1420(3)(a)); equity-value loss excluded (§1423); frontier model is a foundation model trained on a broad data set (§1420(6), §1420(9)(a))",
+  "penalties": "$1M first / $3M subsequent violation, scaled to severity (AG civil action, §1427(1)) for unpublished/untransmitted compliant documents, false statements, unreported incidents, or breaching own framework; DFS office may, after notice and hearing, levy one thousand dollars per day for no disclosure statement or uncorrected false information, plus assessments owed (§1428(5)); no private right of action (§1427(2)); good-faith exception for false statements (§1421(4)(b)); failing to meet a designated federal incident-reporting standard also shall constitute a violation (§1422(9)(b)(ii))",
   "status_text": "Signed: Original Dec 19, 2025; S.8828 passed Senate 58-1 (Jan 28, 2026), passed Assembly Mar 11, signed Mar 27, 2026 | Effective: Jan 1, 2027 (Chapter 96 §3 replaced the original \"90th day\" effective clause)",
   "signed_text": "Original Dec 19, 2025; S.8828 passed Senate 58-1 (Jan 28, 2026), passed Assembly Mar 11, signed Mar 27, 2026",
   "effective_text": "Jan 1, 2027 (Chapter 96 §3 replaced the original \"90th day\" effective clause)",
@@ -302,12 +302,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-01T08:05:43Z",
-   "run_id": "update-20261101-0805",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "run_id": "update-20261201-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-01",
-  "last_changed": "2026-11-01",
+  "last_checked": "2026-12-01",
+  "last_changed": "2026-12-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-raise-act-chapter-699-of-2025-s-6953-b-a-6453-b-repealed-and-replaced-",
    "section_name": "Enacted state frontier-developer laws"
@@ -409,22 +409,17 @@
   "evidence": [
    {
     "field": "thresholds",
-    "quote": "providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon",
+    "quote": "\"Foundation model\" means an artificial intelligence model that is all of the following",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    },
    {
     "field": "thresholds",
-    "quote": "3. (a) \"Catastrophic risk\" means a foreseeable and material risk",
+    "quote": "trained on a broad data set;",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    },
    {
     "field": "thresholds",
-    "quote": "more than fifty people or more than one billion dollars in",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
-   },
-   {
-    "field": "thresholds",
-    "quote": "greater than 10^26 integer or floating-point operations",
+    "quote": "a foundation model that was trained using a quantity of computing power greater than 10^26",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    },
    {
@@ -434,32 +429,17 @@
    },
    {
     "field": "penalties",
-    "quote": "in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation",
+    "quote": "the failure by a frontier developer to meet the standards of, or comply with the requirements stated by",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    },
    {
     "field": "penalties",
-    "quote": "where a large frontier developer fails to publish or transmit a compliant document required to be published or transmitted",
+    "quote": "shall constitute a violation of this article",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    },
    {
     "field": "penalties",
-    "quote": "§ 1427. Violations. 1. The attorney general may bring a civil action",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
-   },
-   {
-    "field": "penalties",
-    "quote": "a civil penalty of one thousand dollars for each day the entity",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
-   },
-   {
-    "field": "penalties",
-    "quote": "§ 1428. Large frontier developer disclosure. 1. Except as otherwise",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
-   },
-   {
-    "field": "penalties",
-    "quote": "§ 1421. Transparency requirements. 1. A large frontier developer shall",
+    "quote": "§ 1422. Reporting. 1. The office shall establish a mechanism",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
    }
   ],
@@ -474,21 +454,16 @@
     ]
    }
   },
-  "summary_line": "Requires frontier AI developers to publish transparency reports and report safety incidents, and large ones to publish safety frameworks and file disclosure statements.",
-  "thirty_seconds": {
-   "a": "Frontier developers whose models are developed, deployed or operated in whole or in part in New York; large ones (over $500,000,000 in revenue) have added duties. Colleges and Empire AI Consortium are exempt.",
-   "b": "Publish transparency reports and report critical safety incidents within 72 hours. Large developers also publish a frontier AI framework and file a disclosure statement every 2 years.",
-   "c": "The Attorney General can seek up to $1,000,000 for a first violation and $3,000,000 for later ones. The Department of Financial Services office can levy $1,000 per day for no disclosure statement."
-  },
-  "key_facts": {
-   "enforced_by": "Attorney General; DFS state office"
-  },
-  "display_name": "NY RAISE Act",
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "de2f8b8fa388b4e063f0d2292a4d3951f3ba2a0e2f501e574887de0bf056e0f2"
+   "method": "agent",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "4e9a8105bc233af1398b914111ea49e54e99280e49f53ba757c96418107393a7"
+  },
+  "summary_line": "Requires frontier AI developers to publish safety frameworks and transparency reports and to report critical safety incidents to a new state office in the Department of Financial Services.",
+  "display_name": "RAISE Act",
+  "key_facts": {
+   "enforced_by": "AG civil action, DFS office"
   }
  },
  {
@@ -2057,7 +2032,7 @@
   "title": "H.B. 4705 — AI Public Safety and Child Protection Transparency Act",
   "short_name": "IL HB 4705 / SB 3261",
   "sponsor_text": "Rep. Daniel Didech (D); Senate companion S.B. 3261, sponsored by Sen. Mary Edly-Allen (D) and co-sponsors",
-  "mechanism": "A hybrid bill. Large frontier developers and large chatbot providers would publish a public-safety and child-protection plan and post any changes within 30 days. Frontier developers would report critical safety incidents to the Attorney General within 15 days, or within 24 hours to an appropriate authority if there is imminent risk of death or serious physical injury. Chatbot providers would report child-safety incidents to the Attorney General within 15 days. It adds whistleblower protections, yearly third-party audits of large frontier developers, and Attorney General rulemaking. A large frontier developer could not use or deploy a frontier model if doing so would pose an unreasonable catastrophic risk. Civil penalties: up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers.",
+  "mechanism": "A hybrid bill. Large frontier developers and large chatbot providers would publish a public-safety and child-protection plan and post any changes within 30 days. Frontier developers would report critical safety incidents to the Attorney General within 15 days, or within 24 hours to an appropriate authority if there is imminent risk of death or serious physical injury. Chatbot providers would report child-safety incidents to the Attorney General within 15 days. It adds whistleblower protections, yearly third-party audits of large frontier developers, and Attorney General rulemaking. A large frontier developer could not use or deploy a frontier model if doing so would pose an unreasonable catastrophic risk. Civil penalties: up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers. Civil penalties are recovered in a civil action brought by the Attorney General.",
   "thresholds": "10²⁶ ops (computing for original training run plus any subsequent fine-tuning, reinforcement learning, or other material modifications); large frontier developer = ≥$500M annual revenue including affiliates; large chatbot provider = ≥$25M annual revenue including affiliates; a covered chatbot must also have ≥1M monthly active users and be foreseeably accessible by minors",
   "penalties": null,
   "status_text": "H.B. 4705 was sent back to the Rules Committee Mar. 27, 2026; S.B. 3261 was sent back to the Assignments Committee May 22, 2026. Both are stalled.",
@@ -2113,12 +2088,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-02T00:05:45Z",
-   "run_id": "update-20261102-0005",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "run_id": "update-20261201-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-12",
-  "last_changed": "2026-11-02",
+  "last_checked": "2026-12-01",
+  "last_changed": "2026-12-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-b-4705-ai-public-safety-and-child-protection-transparency-act",
    "section_name": "Pending, stalled and failed state bills"
@@ -2225,11 +2200,6 @@
   },
   "evidence": [
    {
-    "field": "mechanism",
-    "quote": "A large frontier developer shall not use or deploy a frontier model if doing so would pose unreasonable catastrophic risk.",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114"
-   },
-   {
     "field": "thresholds",
     "quote": "The quantity of computing power described in this definition shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114"
@@ -2243,6 +2213,11 @@
     "field": "thresholds",
     "quote": "who, together with the provider's affiliates, collectively have an annual revenue of at least $25,000,000",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114"
+   },
+   {
+    "field": "mechanism",
+    "quote": "A civil penalty described in this Section shall be recovered in a civil action brought by the Attorney General.",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114"
    }
   ],
   "identifiers": {
@@ -2254,21 +2229,21 @@
     ]
    }
   },
-  "summary_line": "Would require large frontier AI developers and large chatbot providers to publish safety and child-protection plans and report safety incidents to the Attorney General.",
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "9f5d0759c1f642f39cf8e5c3e4ab85de56cb438dacadb5def53c163566858e64"
+  },
   "thirty_seconds": {
-   "a": "Frontier AI developers (models trained with more than 10^26 operations) and large chatbot providers. Large means $500,000,000 or more in annual revenue for developers, $25,000,000 for chatbot providers.",
-   "b": "Would require a published safety plan and incident reports to the Attorney General within 15 days. Imminent risk of death or serious injury would need disclosure within 24 hours. Large developers would need yearly audits.",
-   "c": "Civil penalties up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers."
+   "a": "Large frontier developers (at least $500,000,000 annual revenue) and large chatbot providers (at least $25,000,000 annual revenue, 1M monthly users, accessible by minors).",
+   "b": "Publish a public safety and child protection plan, report incidents to the Attorney General within 15 days, and get a yearly third-party audit (frontier developers).",
+   "c": "Civil penalties of up to $1,000,000 per violation for frontier developers and $50,000 for chatbot providers, recovered by the Attorney General."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "1cdf6cb72ed078824e13fee30d8d9f491bee5ea286acd3ba79e656ad182d0231"
-  }
+  "summary_line": "Would require large frontier AI developers and large chatbot providers to publish safety plans, report serious incidents to the Attorney General, and face civil penalties."
  },
  {
   "id": 11,
@@ -10598,7 +10573,7 @@
     "text": "Defendants' response to the complaint due",
     "clause": "Defendants' response to the complaint due",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    }
   ],
   "sources": [
@@ -11947,7 +11922,7 @@
   "short_name": "CT P.A. 26-15 (omnibus)",
   "sponsor_text": "",
   "mechanism": "A 39-section online-safety law. Most of it covers other topics: AI in hiring and employment (including AI disclosure in layoff (WARN) notices), companion chatbots, content provenance, social media and a regulatory sandbox. The frontier-AI parts: a \"frontier developer\" does business in Connecticut and trains with more than 10²⁶ FLOPs; a \"large frontier developer\" also has more than $500M in revenue. From Oct. 1, 2026, frontier developers may not retaliate against employees who report catastrophic-risk concerns. By Jan. 1, 2027, large frontier developers must run anonymous internal reporting channels, with reports to officers and directors quarterly unless they allege those officers' wrongdoing. The whistleblower duties carry a civil penalty of up to $1,000 per violation, in an Attorney General action in Hartford superior court, and the Attorney General also recovers fees. The law also sets up a pilot for independent verification organizations (IVOs), run by the Department of Consumer Protection through June 30, 2030 (see the related entries). There is no developer framework, transparency-report, incident-reporting or audit mandate. The employment-AI sections (Secs. 8–11) are enforced only by the Attorney General under the state's unfair trade practices law (CUTPA), with a 60-day cure period through 2027.",
-  "thresholds": null,
+  "thresholds": "Frontier developer: a person doing business in the state that trains or intends to train a foundation model using over 10^26 integer or floating-point operations, including for fine-tuning or other material modifications. Large frontier developer: a frontier developer that, together with all persons under common control with it, had annual gross revenues in excess of five hundred million dollars for the most recently completed calendar year.",
   "penalties": null,
   "status_text": "Status: Passed May 1, 2026 (Senate 32–4, House 131–17); signed May 27, 2026.",
   "signed_text": null,
@@ -12002,12 +11977,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-01T08:05:43Z",
-   "run_id": "update-20261101-0805",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "run_id": "update-20261201-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-01",
-  "last_changed": "2026-11-01",
+  "last_checked": "2026-12-01",
+  "last_changed": "2026-12-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-b-5-connecticut-ai-responsibility-and-transparency-act-public-act-26",
    "section_name": "Adjacent provisions inside broader AI laws"
@@ -12022,6 +11997,26 @@
     "field": "mechanism",
     "quote": "the state shall be entitled to recover, when the state is the prevailing party, the costs of investigation, expert witness fees, costs of the action and reasonable attorneys' fees",
     "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
+   },
+   {
+    "field": "thresholds",
+    "quote": "uses, or intends to use, a quantity of computing power that is greater than 10^26 integer or",
+    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
+   },
+   {
+    "field": "thresholds",
+    "quote": "inclusive of any computing power used for original training and for any fine-tuning",
+    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
+   },
+   {
+    "field": "thresholds",
+    "quote": "together with all persons who either directly or indirectly through one or more intermediaries control, are controlled by or are under common control with such frontier developer",
+    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
+   },
+   {
+    "field": "thresholds",
+    "quote": "had annual gross revenues in excess of five hundred million dollars for the most recently completed calendar year",
+    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
    }
   ],
   "identifiers": {
@@ -12032,22 +12027,22 @@
     ]
    }
   },
-  "summary_line": "Bars retaliation against employees who report catastrophic-risk concerns at frontier AI developers and requires large ones to run anonymous internal reporting channels.",
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-12-01T00:05:58Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "b76ec2774a146497c447ba39156e4ef20fa45fc17afabf0d9699d41f81b999fb"
+  },
+  "summary_line": "Bars frontier AI developers from retaliating against employees who report catastrophic-risk concerns and requires large ones to run anonymous internal reporting channels.",
   "thirty_seconds": {
-   "a": "Frontier developers doing business in CT that train with more than 10²⁶ FLOPs; large frontier developers have more than $500M in revenue.",
-   "b": "Frontier developers may not retaliate against employees reporting catastrophic-risk concerns (from Oct. 1, 2026). Large ones must run anonymous internal reporting channels by Jan. 1, 2027.",
-   "c": "Civil penalty of up to $1,000 per violation of the whistleblower duties, in an AG action in Hartford superior court; the AG also recovers fees."
+   "a": "Frontier developers doing business in Connecticut that train with more than 10^26 operations; large ones also have over $500M in revenue.",
+   "b": "Since Oct. 1, 2026, no retaliation against employees who report catastrophic-risk concerns. By Jan. 1, 2027, large developers need anonymous internal reporting channels.",
+   "c": "A civil penalty of up to $1,000 per violation in an Attorney General action in Hartford superior court, plus recovery of fees."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "display_name": "C.A.R.T. Act",
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "b0045da0dd6ac445c58b20b4402e400904fd5bd82e0747c0478d79571f5207a4"
-  }
+  "display_name": "C.A.R.T. Act"
  },
  {
   "id": 84,
