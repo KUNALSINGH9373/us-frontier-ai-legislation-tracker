@@ -162,3 +162,15 @@
 {"at":"2026-12-02T16:07:34.694Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261202-1605","input":3372,"output":1268,"cost":0.0009712}
 {"at":"2026-12-02T16:07:38.733Z","role":"generator","model":"claude-sonnet-5-5","itemId":"press-news:ee787a231ca630e7","input":1304,"output":511,"cost":0.007718}
 {"at":"2026-12-02T16:07:41.632Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"press-news:ee787a231ca630e7","input":1590,"output":220,"cost":0.01076}
+{"at":"2026-12-02T20:06:48.850Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":3819,"output":1201,"cost":0.0009824}
+{"at":"2026-12-02T20:07:18.424Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/s/5785","input":17211,"output":1862,"cost":0.053042}
+{"at":"2026-12-02T20:08:29.505Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/hr/10152","input":16404,"output":13586,"cost":0.168668}
+{"at":"2026-12-02T20:09:21.085Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/hr/10152","input":25389,"output":10272,"cost":0.153498}
+{"at":"2026-12-02T20:09:33.060Z","role":"scope_judge","model":"claude-opus-5-5","itemId":"congress_gov:119/hr/10152","input":6145,"output":1203,"cost":0.04864}
+{"at":"2026-12-02T20:09:59.867Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"congress_gov:119/hr/10152","input":15818,"output":3093,"cost":0.125132}
+{"at":"2026-12-02T20:10:47.625Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/hr/10152","input":25326,"output":9940,"cost":0.150052}
+{"at":"2026-12-02T20:11:09.143Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"congress_gov:119/hr/10152","input":16115,"output":2581,"cost":0.11608}
+{"at":"2026-12-02T20:11:35.961Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":4542,"output":1177,"cost":0.0010427000000000001}
+{"at":"2026-12-02T20:11:42.097Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-02","input":2834,"output":753,"cost":0.013198000000000001}
+{"at":"2026-12-02T20:11:47.274Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-02","input":4083,"output":586,"cost":0.014026}
+{"at":"2026-12-02T20:11:52.407Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261202-2005","input":4289,"output":1046,"cost":0.0009519000000000001}
