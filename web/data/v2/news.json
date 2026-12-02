@@ -1826,6 +1826,63 @@
      "source_url": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369"
     }
    ]
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "federal",
+   "title": "H.R. 11069 referred to committee",
+   "body": "H.R. 11069 was referred to committee on November 18, 2026. Status: In committee.",
+   "links": [
+    {
+     "t": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Tech — official record",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+    }
+   ],
+   "check": "From the official record (congress_gov), written by code from its fields with fixed wording.",
+   "tracker": "h-r-11069-secure-it-act",
+   "origin": "automated",
+   "verification": {
+    "method": "official-record",
+    "checked_at": "2026-12-02T04:05:51.024Z"
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Referred to the House Committee on Homeland Security",
+     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+    }
+   ],
+   "event_key": "US|h-r-11069-secure-it-act|referral-committee|2026-11-18#HR11069",
+   "class": "referral-committee",
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "statements": [],
+   "history": [
+    {
+     "at": "2026-12-02T00:05:55.058Z",
+     "change": "created",
+     "from": null,
+     "to": "pending"
+    },
+    {
+     "at": "2026-12-02T00:05:55.058Z",
+     "change": "withdrawn",
+     "from": "pending",
+     "to": "withdrawn"
+    },
+    {
+     "at": "2026-12-02T03:37:44.503Z",
+     "change": "back in the official record",
+     "from": "withdrawn",
+     "to": "pending"
+    },
+    {
+     "at": "2026-12-02T04:05:51.024Z",
+     "change": "status",
+     "from": "pending",
+     "to": "confirmed"
+    }
+   ]
   }
  ]
 }
