@@ -1607,6 +1607,63 @@
    "check": "Checked against the court docket."
   },
   {
+   "date": "2026-11-18",
+   "kind": "federal",
+   "title": "H.R. 11069 referred to committee",
+   "body": "H.R. 11069 was referred to committee on November 18, 2026. Status: In committee.",
+   "links": [
+    {
+     "t": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Tech — official record",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+    }
+   ],
+   "check": "From the official record (congress_gov), written by code from its fields with fixed wording.",
+   "tracker": "h-r-11069-secure-it-act",
+   "origin": "automated",
+   "verification": {
+    "method": "official-record",
+    "checked_at": "2026-12-02T04:05:51.024Z"
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Referred to the House Committee on Homeland Security",
+     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+    }
+   ],
+   "event_key": "US|h-r-11069-secure-it-act|referral-committee|2026-11-18#HR11069",
+   "class": "referral-committee",
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "statements": [],
+   "history": [
+    {
+     "at": "2026-12-02T00:05:55.058Z",
+     "change": "created",
+     "from": null,
+     "to": "pending"
+    },
+    {
+     "at": "2026-12-02T00:05:55.058Z",
+     "change": "withdrawn",
+     "from": "pending",
+     "to": "withdrawn"
+    },
+    {
+     "at": "2026-12-02T03:37:44.503Z",
+     "change": "back in the official record",
+     "from": "withdrawn",
+     "to": "pending"
+    },
+    {
+     "at": "2026-12-02T04:05:51.024Z",
+     "change": "status",
+     "from": "pending",
+     "to": "confirmed"
+    }
+   ]
+  },
+  {
    "origin": "authored",
    "verification": {
     "method": "session",
@@ -1828,59 +1885,48 @@
    ]
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "kind": "federal",
-   "title": "H.R. 11069 referred to committee",
-   "body": "H.R. 11069 was referred to committee on November 18, 2026. Status: In committee.",
+   "title": "Nvidia general counsel Tim Teter faces closed-door questioning from House lawmakers on export-control compliance",
+   "body": "Bloomberg reports that Nvidia General Counsel Tim Teter entered a closed-door briefing with US House lawmakers demanding answers about the company's export-control compliance. Bloomberg says this came a day after CEO Jensen Huang acknowledged some chips had been diverted to China. Politico reports Huang said the buck for decision-making stopped with Teter.",
+   "basis": "press",
    "links": [
     {
-     "t": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Tech — official record",
-     "u": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
+     "t": "The New York Times: Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
+     "u": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+    },
+    {
+     "t": "Politico: Nvidia’s top lawyer arrives to testify on Capitol Hill as Jensen Huang makes the rounds",
+     "u": "https://www.politico.com/live-updates/2026/12/02/congress/nvidia-general-counsel-tim-teter-capitol-hill-01188308"
+    },
+    {
+     "t": "Bloomberg: Lawmakers Start Grilling Nvidia’s Top Lawyer Over Compliance",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
     }
    ],
-   "check": "From the official record (congress_gov), written by code from its fields with fixed wording.",
-   "tracker": "h-r-11069-secure-it-act",
+   "check": "From press reports (The New York Times, Politico, Bloomberg); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
    "origin": "automated",
    "verification": {
-    "method": "official-record",
-    "checked_at": "2026-12-02T04:05:51.024Z"
+    "method": "agent",
+    "checked_at": "2026-12-02T16:05:56Z",
+    "run_id": "update-20261202-1605",
+    "rounds": 1
    },
    "evidence": [
     {
      "field": "body",
-     "quote": "Referred to the House Committee on Homeland Security",
-     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069"
-    }
-   ],
-   "event_key": "US|h-r-11069-secure-it-act|referral-committee|2026-11-18#HR11069",
-   "class": "referral-committee",
-   "status": "confirmed",
-   "jurisdiction": "US",
-   "statements": [],
-   "history": [
-    {
-     "at": "2026-12-02T00:05:55.058Z",
-     "change": "created",
-     "from": null,
-     "to": "pending"
+     "quote": "General Counsel Tim Teter entered a closed-door briefing with US House lawmakers who are demanding answers about the chipmaker’s compliance with export controls",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
     },
     {
-     "at": "2026-12-02T00:05:55.058Z",
-     "change": "withdrawn",
-     "from": "pending",
-     "to": "withdrawn"
+     "field": "body",
+     "quote": "a day after the chipmaker’s CEO Jensen Huang acknowledged that the some of the company’s chips had been diverted to China",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
     },
     {
-     "at": "2026-12-02T03:37:44.503Z",
-     "change": "back in the official record",
-     "from": "withdrawn",
-     "to": "pending"
-    },
-    {
-     "at": "2026-12-02T04:05:51.024Z",
-     "change": "status",
-     "from": "pending",
-     "to": "confirmed"
+     "field": "body",
+     "quote": "CEO Jensen Huang repeatedly said Tuesday that the buck for decision-making at Nvidia stopped with Tim Teter.",
+     "source_url": "https://www.politico.com/live-updates/2026/12/02/congress/nvidia-general-counsel-tim-teter-capitol-hill-01188308"
     }
    ]
   }
