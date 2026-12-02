@@ -4654,7 +4654,7 @@
   "title": "S.B. 5 / Public Act 26-15 — IVO pilot program",
   "short_name": "CT P.A. 26-15 IVO pilot",
   "sponsor_text": "Sen. Martin M. Looney (D), lead sponsor, with co-sponsors",
-  "mechanism": "Section 33 of the act, effective July 1, 2027, sets up a pilot program for independent verification organizations (IVOs), run by the Department of Consumer Protection through June 30, 2030. No more than five IVOs may take part, each under a memorandum of understanding with the department. The act covers how IVOs apply and are designated, annual reporting, reassessment and suspension, and public transparency. It also sets rules for how a verification may be used in court. A verification may be offered as evidence only in private lawsuits for personal injury or property damage. It may not be used in enforcement actions by the Attorney General or state agencies, and it does not create a presumption, inference or defense there. These evidence rules do not apply to wilful, wanton or reckless conduct, misrepresentation, or failure to carry out corrective action. This is an operating pilot, not just a study. The department must evaluate the pilot with UConn's Institute for Municipal and Regional Policy by Dec. 31, 2028, and the Institute must report the results to the legislature's consumer protection committee by January 31, 2029.",
+  "mechanism": "Section 33 of the act, effective July 1, 2027, sets up a pilot program for independent verification organizations (IVOs), run by the Department of Consumer Protection through June 30, 2030. No more than five IVOs may take part, each under a memorandum of understanding with the department. The act covers how IVOs apply and are designated, annual reporting, reassessment and suspension, and public transparency. It also sets rules for how a verification may be used in court. A verification may be offered as evidence only in private lawsuits for personal injury or property damage caused by an artificial intelligence model, and only to the extent such action relates to a specific harm or risk within such verification's state-approved scope. It may not be used in enforcement actions by the Attorney General or state agencies, and it does not create a presumption, inference or defense there. These evidence rules do not apply to wilful, wanton or reckless conduct, misrepresentation, or failure to carry out corrective action. This is an operating pilot, not just a study. The department must evaluate the pilot with UConn's Institute for Municipal and Regional Policy by Dec. 31, 2028, and the Institute must report the results to the legislature's consumer protection committee by January 31, 2029.",
   "thresholds": null,
   "penalties": null,
   "status_text": "Enacted May 27, 2026.",
@@ -4696,12 +4696,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-02T00:05:45Z",
-   "run_id": "update-20261102-0005",
+   "checked_at": "2026-12-02T00:05:55Z",
+   "run_id": "update-20261202-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-02",
-  "last_changed": "2026-11-02",
+  "last_checked": "2026-12-02",
+  "last_changed": "2026-12-02",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-b-5-public-act-26-15-ivo-pilot-program-r",
    "section_name": "State IVO / AI-auditor licensing measures"
@@ -4709,7 +4709,12 @@
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "Not later than January 31, 2029, the Institute for Municipal and Regional Policy at The University of Connecticut shall submit a report",
+    "quote": "claims for personal injury or property damage caused by an artificial intelligence model",
+    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
+   },
+   {
+    "field": "mechanism",
+    "quote": "and only to the extent such action relates to a specific harm or risk within such verification's state-approved scope",
     "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026"
    }
   ],
@@ -4721,21 +4726,15 @@
     ]
    }
   },
-  "summary_line": "Creates a state pilot program for independent verification organizations (IVOs), run from July 1, 2027 to June 30, 2030 by the Department of Consumer Protection.",
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-12-02T00:05:55Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "9f9c1812df1a89655c45ca447dbf1207d3d86a8f5736e0be5002760ffdf5c0ad"
+  },
+  "summary_line": "Sets up a Department of Consumer Protection pilot for up to five independent verification organizations and limits how their verifications may be used in court.",
   "key_facts": {
    "enforced_by": "Department of Consumer Protection"
-  },
-  "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "a3980cb399023d28a7b633245bac6c5e7c7a06fa034ac690a6324abead9572ce"
-  },
-  "display_name": "Connecticut AI verification pilot program (Public Act 26-15)",
-  "thirty_seconds": {
-   "a": "AI developers verified by one of up to five state-approved independent verification organizations (IVOs), and the IVOs themselves.",
-   "b": "The Department of Consumer Protection runs the pilot from July 1, 2027 to June 30, 2030, approving IVOs and overseeing their reporting.",
-   "c": "No fines on developers. A verification may be used as evidence only in private injury or property lawsuits, not in state enforcement."
   }
  },
  {
@@ -16206,7 +16205,7 @@
   "title": "S. 4762 — Generative AI Terrorism Risk Assessment Act",
   "short_name": "Generative AI Terrorism Risk Assessment Act",
   "sponsor_text": "Sen. Rick Scott (R-FL)",
-  "mechanism": "Each unclassified portion posted under clause (i) may not contain information designated as For Official Use Only or information that otherwise would not be publicly available under section 552 of title 5, United States Code (the Freedom of Information Act), or other applicable law.; The Secretary, in consultation with the Director of National Intelligence, must submit to the appropriate congressional committees an assessment of terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism, not later than 1 year after enactment and annually thereafter for 5 years.; Each assessment must include an analysis of incidents in the immediately preceding calendar year in which a foreign terrorist organization or individual used or attempted to use generative artificial intelligence to spread violent extremist messaging and radicalize or recruit individuals to violence, or to enhance the ability to develop or deploy chemical, biological, radiological, or nuclear weapons.; Each assessment must include recommendations on appropriate measures to counter terrorism threats to the United States posed by the foreign terrorist organization or individual.; The Secretary must coordinate each assessment to ensure compliance with applicable law and protections relating to the privacy, civil rights, and civil liberties of individuals.; Each assessment may be informed by existing products of the Department of Homeland Security, as appropriate.; Each assessment must be submitted in unclassified form.; Each assessment may include a classified annex.; The Secretary must post the unclassified portion of each assessment on a publicly available website of the Department of Homeland Security.; The Secretary must brief the appropriate congressional committees on each assessment not later than 30 days after its submission.; The head of any other relevant Federal department or agency must join the Secretary for the briefing if the appropriate congressional committee, in consultation with the Secretary, determines it is appropriate.; The Secretary must review information on terrorism threats posed by the use of generative artificial intelligence for terrorism that is gathered by State and major urban area fusion centers and the National Network of Fusion Centers.; The Secretary must incorporate the information described in subparagraph (A), as appropriate, into Department of Homeland Security information on the use of generative artificial intelligence for terrorism.; The Secretary must ensure the information described in subparagraph (A) is disseminated to State and major urban area fusion centers and the National Network of Fusion Centers.; In carrying out paragraph (1), the entities described in paragraph (3) must share with the Secretary information on terrorism threats posed by the use of generative artificial intelligence for terrorism.",
+  "mechanism": "Each unclassified portion posted under clause (i) may not contain information designated as For Official Use Only or information that otherwise would not be publicly available under section 552 of title 5, United States Code (the Freedom of Information Act), or other applicable law.; The Secretary, in consultation with the Director of National Intelligence, must submit to the appropriate congressional committees an assessment of terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism, not later than 1 year after enactment and annually thereafter for 5 years.; Each assessment must include an analysis of incidents in the immediately preceding calendar year in which a foreign terrorist organization or individual used or attempted to use generative artificial intelligence to spread violent extremist messaging and facilitate the ability to radicalize and recruit individuals to violence, or to enhance the ability to develop or deploy chemical, biological, radiological, or nuclear weapons.; Each assessment must include recommendations on appropriate measures to counter terrorism threats to the United States posed by the foreign terrorist organization or individual.; The Secretary must coordinate each assessment to ensure compliance with applicable law and protections relating to the privacy, civil rights, and civil liberties of individuals.; Each assessment may be informed by existing products of the Department of Homeland Security, as appropriate.; Each assessment must be submitted in unclassified form.; Each assessment may include a classified annex.; The Secretary must post the unclassified portion of each assessment on a publicly available website of the Department of Homeland Security.; The Secretary must brief the appropriate congressional committees on each assessment not later than 30 days after its submission.; The head of any other relevant Federal department or agency must join the Secretary for the briefing if the appropriate congressional committee, in consultation with the Secretary, determines it is appropriate.; The Secretary must review information on terrorism threats posed by the use of generative artificial intelligence for terrorism that is gathered by State and major urban area fusion centers and the National Network of Fusion Centers.; The Secretary must incorporate the information described in subparagraph (A), as appropriate, into Department of Homeland Security information on the use of generative artificial intelligence for terrorism.; The Secretary must ensure the information described in subparagraph (A) is disseminated to State and major urban area fusion centers and the National Network of Fusion Centers.; In carrying out paragraph (1), the entities described in paragraph (3) must share with the Secretary information on terrorism threats posed by the use of generative artificial intelligence for terrorism.",
   "thresholds": "Means the Senate Committees on Homeland Security and Governmental Affairs, Select Committee on Intelligence, and Commerce, Science, and Transportation, and the House Committees on Homeland Security, Permanent Select Committee on Intelligence, and Energy and Commerce.; Means the class of artificial intelligence models that emulate the structure and characteristics of input data in order to generate derived synthetic content, including images, videos, audio, text, and other digital content.; The bill defines \"terrorist organization\" as any entity designated as a foreign terrorist organization pursuant to section 219 of the Immigration and Nationality Act (8 U.S.C. 1189).; Has the meaning given in section 2 of the Homeland Security Act of 2002 (6 U.S.C. 101).; Has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).; The Office of the Director of National Intelligence, the Federal Bureau of Investigation, members of the intelligence community, and any other relevant Federal department or agency the Secretary determines necessary.; Means a decentralized arrangement of fusion centers intended to enhance the ability of individual State and local fusion centers to leverage the capabilities and expertise of all such fusion centers for the purpose of enhancing analysis and homeland security information sharing nationally.; Means the Secretary of Homeland Security.",
   "penalties": null,
   "status_text": "Introduced / status: June 11, 2026; Read twice and referred to the Committee on Homeland Security and Governmental Affairs (June 11, 2026)",
@@ -16228,6 +16227,11 @@
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762",
     "kind": "primary",
     "retrieved_at": "2026-12-01T16:06:37Z"
+   },
+   {
+    "label": "Bill text (official)",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762/text",
+    "kind": "primary"
    }
   ],
   "confidence": {
@@ -16280,126 +16284,6 @@
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
    },
    {
-    "field": "mechanism",
-    "quote": "Not later than 1 year after the date of enactment of this Act, and annually thereafter for 5 years, the Secretary, in consultation with the Director of National Intelligence, shall submit to the appropriate congressional committees an assessment of terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(A) An analysis of incidents during the immediately preceding calendar year in which a foreign terrorist organization or individual has used or attempted to use generative artificial intelligence to carry out the following: (i) Spread violent extremist messaging and facilitate the ability to radicalize and recruit individuals to violence. (ii) Enhance the ability of the foreign terrorist organization or individual to develop or deploy chemical, biological, radiological, or nuclear weapons.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1) shall include the following:",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(B) Recommendations on appropriate measures to counter terrorism threats to the United States posed by the foreign terrorist organization or individual.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1) shall include the following:",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(A) shall be coordinated by the Secretary to ensure compliance with applicable law and protections relating to the privacy, civil rights, and civil liberties of individuals;",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1)--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(B) may be informed by existing products of the Department of Homeland Security, as appropriate.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1)--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1) shall be submitted in unclassified form, but may include a classified annex.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each terrorism threat assessment under paragraph (1) shall be submitted in unclassified form, but may include a classified annex.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "The Secretary shall post on a publicly available website of the Department of Homeland Security the unclassified portion of each terrorism threat assessment under paragraph (1).",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Each unclassified portion described in clause (i) shall not contain information that-- (I) is designated as For Official Use Only; or (II) otherwise would not be publicly available pursuant to section 552 of title 5, United States Code (commonly known as the ``Freedom of Information Act''), or other applicable law.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(A) the Secretary shall brief the appropriate congressional committees regarding the assessment;",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Not later than 30 days after the submission of each terrorism threat assessment under paragraph (1)--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(B) the head of any other relevant Federal department or agency shall join the Secretary for a briefing described in subparagraph (A) if the appropriate congressional committee, in consultation with the Secretary, determines it is appropriate.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Not later than 30 days after the submission of each terrorism threat assessment under paragraph (1)--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(A) review information relating to terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism that is gathered by State and major urban area fusion centers and the National Network of Fusion Centers;",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "The Secretary shall--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(B) incorporate the information described in subparagraph (A), as appropriate, into the information of the Department of Homeland Security relating to the use of generative artificial intelligence for terrorism;",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "The Secretary shall--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(C) ensure the dissemination to State and major urban area fusion centers and the National Network of Fusion Centers of the information described in subparagraph (A).",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "The Secretary shall--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "In carrying out paragraph (1), the entities described in paragraph (3) shall share with the Secretary information regarding terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
     "field": "effective_text",
     "quote": "Not later than 1 year after the date of enactment of this Act, and annually thereafter for 5 years, the Secretary, in consultation with the Director of National Intelligence, shall submit to the appropriate congressional committees an assessment of terrorism threats to the United States posed by the use of generative artificial intelligence for terrorism.",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
@@ -16412,16 +16296,6 @@
    {
     "field": "effective_text",
     "quote": "Not later than 30 days after the submission of each terrorism threat assessment under paragraph (1)--",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "(1) the heightened terrorism threat landscape and the increasing utilization of generative artificial intelligence by foreign terrorist organizations represent a national security threat, and the challenges posed by that threat are not well understood; and (2) the Department of Homeland Security, in consultation with the Office of the Director of National Intelligence, must take steps to recognize, assess, and address the national security threat described in paragraph (1), thereby reducing risks to the people of the United States.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
-   },
-   {
-    "field": "mechanism",
-    "quote": "It is the sense of Congress that--",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
    },
    {
@@ -16433,6 +16307,11 @@
     "field": "section",
     "quote": "(A) An analysis of incidents during the immediately preceding calendar year in which a foreign terrorist organization or individual has used or attempted to use generative artificial intelligence to carry out the following: (i) Spread violent extremist messaging and facilitate the ability to radicalize and recruit individuals to violence. (ii) Enhance the ability of the foreign terrorist organization or individual to develop or deploy chemical, biological, radiological, or nuclear weapons.",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762"
+   },
+   {
+    "field": "mechanism",
+    "quote": "Spread violent extremist messaging and facilitate the ability to radicalize and recruit individuals to violence.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762/text"
    }
   ],
   "origin": "automated",
@@ -16449,12 +16328,12 @@
   },
   "verification": {
    "method": "agent",
-   "checked_at": "2026-12-01T16:06:46Z",
-   "run_id": "run-20261201-1606-789a",
-   "rounds": 2
+   "checked_at": "2026-12-02T00:05:55Z",
+   "run_id": "update-20261202-0005",
+   "rounds": 1
   },
-  "last_checked": "2026-12-01",
-  "last_changed": "2026-12-01",
+  "last_checked": "2026-12-02",
+  "last_changed": "2026-12-02",
   "duties": {
    "framework": {
     "value": "not_in_bill",
@@ -16801,17 +16680,17 @@
     "Sec. 4(b)(3): the heading reads \"Entitles described\"; the text refers to \"entities described in this paragraph\"."
    ]
   },
-  "summary_line": "Would require the Secretary of Homeland Security to assess annually for 5 years how terrorists use generative AI, and to report to Congress and the public.",
-  "thirty_seconds": {
-   "a": "The Secretary of Homeland Security, working with the Director of National Intelligence; the FBI and intelligence agencies must share information with the Secretary.",
-   "b": "Submit an assessment of terrorism threats from generative AI within 1 year of enactment, then annually for 5 years, brief Congress within 30 days, and post the unclassified part online.",
-   "c": ""
-  },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-12-01T16:06:17Z",
+   "checked_at": "2026-12-02T00:05:55Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "42380f10440a3f9e3a24fd62bad283463160dac175474f10447e5222a2a9293c"
+   "basis_sha256": "dc21ed260aed4933ab2a529fdc8d00f5dc22940b16fae6efdeb2fd38e1058272"
+  },
+  "summary_line": "Would require the Secretary of Homeland Security to assess annually for 5 years how terrorists use generative AI, and to report to Congress.",
+  "thirty_seconds": {
+   "a": "The Secretary of Homeland Security, working with the Director of National Intelligence, plus the FBI and intelligence community members who must share information.",
+   "b": "Submit an assessment of generative AI terrorism threats within 1 year of enactment, then annually for 5 years. Brief Congress within 30 days and post the unclassified part online.",
+   "c": ""
   }
  },
  {

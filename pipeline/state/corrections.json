@@ -1,6 +1,6 @@
 {
  "_note": "Self-correction state (correct/run.mjs): the text each entry was last checked against and the outcome. Do not edit by hand.",
- "last_run": "2026-12-01",
+ "last_run": "2026-12-02",
  "items": {
   "h-r-9925-frontier-act": {
    "text_sha": "23c093a5a52488c819a4ad60817deb064bb466e07952e88856f36d542bf764e5",
@@ -364,7 +364,7 @@
   "ct-p-a-26-15-ivo-pilot": {
    "text_sha": "b928b7ab5df94d48ff02d3852373552145256074a7edaeb70f51b7c8e34c3929",
    "text_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026",
-   "checked_at": "2026-11-02",
+   "checked_at": "2026-12-02",
    "outcome": "corrected",
    "retry": false,
    "retries": 0
@@ -438,6 +438,23 @@
    "text_sha": "30205bdbe789226bd67d528a90015779fa76ceb0e050424c1c162cc263d7e74a",
    "text_url": "https://www.nysenate.gov/legislation/bills/2025/S10731",
    "checked_at": "2026-11-28",
+   "outcome": "corrected",
+   "retry": false,
+   "retries": 0
+  },
+  "h-r-11069-secure-it-act": {
+   "text_sha": "60db3a7837bd8a68f33a1fce66bf48c12bc5e15357e7500511c9fcda9ae8924c",
+   "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069/text",
+   "checked_at": "2026-12-02",
+   "outcome": "rejected",
+   "retry": true,
+   "retries": 1,
+   "reason": "not confirmed: The omission is real, but the proposed text drops \"or any other provision of law\" from the rule of construction, which narrows what SOURCE states and so misstates it."
+  },
+  "s-4762-generative-ai-terrorism-risk-assessment-act": {
+   "text_sha": "b0479167d5ee280baca5fadd4892ab4b95294188c4a926ed0f6d4aea6fac2ac8",
+   "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762/text",
+   "checked_at": "2026-12-02",
    "outcome": "corrected",
    "retry": false,
    "retries": 0
