@@ -1771,6 +1771,61 @@
      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "federal",
+   "title": "Nvidia CEO Huang questioned by four US lawmakers over alleged spy scandal, Bloomberg and Politico report",
+   "body": "Bloomberg reports that Nvidia CEO Jensen Huang is being grilled by four US lawmakers, and that he worked to defuse a spying scandal on Capitol Hill. Politico reports he is testifying about whether he risked national security by having an affair with an alleged Chinese spy, and that many in Congress remain skeptical.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Politico: Huang’s congressional ordeal only just begun",
+     "u": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369"
+    },
+    {
+     "t": "Politico: Trump admin official: White House not instructing Huang to assert privilege on the Hill",
+     "u": "https://www.politico.com/live-updates/2026/12/01/congress/privilege-for-huang-01186130"
+    },
+    {
+     "t": "Bloomberg: Nvidia Pitches Its Economic Might While Huang Faces Congress",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress"
+    },
+    {
+     "t": "Bloomberg: Pizzas Arrive at Huang’s Marathon Interview With US Lawmakers",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers"
+    }
+   ],
+   "check": "From press reports (Bloomberg, Politico); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-02T03:37:44Z",
+    "run_id": "update-20261202-0337",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Nvidia Corp. Chief Executive Officer Jensen Huang is being grilled by four US lawmakers.",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers"
+    },
+    {
+     "field": "body",
+     "quote": "While Chief Executive Officer Jensen Huang worked to defuse a spying scandal on Capitol Hill",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress"
+    },
+    {
+     "field": "body",
+     "quote": "The Nvidia chief is testifying before lawmakers about whether he risked national security by having an affair with an alleged Chinese spy.",
+     "source_url": "https://www.politico.com/live-updates/2026/12/01/congress/privilege-for-huang-01186130"
+    },
+    {
+     "field": "body",
+     "quote": "many in Congress remain skeptical",
+     "source_url": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369"
+    }
+   ]
   }
  ]
 }
