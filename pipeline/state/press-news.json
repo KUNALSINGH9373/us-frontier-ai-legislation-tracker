@@ -45,6 +45,17 @@
     "bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
    ],
    "why": null
+  },
+  "ebcda12899cf6b71": {
+   "at": "2026-12-03",
+   "decision": "publishable",
+   "event": "Senate Banking Committee hearing with Jensen Huang on Nvidia chip sales and national security concerns",
+   "keys": [
+    "nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+    "washingtonpost.com/technology/2026/12/03/read-jensen-huangs-opening-statement-senate-banking-committee",
+    "politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
+   ],
+   "why": null
   }
  },
  "used": {
@@ -105,6 +116,10 @@
   "nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html": "out_of_scope",
   "bloomberg.com/news/articles/2026-12-02/top-pentagon-official-defends-nvidia-as-america-s-crown-jewel": "out_of_scope",
   "bloomberg.com/news/videos/2026-12-02/bloomberg-tech-12-02-2026-video": "out_of_scope",
-  "bloomberg.com/news/videos/2026-12-02/pentagon-s-emil-michael-on-nvidia-and-ai-in-warfare-video": "out_of_scope"
+  "bloomberg.com/news/videos/2026-12-02/pentagon-s-emil-michael-on-nvidia-and-ai-in-warfare-video": "out_of_scope",
+  "nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html": "out_of_scope",
+  "nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html": "ebcda12899cf6b71",
+  "washingtonpost.com/technology/2026/12/03/read-jensen-huangs-opening-statement-senate-banking-committee": "ebcda12899cf6b71",
+  "politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931": "ebcda12899cf6b71"
  }
 }

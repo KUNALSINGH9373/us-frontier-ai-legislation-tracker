@@ -1929,6 +1929,52 @@
      "source_url": "https://www.politico.com/live-updates/2026/12/02/congress/nvidia-general-counsel-tim-teter-capitol-hill-01188308"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "federal",
+   "title": "Nvidia's Jensen Huang testifies before Senate amid national security allegations",
+   "body": "The New York Times reports that two dozen senators plan to question Nvidia's Huang over allegations that his affair with a Chinese executive created national security risks. Politico reports lawmakers' lists of questions seem to be growing amid allegations that Nvidia's foreign chip sales threatened national security.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "The New York Times: Jensen Huang Faces Senate Grilling in First Public Testimony",
+     "u": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+    },
+    {
+     "t": "The Washington Post: Read Jensen Huang’s opening statement to the Senate Banking Committee",
+     "u": "https://www.washingtonpost.com/technology/2026/12/03/read-jensen-huangs-opening-statement-senate-banking-committee/"
+    },
+    {
+     "t": "Politico: Capitol agenda: Huang’s Hill grilling is just beginning",
+     "u": "https://www.politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
+    }
+   ],
+   "check": "From press reports (The New York Times, The Washington Post, Politico); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-03T12:05:57Z",
+    "run_id": "update-20261203-1205",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.",
+     "source_url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+    },
+    {
+     "field": "body",
+     "quote": "the longer lawmakers’ lists of questions seem to be growing.",
+     "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
+    },
+    {
+     "field": "body",
+     "quote": "allegations its foreign chip sales have threatened national security",
+     "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
+    }
+   ]
   }
  ]
 }
