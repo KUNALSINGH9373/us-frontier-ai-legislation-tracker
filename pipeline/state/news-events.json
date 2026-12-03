@@ -28,7 +28,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 271,
+   "stable_runs": 272,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-11T12:05:48.023Z",
    "facts_digest": "29a119a182b41cc1",
@@ -76,7 +76,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 271,
+   "stable_runs": 272,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-11T12:05:48.023Z",
    "facts_digest": "0ca8dda222baa9b2",
@@ -120,7 +120,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 271,
+   "stable_runs": 272,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-09T08:05:44.066Z",
    "facts_digest": "0ba506c37c8914c4",
@@ -168,9 +168,9 @@
      "hash": "89ccaa83a68fe096"
     }
    ],
-   "status": "confirmed",
+   "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 0,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-09T08:05:44.066Z",
    "facts_digest": "0ba506c37c8914c4",
@@ -462,6 +462,12 @@
      "change": "status",
      "from": "pending",
      "to": "confirmed"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "status",
+     "from": "confirmed",
+     "to": "pending"
     }
    ],
    "card": null,
@@ -495,7 +501,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 271,
+   "stable_runs": 272,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-03T16:06:05.861Z",
    "facts_digest": "276c7aed410381f5",
@@ -542,7 +548,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 271,
+   "stable_runs": 272,
    "first_seen": "2026-10-30T15:06:01.949Z",
    "last_seen": "2026-11-06T06:56:55.820Z",
    "facts_digest": "905ea3751cd4242b",
@@ -590,7 +596,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 263,
+   "stable_runs": 264,
    "first_seen": "2026-10-31T12:05:48.630Z",
    "last_seen": "2026-10-31T12:05:48.630Z",
    "facts_digest": "01b204e925a28aac",
@@ -638,7 +644,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 263,
+   "stable_runs": 264,
    "first_seen": "2026-10-31T12:05:48.630Z",
    "last_seen": "2026-10-31T12:05:48.630Z",
    "facts_digest": "906ec7dae2a05cf1",
@@ -680,7 +686,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 263,
+   "stable_runs": 264,
    "first_seen": "2026-10-31T12:05:48.630Z",
    "last_seen": "2026-10-31T12:05:48.630Z",
    "facts_digest": "ea1db7479f77ce51",
@@ -728,7 +734,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 263,
+   "stable_runs": 264,
    "first_seen": "2026-10-31T12:05:48.630Z",
    "last_seen": "2026-10-31T12:05:48.630Z",
    "facts_digest": "2d4afe4147425460",
@@ -770,7 +776,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 240,
+   "stable_runs": 241,
    "first_seen": "2026-11-03T08:05:44.743Z",
    "last_seen": "2026-11-20T12:06:02.578Z",
    "facts_digest": "e6dcf90065e2d86e",
@@ -818,7 +824,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 240,
+   "stable_runs": 241,
    "first_seen": "2026-11-03T08:05:44.743Z",
    "last_seen": "2026-11-20T12:06:02.578Z",
    "facts_digest": "51b56a9261a7eeef",
@@ -860,7 +866,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 239,
+   "stable_runs": 240,
    "first_seen": "2026-11-03T12:00:19.676Z",
    "last_seen": "2026-11-11T12:05:48.023Z",
    "facts_digest": "84179ed4a526e56a",
@@ -915,7 +921,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 239,
+   "stable_runs": 240,
    "first_seen": "2026-11-03T12:00:19.676Z",
    "last_seen": "2026-11-11T12:05:48.023Z",
    "facts_digest": "ffc725e4318a18f1",
@@ -964,7 +970,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 216,
+   "stable_runs": 217,
    "first_seen": "2026-11-06T21:35:14.206Z",
    "last_seen": "2026-11-06T21:35:14.206Z",
    "facts_digest": "ff5864f074760c67",
@@ -1012,7 +1018,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 194,
+   "stable_runs": 195,
    "first_seen": "2026-11-09T20:05:46.683Z",
    "last_seen": "2026-11-09T20:05:46.683Z",
    "facts_digest": "77c780b3eca47992",
@@ -1054,7 +1060,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-13T01:10:24.801Z",
    "facts_digest": "97f2fac0fc60a5ff",
@@ -1096,7 +1102,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "807adc20a8a354e9",
@@ -1138,7 +1144,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "afca5d3c2a1c9fdf",
@@ -1180,7 +1186,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "68018eee17f79bc4",
@@ -1222,7 +1228,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "dec07252f028d3aa",
@@ -1264,7 +1270,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "9e8cdbe559aeff15",
@@ -1306,7 +1312,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "4870b58e1e9eeeb7",
@@ -1348,7 +1354,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "cf39d362fea5fe85",
@@ -1390,7 +1396,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-18T04:05:50.550Z",
    "facts_digest": "c436af4d541c4977",
@@ -1432,7 +1438,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "102bd1564f63aaf8",
@@ -1474,7 +1480,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-17T20:05:59.304Z",
    "facts_digest": "bf08fd7640676ae9",
@@ -1516,7 +1522,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 186,
+   "stable_runs": 187,
    "first_seen": "2026-11-10T20:05:44.895Z",
    "last_seen": "2026-11-10T20:05:44.895Z",
    "facts_digest": "1c767958d003d4cf",
@@ -1573,7 +1579,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 183,
+   "stable_runs": 184,
    "first_seen": "2026-11-11T04:05:46.546Z",
    "last_seen": "2026-11-11T04:05:46.546Z",
    "facts_digest": "25dda743fd8b6223",
@@ -1615,7 +1621,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 171,
+   "stable_runs": 172,
    "first_seen": "2026-11-11T12:05:48.023Z",
    "last_seen": "2026-11-14T20:46:19.574Z",
    "facts_digest": "112b309dbbe3054c",
@@ -1699,7 +1705,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 173,
+   "stable_runs": 174,
    "first_seen": "2026-11-11T12:05:48.023Z",
    "last_seen": "2026-11-14T20:46:19.574Z",
    "facts_digest": "c1cf7a5a5abd7fe8",
@@ -1757,7 +1763,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 173,
+   "stable_runs": 174,
    "first_seen": "2026-11-11T12:05:48.023Z",
    "last_seen": "2026-11-14T20:46:19.574Z",
    "facts_digest": "eb46586c09224695",
@@ -1841,7 +1847,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 173,
+   "stable_runs": 174,
    "first_seen": "2026-11-11T12:05:48.023Z",
    "last_seen": "2026-11-14T20:46:19.574Z",
    "facts_digest": "cbb6a295b0ac04c5",
@@ -1926,7 +1932,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 177,
+   "stable_runs": 178,
    "first_seen": "2026-11-11T20:05:47.417Z",
    "last_seen": "2026-11-17T00:05:47.831Z",
    "facts_digest": "034c995100c7acc9",
@@ -2037,7 +2043,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 177,
+   "stable_runs": 178,
    "first_seen": "2026-11-11T20:05:47.417Z",
    "last_seen": "2026-11-17T00:05:47.831Z",
    "facts_digest": "6c60fda5fbb8a36f",
@@ -2123,7 +2129,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 98,
+   "stable_runs": 99,
    "first_seen": "2026-11-12T12:05:47.258Z",
    "last_seen": "2026-11-21T04:05:44.258Z",
    "facts_digest": "40cfd77472219958",
@@ -2330,7 +2336,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 171,
+   "stable_runs": 172,
    "first_seen": "2026-11-12T12:05:47.258Z",
    "last_seen": "2026-11-21T01:35:03.950Z",
    "facts_digest": "52d62caf37e66c8c",
@@ -2393,7 +2399,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 171,
+   "stable_runs": 172,
    "first_seen": "2026-11-12T12:05:47.258Z",
    "last_seen": "2026-11-21T04:05:44.258Z",
    "facts_digest": "212583ba0d0c1a01",
@@ -2456,7 +2462,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 168,
+   "stable_runs": 169,
    "first_seen": "2026-11-12T20:05:46.967Z",
    "last_seen": "2026-11-21T00:05:56.562Z",
    "facts_digest": "4723bd16dc4c8634",
@@ -2518,7 +2524,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 168,
+   "stable_runs": 169,
    "first_seen": "2026-11-12T20:05:46.967Z",
    "last_seen": "2026-11-21T00:05:56.562Z",
    "facts_digest": "1180097d4577d0cb",
@@ -2565,7 +2571,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 164,
+   "stable_runs": 165,
    "first_seen": "2026-11-13T08:05:44.938Z",
    "last_seen": "2026-11-26T08:05:42.668Z",
    "facts_digest": "5244783b5683db57",
@@ -2614,7 +2620,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 99,
+   "stable_runs": 100,
    "first_seen": "2026-11-13T12:05:48.337Z",
    "last_seen": "2026-11-21T04:05:44.258Z",
    "facts_digest": "3218b1f17089b2cf",
@@ -2835,7 +2841,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 134,
+   "stable_runs": 135,
    "first_seen": "2026-11-17T00:05:47.831Z",
    "last_seen": "2026-11-17T00:05:47.831Z",
    "facts_digest": "c86d69e3c8ba0301",
@@ -2916,7 +2922,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 64,
+   "stable_runs": 65,
    "first_seen": "2026-11-17T16:05:53.490Z",
    "last_seen": "2026-11-25T08:05:44.910Z",
    "facts_digest": "b5d9b2677690e88d",
@@ -3016,7 +3022,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 2,
+   "stable_runs": 3,
    "first_seen": "2026-11-17T20:05:59.304Z",
    "last_seen": "2026-12-03T00:05:53.840Z",
    "facts_digest": "4a16c9c6afb31427",
@@ -3104,7 +3110,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 126,
+   "stable_runs": 127,
    "first_seen": "2026-11-17T23:33:13.302Z",
    "last_seen": "2026-11-19T00:05:45.298Z",
    "facts_digest": "ebdedac296d83747",
@@ -3146,7 +3152,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 114,
+   "stable_runs": 115,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-19T08:05:51.667Z",
    "facts_digest": "9591655ff3e3ae9f",
@@ -3230,7 +3236,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 114,
+   "stable_runs": 115,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-19T08:05:51.667Z",
    "facts_digest": "8148e794f35108f0",
@@ -3288,7 +3294,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 121,
+   "stable_runs": 122,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-18T16:05:48.477Z",
    "facts_digest": "8600d9a6325b067f",
@@ -3336,7 +3342,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 121,
+   "stable_runs": 122,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-18T16:05:48.477Z",
    "facts_digest": "5673a50465d15e9c",
@@ -3378,7 +3384,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 114,
+   "stable_runs": 115,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-19T08:05:51.667Z",
    "facts_digest": "eeb9f6662ce33766",
@@ -3462,7 +3468,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 114,
+   "stable_runs": 115,
    "first_seen": "2026-11-18T12:05:49.435Z",
    "last_seen": "2026-11-19T08:05:51.667Z",
    "facts_digest": "72af37216c2d111c",
@@ -3520,7 +3526,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 64,
+   "stable_runs": 65,
    "first_seen": "2026-11-19T12:05:47.562Z",
    "last_seen": "2026-11-25T08:05:44.910Z",
    "facts_digest": "bf71cd41ec5ecd93",
@@ -3604,7 +3610,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 64,
+   "stable_runs": 65,
    "first_seen": "2026-11-19T12:05:47.562Z",
    "last_seen": "2026-11-25T08:05:44.910Z",
    "facts_digest": "d82ec6de9e47b34e",
@@ -3661,7 +3667,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 10,
+   "stable_runs": 11,
    "first_seen": "2026-11-19T12:05:47.562Z",
    "last_seen": "2026-12-03T04:05:54.390Z",
    "facts_digest": "3aa763fce71993ec",
@@ -3782,7 +3788,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 71,
+   "stable_runs": 72,
    "first_seen": "2026-11-19T12:05:47.562Z",
    "last_seen": "2026-11-24T08:05:44.595Z",
    "facts_digest": "df0d97dc675be424",
@@ -3866,7 +3872,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 72,
+   "stable_runs": 73,
    "first_seen": "2026-11-19T12:05:47.562Z",
    "last_seen": "2026-11-24T08:05:44.595Z",
    "facts_digest": "5175ed19bb18fcab",
@@ -4074,15 +4080,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3741",
      "title": "Biosecurity Modernization and Innovation Act of 2026",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:53Z",
+     "retrieved_at": "2026-12-03T08:06:50Z",
      "hash": "747962784e4a9d70"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 112,
+   "stable_runs": 113,
    "first_seen": "2026-11-19T13:24:29.744Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "f2934f01d1a1ad08",
    "history": [
     {
@@ -4128,7 +4134,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 72,
+   "stable_runs": 73,
    "first_seen": "2026-11-19T13:24:29.744Z",
    "last_seen": "2026-11-24T08:05:44.595Z",
    "facts_digest": "8ba8daed3f443582",
@@ -4242,15 +4248,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
      "title": "Telecommunications Cybersecurity and Resilience Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:47Z",
+     "retrieved_at": "2026-12-03T08:06:52Z",
      "hash": "a9ebecc26a89fa33"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 112,
+   "stable_runs": 113,
    "first_seen": "2026-11-19T13:24:29.744Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "9d0387dc689c9808",
    "history": [
     {
@@ -4293,15 +4299,15 @@
      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
      "title": "Addressing Remote Access to Advanced Semiconductors",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "8ed61a34f6cab5d1"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 105,
+   "stable_runs": 106,
    "first_seen": "2026-11-20T08:05:49.595Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "a11f518cfa152243",
    "history": [
     {
@@ -4344,15 +4350,15 @@
      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
      "title": "Addressing Remote Access to Advanced Semiconductors",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "8ed61a34f6cab5d1"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 105,
+   "stable_runs": 106,
    "first_seen": "2026-11-20T08:05:49.595Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "a11f518cfa152243",
    "history": [
     {
@@ -4391,15 +4397,15 @@
      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9624rh",
      "title": "Intelligence Authorization Act for Fiscal Year 2027",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "043b2fd61d4c8cb0"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 105,
+   "stable_runs": 106,
    "first_seen": "2026-11-20T08:05:49.595Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "85712de475cb0662",
    "history": [
     {
@@ -4446,7 +4452,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 64,
+   "stable_runs": 65,
    "first_seen": "2026-11-20T12:06:02.578Z",
    "last_seen": "2026-11-25T12:05:48.513Z",
    "facts_digest": "88f948708038b4d3",
@@ -4530,7 +4536,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 64,
+   "stable_runs": 65,
    "first_seen": "2026-11-20T12:06:02.578Z",
    "last_seen": "2026-11-25T12:05:48.513Z",
    "facts_digest": "7313ba8888174ba3",
@@ -4588,7 +4594,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 40,
+   "stable_runs": 41,
    "first_seen": "2026-11-20T12:06:02.578Z",
    "last_seen": "2026-11-28T07:58:52.505Z",
    "facts_digest": "375938c46a8ee0d9",
@@ -4672,7 +4678,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 40,
+   "stable_runs": 41,
    "first_seen": "2026-11-20T12:06:02.578Z",
    "last_seen": "2026-11-28T07:58:52.505Z",
    "facts_digest": "9680df0319991db0",
@@ -4724,15 +4730,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:45Z",
+     "retrieved_at": "2026-12-03T08:06:48Z",
      "hash": "8b911250991cbbd4"
     }
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 15,
+   "stable_runs": 16,
    "first_seen": "2026-11-20T12:06:02.578Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "dccabe8230b7f556",
    "history": [
     {
@@ -4808,15 +4814,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:45Z",
+     "retrieved_at": "2026-12-03T08:06:48Z",
      "hash": "e27dcac8a8706a54"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 15,
+   "stable_runs": 16,
    "first_seen": "2026-11-20T12:06:02.578Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "7f82a4e29a89b1e9",
    "history": [
     {
@@ -4852,30 +4858,30 @@
    "class": "nomination",
    "date": "2026-11-09",
    "facts": {
-    "title": "Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security, vice Jen Easterly, resigned.",
-    "number": "PN1426",
-    "organization": "Department of Homeland Security",
-    "latest_action": "Committee on Homeland Security and Governmental Affairs. Hearings held.",
-    "latest_action_date": "2026-11-19"
+    "title": "Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026, vice Alvaro M. Bedoya, term expired.",
+    "number": "PN1425",
+    "organization": "Federal Trade Commission",
+    "latest_action": "Committee on Commerce, Science, and Transportation. Hearings held.",
+    "latest_action_date": "2026-12-01"
    },
    "sources": [
     {
      "role": "official",
      "source": "congress_extra",
-     "source_id": "nomination:119/PN1426",
-     "url": "https://www.congress.gov/nomination/119th-congress/1426",
-     "title": "Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security, vice Jen Easterly, resigned.",
+     "source_id": "nomination:119/PN1425",
+     "url": "https://www.congress.gov/nomination/119th-congress/1425",
+     "title": "Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026, vice Alvaro M. Bedoya, term expired.",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
-     "hash": "c7c3cd35bb83a989"
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
+     "hash": "669cde169ef72c80"
     }
    ],
-   "status": "confirmed",
+   "status": "pending",
    "confirmations": [],
-   "stable_runs": 97,
+   "stable_runs": 1,
    "first_seen": "2026-11-21T08:05:46.470Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
-   "facts_digest": "3cabab29846a3833",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "4df3efe24fb2897c",
    "history": [
     {
      "at": "2026-11-21T08:05:46.470Z",
@@ -4888,10 +4894,48 @@
      "change": "status",
      "from": "pending",
      "to": "confirmed"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "facts",
+     "from": {
+      "title": "Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security, vice Jen Easterly, resigned.",
+      "number": "PN1426",
+      "organization": "Department of Homeland Security",
+      "latest_action": "Committee on Homeland Security and Governmental Affairs. Hearings held.",
+      "latest_action_date": "2026-11-19"
+     },
+     "to": {
+      "title": "Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026, vice Alvaro M. Bedoya, term expired.",
+      "number": "PN1425",
+      "organization": "Federal Trade Commission",
+      "latest_action": "Committee on Commerce, Science, and Transportation. Hearings held.",
+      "latest_action_date": "2026-12-01"
+     }
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "status",
+     "from": "confirmed",
+     "to": "pending",
+     "why": "the official record changed: confirming the change"
     }
    ],
    "card": null,
-   "facts_hash": "b6a54f8aa6318a85"
+   "last_confirmed": {
+    "facts": {
+     "title": "Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security, vice Jen Easterly, resigned.",
+     "number": "PN1426",
+     "organization": "Department of Homeland Security",
+     "latest_action": "Committee on Homeland Security and Governmental Affairs. Hearings held.",
+     "latest_action_date": "2026-11-19"
+    },
+    "facts_digest": "3cabab29846a3833",
+    "card": null,
+    "status": "confirmed"
+   },
+   "pending_correction": true,
+   "facts_hash": "ba4aec5e15747867"
   },
   "US|-|null|2026-11-20": {
    "key": "US|-|null|2026-11-20",
@@ -4900,26 +4944,11 @@
    "class": null,
    "date": "2026-11-20",
    "facts": {
-    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 724.",
-    "number": "S. 69",
-    "title": "COLLUDE Act",
-    "actions": [
-     "Placed on Senate Legislative Calendar under General Orders. Calendar No. 724.",
-     "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728."
-    ]
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728.",
+    "number": "S. 3741",
+    "title": "Biosecurity Modernization and Innovation Act of 2026"
    },
    "sources": [
-    {
-     "role": "official",
-     "source": "congress_gov",
-     "source_id": "119/s/69#2026-11-20#7e4afea6",
-     "record": "119/s/69",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/69",
-     "title": "COLLUDE Act",
-     "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:49Z",
-     "hash": "824db7fc86ec5f42"
-    },
     {
      "role": "official",
      "source": "congress_gov",
@@ -4928,7 +4957,7 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3741",
      "title": "Biosecurity Modernization and Innovation Act of 2026",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:53Z",
+     "retrieved_at": "2026-12-03T08:06:50Z",
      "hash": "5153d12f71874d73"
     }
    ],
@@ -4936,8 +4965,8 @@
    "confirmations": [],
    "stable_runs": 1,
    "first_seen": "2026-11-21T12:05:44.262Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
-   "facts_digest": "17b379c4e4a27d36",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "dfeeb17ac6a43888",
    "history": [
     {
      "at": "2026-11-21T12:05:44.262Z",
@@ -5169,6 +5198,24 @@
        "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728."
       ]
      }
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "facts",
+     "from": {
+      "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 724.",
+      "number": "S. 69",
+      "title": "COLLUDE Act",
+      "actions": [
+       "Placed on Senate Legislative Calendar under General Orders. Calendar No. 724.",
+       "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728."
+      ]
+     },
+     "to": {
+      "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728.",
+      "number": "S. 3741",
+      "title": "Biosecurity Modernization and Innovation Act of 2026"
+     }
     }
    ],
    "card": null,
@@ -5187,7 +5234,7 @@
     "status": "corrected"
    },
    "pending_correction": true,
-   "facts_hash": "25a10cd30e8e5780"
+   "facts_hash": "3621fce990205af8"
   },
   "US|-|committee-passage|2026-11-20#S3741": {
    "key": "US|-|committee-passage|2026-11-20#S3741",
@@ -5210,15 +5257,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3741",
      "title": "Biosecurity Modernization and Innovation Act of 2026",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:53Z",
+     "retrieved_at": "2026-12-03T08:06:50Z",
      "hash": "42c14a9c195dc1cd"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 96,
+   "stable_runs": 97,
    "first_seen": "2026-11-21T12:05:44.262Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "c4762c2eb4b61081",
    "history": [
     {
@@ -5264,7 +5311,7 @@
    ],
    "status": "corrected",
    "confirmations": [],
-   "stable_runs": 72,
+   "stable_runs": 73,
    "first_seen": "2026-11-21T12:05:44.262Z",
    "last_seen": "2026-11-24T08:05:44.595Z",
    "facts_digest": "28e84fdb27551854",
@@ -5348,7 +5395,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 83,
+   "stable_runs": 84,
    "first_seen": "2026-11-23T00:05:45.619Z",
    "last_seen": "2026-11-23T00:05:45.619Z",
    "facts_digest": "03f2909370acdf9d",
@@ -5492,7 +5539,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 72,
+   "stable_runs": 73,
    "first_seen": "2026-11-24T08:05:44.595Z",
    "last_seen": "2026-11-25T00:05:50.907Z",
    "facts_digest": "3918053ed5cdcddd",
@@ -5527,15 +5574,15 @@
      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11076ih",
      "title": "Improving Nonhuman-Agent Security, Identification, Governance, Handling, and Traceability Act; AI INSIGHT Act",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "ade200be73852db5"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 72,
+   "stable_runs": 73,
    "first_seen": "2026-11-24T08:05:44.595Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "084640630154c217",
    "history": [
     {
@@ -5581,7 +5628,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 67,
+   "stable_runs": 68,
    "first_seen": "2026-11-25T00:05:50.907Z",
    "last_seen": "2026-11-25T00:05:50.907Z",
    "facts_digest": "1eab8de62e28b5c1",
@@ -5623,7 +5670,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 67,
+   "stable_runs": 68,
    "first_seen": "2026-11-25T00:05:50.907Z",
    "last_seen": "2026-11-25T00:05:50.907Z",
    "facts_digest": "6085638849191da8",
@@ -5661,7 +5708,7 @@
      "url": "https://www.regulations.gov/document/USCG-2026-0374-0001",
      "title": "Cooperative Research and Development Agreement: Super Intelligence (SI) Situational Awareness Tools for Analyzing Coast Guard (CG) Sensor Feeds for Search and Rescue (SAR)",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "07ccbaeefd388c31"
     }
    ],
@@ -5669,7 +5716,7 @@
    "confirmations": [],
    "stable_runs": 0,
    "first_seen": "2026-11-25T08:05:44.910Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "3c04cce5fda4ba7a",
    "history": [
     {
@@ -5823,6 +5870,25 @@
      "from": "pending",
      "to": "withdrawn",
      "why": "superseded: the record now gives date 2026-10-26"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "back in the official record",
+     "from": "withdrawn",
+     "to": "pending"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "date",
+     "from": "2026-11-25",
+     "to": "2026-10-26"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "status",
+     "from": "pending",
+     "to": "withdrawn",
+     "why": "superseded: the record now gives date 2026-10-26"
     }
    ],
    "card": null,
@@ -5859,7 +5925,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 57,
+   "stable_runs": 58,
    "first_seen": "2026-11-26T08:05:42.668Z",
    "last_seen": "2026-11-26T08:05:42.668Z",
    "facts_digest": "c5bdc06ed00db2bb",
@@ -5907,7 +5973,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 57,
+   "stable_runs": 58,
    "first_seen": "2026-11-26T08:05:42.668Z",
    "last_seen": "2026-11-26T08:05:42.668Z",
    "facts_digest": "487c73a4ef4d852b",
@@ -5942,15 +6008,15 @@
      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11157ih",
      "title": "RSI Safety Act of 2026",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "13d023c03637008c"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 57,
+   "stable_runs": 58,
    "first_seen": "2026-11-26T08:05:42.668Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "368cfe835bbee3fb",
    "history": [
     {
@@ -5992,15 +6058,15 @@
      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
      "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "8e3bd7260fd79e3d"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 48,
+   "stable_runs": 49,
    "first_seen": "2026-11-27T08:05:51.675Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "8c01db75b64cc5b9",
    "history": [
     {
@@ -6042,15 +6108,15 @@
      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
      "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "8e3bd7260fd79e3d"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 48,
+   "stable_runs": 49,
    "first_seen": "2026-11-27T08:05:51.675Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "8c01db75b64cc5b9",
    "history": [
     {
@@ -6092,15 +6158,15 @@
      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
      "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "8e3bd7260fd79e3d"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 23,
+   "stable_runs": 24,
    "first_seen": "2026-11-30T08:05:52.930Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "8c01db75b64cc5b9",
    "history": [
     {
@@ -6146,7 +6212,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 18,
+   "stable_runs": 19,
    "first_seen": "2026-12-01T00:05:58.762Z",
    "last_seen": "2026-12-01T00:05:58.762Z",
    "facts_digest": "71c1299b520b969c",
@@ -6182,15 +6248,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5830",
      "title": "A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:39Z",
+     "retrieved_at": "2026-12-03T08:06:44Z",
      "hash": "eb84df9fffe35462"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 14,
+   "stable_runs": 15,
    "first_seen": "2026-12-01T12:05:53.180Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "2475068829f88960",
    "history": [
     {
@@ -6230,15 +6296,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5830",
      "title": "A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:39Z",
+     "retrieved_at": "2026-12-03T08:06:44Z",
      "hash": "a9fc6ceb70ba6391"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 14,
+   "stable_runs": 15,
    "first_seen": "2026-12-01T12:05:53.180Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "b1257423d994d0d1",
    "history": [
     {
@@ -6272,15 +6338,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5822",
      "title": "A bill to amend the Foreign Intelligence Surveillance Act of 1978 to improve transparency, and for other purposes.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:39Z",
+     "retrieved_at": "2026-12-03T08:06:44Z",
      "hash": "c2c33d12c4644a54"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 14,
+   "stable_runs": 15,
    "first_seen": "2026-12-01T12:05:53.180Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "2e1775f2de216d69",
    "history": [
     {
@@ -6320,15 +6386,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5822",
      "title": "A bill to amend the Foreign Intelligence Surveillance Act of 1978 to improve transparency, and for other purposes.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:39Z",
+     "retrieved_at": "2026-12-03T08:06:44Z",
      "hash": "3633a8f289e5c0b8"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 14,
+   "stable_runs": 15,
    "first_seen": "2026-12-01T12:05:53.180Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "7dff4eeb026b8fa3",
    "history": [
     {
@@ -6361,15 +6427,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
      "title": "Telecommunications Cybersecurity and Resilience Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:47Z",
+     "retrieved_at": "2026-12-03T08:06:52Z",
      "hash": "bd1ff1a5a3294a83"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 13,
+   "stable_runs": 14,
    "first_seen": "2026-12-01T16:06:17.056Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "75041a365c2f2d21",
    "history": [
     {
@@ -6409,15 +6475,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
      "title": "Telecommunications Cybersecurity and Resilience Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:47Z",
+     "retrieved_at": "2026-12-03T08:06:52Z",
      "hash": "3167e537e8067cb9"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 13,
+   "stable_runs": 14,
    "first_seen": "2026-12-01T16:06:17.056Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "794be116fde50284",
    "history": [
     {
@@ -6463,7 +6529,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 12,
+   "stable_runs": 13,
    "first_seen": "2026-12-01T20:05:58.532Z",
    "last_seen": "2026-12-02T00:05:55.058Z",
    "facts_digest": "18bd71a70d7107e8",
@@ -6511,7 +6577,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 12,
+   "stable_runs": 13,
    "first_seen": "2026-12-01T20:05:58.532Z",
    "last_seen": "2026-12-02T00:05:55.058Z",
    "facts_digest": "822420b512d09972",
@@ -6553,7 +6619,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 12,
+   "stable_runs": 13,
    "first_seen": "2026-12-01T20:05:58.532Z",
    "last_seen": "2026-12-03T04:05:54.390Z",
    "facts_digest": "bf99a0e40315db20",
@@ -6601,7 +6667,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 12,
+   "stable_runs": 13,
    "first_seen": "2026-12-01T20:05:58.532Z",
    "last_seen": "2026-12-03T04:05:54.390Z",
    "facts_digest": "0c172323a15722e3",
@@ -6643,15 +6709,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11069",
      "title": "SECURE IT Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:20Z",
+     "retrieved_at": "2026-12-03T08:06:18Z",
      "hash": "c24d82be45b762f8"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 9,
+   "stable_runs": 10,
    "first_seen": "2026-12-02T00:05:55.058Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "dc5df944db4b6f48",
    "history": [
     {
@@ -6719,15 +6785,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11069",
      "title": "SECURE IT Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:20Z",
+     "retrieved_at": "2026-12-03T08:06:18Z",
      "hash": "4b95cabe7525a6f3"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 9,
+   "stable_runs": 10,
    "first_seen": "2026-12-02T00:05:55.058Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "c64016e2171f5d05",
    "history": [
     {
@@ -6786,7 +6852,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 10,
+   "stable_runs": 11,
    "first_seen": "2026-12-02T00:05:55.058Z",
    "last_seen": "2026-12-03T04:05:54.390Z",
    "facts_digest": "7bda4965332e93e0",
@@ -6817,7 +6883,7 @@
     "action": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "committee": "Education and Workforce Committee",
     "number": "H.R. 11090",
-    "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes."
+    "title": "BLUE GLOBE Act"
    },
    "sources": [
     {
@@ -6826,18 +6892,18 @@
      "source_id": "119/hr/11090#2026-11-19#e1cc0e59",
      "record": "119/hr/11090",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11090",
-     "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes.",
+     "title": "BLUE GLOBE Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T00:06:36Z",
-     "hash": "02b29ba1d54153fb"
+     "retrieved_at": "2026-12-03T08:06:53Z",
+     "hash": "55282f0f018a13f7"
     }
    ],
-   "status": "confirmed",
+   "status": "pending",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 1,
    "first_seen": "2026-12-02T08:05:54.349Z",
-   "last_seen": "2026-12-03T00:05:53.840Z",
-   "facts_digest": "f3fc7c3c4867936e",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "c81a1bd0f49c5c5e",
    "history": [
     {
      "at": "2026-12-02T08:05:54.349Z",
@@ -6850,9 +6916,44 @@
      "change": "status",
      "from": "pending",
      "to": "confirmed"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "facts",
+     "from": {
+      "action": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "committee": "Education and Workforce Committee",
+      "number": "H.R. 11090",
+      "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes."
+     },
+     "to": {
+      "action": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "committee": "Education and Workforce Committee",
+      "number": "H.R. 11090",
+      "title": "BLUE GLOBE Act"
+     }
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "status",
+     "from": "confirmed",
+     "to": "pending",
+     "why": "the official record changed: confirming the change"
     }
    ],
    "card": null,
+   "last_confirmed": {
+    "facts": {
+     "action": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+     "committee": "Education and Workforce Committee",
+     "number": "H.R. 11090",
+     "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes."
+    },
+    "facts_digest": "f3fc7c3c4867936e",
+    "card": null,
+    "status": "confirmed"
+   },
+   "pending_correction": true,
    "facts_hash": "9eb5e03c0767124b"
   },
   "US|-|introduction|2026-11-19#HR11090": {
@@ -6865,7 +6966,7 @@
     "action": "Introduced in House",
     "chamber": "House",
     "number": "H.R. 11090",
-    "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes."
+    "title": "BLUE GLOBE Act"
    },
    "sources": [
     {
@@ -6874,24 +6975,40 @@
      "source_id": "119/hr/11090#2026-11-19#40e2cd5e",
      "record": "119/hr/11090",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11090",
-     "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes.",
+     "title": "BLUE GLOBE Act",
      "publisher": null,
-     "retrieved_at": "2026-12-03T00:06:36Z",
-     "hash": "fc8d0fb374b82925"
+     "retrieved_at": "2026-12-03T08:06:53Z",
+     "hash": "06768771a164c2f4"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 1,
    "first_seen": "2026-12-02T08:05:54.349Z",
-   "last_seen": "2026-12-03T00:05:53.840Z",
-   "facts_digest": "3ef8d0db269b9e78",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "d1d3a0feee89d1b1",
    "history": [
     {
      "at": "2026-12-02T08:05:54.349Z",
      "change": "created",
      "from": null,
      "to": "pending"
+    },
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "facts",
+     "from": {
+      "action": "Introduced in House",
+      "chamber": "House",
+      "number": "H.R. 11090",
+      "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes."
+     },
+     "to": {
+      "action": "Introduced in House",
+      "chamber": "House",
+      "number": "H.R. 11090",
+      "title": "BLUE GLOBE Act"
+     }
     }
    ],
    "card": null,
@@ -6924,7 +7041,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 8,
    "first_seen": "2026-12-02T08:05:54.349Z",
    "last_seen": "2026-12-02T08:05:54.349Z",
    "facts_digest": "a6e3cd051a1c04a8",
@@ -6972,7 +7089,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 8,
    "first_seen": "2026-12-02T08:05:54.349Z",
    "last_seen": "2026-12-02T08:05:54.349Z",
    "facts_digest": "e8305b64382a2260",
@@ -7007,15 +7124,15 @@
      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11069ih",
      "title": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act; SECURE IT Act",
      "publisher": null,
-     "retrieved_at": "2026-12-02T08:05:54.349Z",
+     "retrieved_at": "2026-12-03T08:05:55.027Z",
      "hash": "856540bf82624612"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 8,
    "first_seen": "2026-12-02T08:05:54.349Z",
-   "last_seen": "2026-12-02T08:05:54.349Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "0312638a0058a377",
    "history": [
     {
@@ -7061,7 +7178,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 7,
+   "stable_runs": 8,
    "first_seen": "2026-12-02T08:05:54.349Z",
    "last_seen": "2026-12-02T08:05:54.349Z",
    "facts_digest": "9f82c0132415ed5c",
@@ -7103,15 +7220,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
      "title": "A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:55Z",
+     "retrieved_at": "2026-12-03T08:06:51Z",
      "hash": "85a12b74d90c226b"
     }
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "f3bc1226672eb194",
    "history": [
     {
@@ -7151,15 +7268,15 @@
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
      "title": "A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production.",
      "publisher": null,
-     "retrieved_at": "2026-12-03T04:06:55Z",
+     "retrieved_at": "2026-12-03T08:06:51Z",
      "hash": "31a9eb1a87b4b9c1"
     }
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
-   "last_seen": "2026-12-03T04:05:54.390Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
    "facts_digest": "7f3796fec66fb4b7",
    "history": [
     {
@@ -7199,7 +7316,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "189521e84378450f",
@@ -7241,7 +7358,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "d0e30fdff9fb2a80",
@@ -7283,7 +7400,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "84e457b8a2e1064c",
@@ -7325,7 +7442,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "b0380a8d9dff6a70",
@@ -7367,7 +7484,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "ed41615828ff8dab",
@@ -7409,7 +7526,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "60ffb555eba1de9a",
@@ -7451,7 +7568,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 6,
+   "stable_runs": 7,
    "first_seen": "2026-12-02T12:05:54.037Z",
    "last_seen": "2026-12-02T12:05:54.037Z",
    "facts_digest": "0aa733023df7cb7f",
@@ -7493,7 +7610,7 @@
    ],
    "status": "confirmed",
    "confirmations": [],
-   "stable_runs": 2,
+   "stable_runs": 3,
    "first_seen": "2026-12-03T00:05:53.840Z",
    "last_seen": "2026-12-03T00:05:53.840Z",
    "facts_digest": "5a5be23e5822d353",
@@ -7541,7 +7658,7 @@
    ],
    "status": "pending",
    "confirmations": [],
-   "stable_runs": 1,
+   "stable_runs": 2,
    "first_seen": "2026-12-03T04:05:54.390Z",
    "last_seen": "2026-12-03T04:05:54.390Z",
    "facts_digest": "3c446610f2e0ad8c",
@@ -7555,20 +7672,104 @@
    ],
    "card": null,
    "facts_hash": "55b0dfe984531105"
+  },
+  "US|-|referral-committee|2026-12-01#HR11183": {
+   "key": "US|-|referral-committee|2026-12-01#HR11183",
+   "jurisdiction": "US",
+   "entry_id": null,
+   "class": "referral-committee",
+   "date": "2026-12-01",
+   "facts": {
+    "action": "Referred to the House Committee on Armed Services.",
+    "committee": "Armed Services Committee",
+    "number": "H.R. 11183",
+    "title": "Defense Innovation Act of 2026"
+   },
+   "sources": [
+    {
+     "role": "official",
+     "source": "congress_gov",
+     "source_id": "119/hr/11183#2026-12-01#103c6b92",
+     "record": "119/hr/11183",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11183",
+     "title": "Defense Innovation Act of 2026",
+     "publisher": null,
+     "retrieved_at": "2026-12-03T08:06:53Z",
+     "hash": "737d5fcdf084419b"
+    }
+   ],
+   "status": "pending",
+   "confirmations": [],
+   "stable_runs": 1,
+   "first_seen": "2026-12-03T08:05:55.027Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "3f3f78816a862ecc",
+   "history": [
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "created",
+     "from": null,
+     "to": "pending"
+    }
+   ],
+   "card": null,
+   "facts_hash": "5cf195f4b9abfb41"
+  },
+  "US|-|introduction|2026-12-01#HR11183": {
+   "key": "US|-|introduction|2026-12-01#HR11183",
+   "jurisdiction": "US",
+   "entry_id": null,
+   "class": "introduction",
+   "date": "2026-12-01",
+   "facts": {
+    "action": "Introduced in House",
+    "chamber": "House",
+    "number": "H.R. 11183",
+    "title": "Defense Innovation Act of 2026"
+   },
+   "sources": [
+    {
+     "role": "official",
+     "source": "congress_gov",
+     "source_id": "119/hr/11183#2026-12-01#40e2cd5e",
+     "record": "119/hr/11183",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11183",
+     "title": "Defense Innovation Act of 2026",
+     "publisher": null,
+     "retrieved_at": "2026-12-03T08:06:53Z",
+     "hash": "31e9c45ea9c2f601"
+    }
+   ],
+   "status": "pending",
+   "confirmations": [],
+   "stable_runs": 1,
+   "first_seen": "2026-12-03T08:05:55.027Z",
+   "last_seen": "2026-12-03T08:05:55.027Z",
+   "facts_digest": "fb86eb893cce499e",
+   "history": [
+    {
+     "at": "2026-12-03T08:05:55.027Z",
+     "change": "created",
+     "from": null,
+     "to": "pending"
+    }
+   ],
+   "card": null,
+   "facts_hash": "ba4ada820ad70f32"
   }
  },
  "adapters": {
   "federal_register": {
-   "since": "2026-12-02"
+   "since": "2026-12-03"
   },
   "govinfo": {
-   "since": "2026-11-30"
+   "since": "2026-12-01"
   },
   "regulations_gov": {
-   "since": "2026-11-18"
+   "since": "2026-11-19"
   },
   "congress_extra": {
-   "since": "2026-12-01"
+   "since": "2026-12-02"
   },
   "openstates": {
    "sessions": {
