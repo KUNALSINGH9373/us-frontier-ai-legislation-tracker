@@ -2032,6 +2032,56 @@
      "source_url": "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "federal",
+   "title": "Nvidia CEO Huang faces bipartisan Senate Banking Committee criticism; Kennedy says he must return",
+   "body": "Bloomberg reports that Nvidia CEO Jensen Huang faced a bipartisan grilling in which senators accused the chipmaker of jeopardizing national security, and that Sen. Elizabeth Warren raised the threat of prosecution. Politico reports Sen. John Kennedy said Huang will need to testify again.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Bloomberg: Sen. Scott: ‘Our National Security Was Jeopardized’",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/sen-scott-our-national-security-was-jeopardized-video"
+    },
+    {
+     "t": "Politico: GOP senator: Nvidia CEO will need to testify again",
+     "u": "https://www.politico.com/live-updates/2026/12/03/congress/round-2-for-jensen-huang-01191886"
+    },
+    {
+     "t": "Bloomberg: Warren, Huang Spar Over Past Comments",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/warren-and-huang-spar-over-past-comments-video"
+    },
+    {
+     "t": "Bloomberg: Nvidia CEO Faces Bipartisan Senate Fury",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-open-interest-12-3-2026-video"
+    }
+   ],
+   "check": "From press reports (Bloomberg, Politico); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-03T20:05:53Z",
+    "run_id": "update-20261203-2005",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Nvidia CEO Jensen Huang faces a bipartisan grilling on Capitol Hill, as senators accuse the chipmaker of jeopardizing national security.",
+     "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-open-interest-12-3-2026-video"
+    },
+    {
+     "field": "body",
+     "quote": "Sen. Elizabeth Warren raises the threat of prosecution",
+     "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-open-interest-12-3-2026-video"
+    },
+    {
+     "field": "body",
+     "quote": "We’re going to need to have Mr. Huang come back,",
+     "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/round-2-for-jensen-huang-01191886"
+    }
+   ]
   }
  ]
 }
