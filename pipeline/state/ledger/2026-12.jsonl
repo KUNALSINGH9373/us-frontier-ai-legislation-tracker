@@ -202,3 +202,10 @@
 {"at":"2026-12-03T00:10:01.247Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-03","input":1386,"output":251,"cost":0.005282}
 {"at":"2026-12-03T00:10:05.194Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-03","input":4160,"output":486,"cost":0.013179999999999999}
 {"at":"2026-12-03T00:10:08.917Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261203-0005","input":3543,"output":863,"cost":0.0007858000000000001}
+{"at":"2026-12-03T04:06:38.079Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":3819,"output":1198,"cost":0.0009809}
+{"at":"2026-12-03T04:07:03.105Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":2401,"output":79,"cost":0.0002796}
+{"at":"2026-12-03T04:07:13.514Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/s/5785","input":17211,"output":1571,"cost":0.050131999999999996}
+{"at":"2026-12-03T04:07:29.793Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":3225,"output":557,"cost":0.000601}
+{"at":"2026-12-03T04:07:33.891Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-03","input":2223,"output":533,"cost":0.009776}
+{"at":"2026-12-03T04:07:38.351Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-03","input":3092,"output":457,"cost":0.010754}
+{"at":"2026-12-03T04:07:42.902Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261203-0405","input":4581,"output":940,"cost":0.0009281000000000001}
