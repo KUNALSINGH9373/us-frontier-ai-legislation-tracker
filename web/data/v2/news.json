@@ -1975,6 +1975,63 @@
      "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "federal",
+   "title": "Anthropic, Apple and other tech firms back US call to overhaul encryption over AI threats",
+   "body": "Bloomberg reports that Anthropic, Apple and other major technology companies backed a US government call to overhaul how encryption works because of rapidly evolving AI threats. The Washington Post reports that eight companies, including Anthropic, Google and Microsoft, said they supported federal guidance telling organizations to update encryption protocols.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Bloomberg: Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+    },
+    {
+     "t": "Bloomberg: Major Tech Firms Back US Call For Encryption Overhaul",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/major-tech-firms-back-us-call-for-encryption-overhaul-video"
+    },
+    {
+     "t": "The New York Times: Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+     "u": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+    },
+    {
+     "t": "The Washington Post: Tech giants issue urgent warning over encryption security",
+     "u": "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/"
+    },
+    {
+     "t": "Bloomberg: Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encryption",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video"
+    },
+    {
+     "t": "Bloomberg: AI Fears Prompt Joint Call to Overhaul Encryption",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video"
+    },
+    {
+     "t": "Bloomberg: AI Risks Unite Tech Giants on Encryption Overhaul",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/ai-risks-unite-tech-giants-on-encryption-overhaul-video"
+    }
+   ],
+   "check": "From press reports (Bloomberg, The New York Times, The Washington Post); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-03T16:05:53Z",
+    "run_id": "update-20261203-1605",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Anthropic PBC, Apple Inc. and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence.",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+    },
+    {
+     "field": "body",
+     "quote": "Eight companies, including Anthropic, Google and Microsoft, said they supported federal guidance telling organizations to update encryption protocols.",
+     "source_url": "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/"
+    }
+   ]
   }
  ]
 }

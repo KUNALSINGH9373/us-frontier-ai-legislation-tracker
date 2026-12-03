@@ -56,6 +56,31 @@
     "politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931"
    ],
    "why": null
+  },
+  "18ae5c9048d21556": {
+   "at": "2026-12-03",
+   "decision": "publishable",
+   "event": "US government urges encryption overhaul over AI threats and major tech firms back the federal guidance",
+   "keys": [
+    "bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
+    "bloomberg.com/news/videos/2026-12-03/major-tech-firms-back-us-call-for-encryption-overhaul-video",
+    "nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+    "washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security",
+    "bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video",
+    "bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video",
+    "bloomberg.com/news/videos/2026-12-03/ai-risks-unite-tech-giants-on-encryption-overhaul-video"
+   ],
+   "why": null
+  },
+  "79ebb414465e81c6": {
+   "at": "2026-12-03",
+   "decision": "held",
+   "event": "Congressional hearing with Nvidia CEO Jensen Huang before Senate Banking Committee, and Lutnick agreed to testify on Nvidia",
+   "keys": [
+    "bloomberg.com/news/videos/2026-12-03/sen-scott-our-national-security-was-jeopardized-video",
+    "politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114"
+   ],
+   "why": "the reviewer: not one event; The sources report two different events: Bloomberg covers Sen. Tim Scott's opening statement at the Senate Banking hearing with Nvidia CEO Jensen Huang on Dec 3, while Politico covers the earlier White House announcement that Commerce Secretary Lutnick will testify on Nv"
   }
  },
  "used": {
@@ -120,6 +145,13 @@
   "nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html": "out_of_scope",
   "nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html": "ebcda12899cf6b71",
   "washingtonpost.com/technology/2026/12/03/read-jensen-huangs-opening-statement-senate-banking-committee": "ebcda12899cf6b71",
-  "politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931": "ebcda12899cf6b71"
+  "politico.com/live-updates/2026/12/03/congress/huang-hill-grilling-just-beginning-01190931": "ebcda12899cf6b71",
+  "bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat": "18ae5c9048d21556",
+  "bloomberg.com/news/videos/2026-12-03/major-tech-firms-back-us-call-for-encryption-overhaul-video": "18ae5c9048d21556",
+  "nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html": "18ae5c9048d21556",
+  "washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security": "18ae5c9048d21556",
+  "bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video": "18ae5c9048d21556",
+  "bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video": "18ae5c9048d21556",
+  "bloomberg.com/news/videos/2026-12-03/ai-risks-unite-tech-giants-on-encryption-overhaul-video": "18ae5c9048d21556"
  }
 }
