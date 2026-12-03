@@ -1538,6 +1538,28 @@
    "source_url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026",
    "tier": "C",
    "note": "self-correction (omission): The entry omits the scope limit on evidence use: a verification is admissible only in a private party's civil action for personal injury or property damage caused by an AI model, and only to the extent the action relates to a harm or risk within the verification's state-approved scope. Quote: \"claims for personal injury or property damage caused by an artificial intelligence model\""
+  },
+  {
+   "entry_key": "mn-hf-4532-no-threshold",
+   "field": "penalties",
+   "old": "Attorney General civil penalty up to $10,000,000 for a first violation and $30,000,000 for a subsequent violation; private right of action for injured persons",
+   "new": "Attorney General civil penalty up to $10,000,000 for a first violation and $30,000,000 for a subsequent violation; private right of action for injured persons. Penalties are based on severity of the violation; the Attorney General may also seek injunctive or declaratory relief; injured persons may recover damages, costs, reasonable attorney fees, and other equitable relief.",
+   "date": "2026-12-03",
+   "run_id": "update-20261203-0005",
+   "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits that civil penalties are based on severity, that the Attorney General may also seek injunctive or declaratory relief, and the scope of the private right of action (damages, costs, attorney fees, equitable relief). Quote: \"based on severity of the violation:\""
+  },
+  {
+   "entry_key": "ny-s-10373-verification",
+   "field": "mechanism",
+   "old": "Would require large frontier developers to hire a third-party verifier every year to check whether they follow their framework, whether their redactions are allowed, and whether their public statements match the findings. A summary would be published within 60 days, and the developer would have to link it on its website within 15 days. The verifier would get unredacted access, its pay could not depend on the results, and the report would be kept for at least five years. The state office in the Department of Financial Services would accredit verifiers by July 1, 2028, and only accredited verifiers could be used from Jan 1, 2029. The Attorney General's civil penalties ($1M first, $3M later) would cover these duties, and the reports would be exempt from public-records requests. The sponsor's memo says the amended RAISE Act \"left a significant gap: … no mechanism exists to verify\"; the bill brings back the audit requirement that the March 2026 chapter amendment removed.",
+   "new": "Would require large frontier developers to hire a third-party verifier every year to check whether they follow their framework, whether their redactions are allowed, and whether their public statements match the findings. A summary would be published within 60 days, and the developer would have to link it on its website within 15 days. The verifier would get unredacted access, its pay could not depend on the results, and the report would be kept for at least five years. The state office in the Department of Financial Services would accredit verifiers by July 1, 2028, and only accredited verifiers could be used from Jan 1, 2029. Until accreditation applies, the developer may pick any verifier but not one with a financial stake in the developer or in which the developer has a financial stake. The Attorney General's civil penalties ($1M first, $3M later) would cover these duties, and the reports would be exempt from public-records requests. The sponsor's memo says the amended RAISE Act \"left a significant gap: … no mechanism exists to verify\"; the bill brings back the audit requirement that the March 2026 chapter amendment removed.",
+   "date": "2026-12-03",
+   "run_id": "update-20261203-0005",
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373",
+   "tier": "C",
+   "note": "self-correction (omission): The entry omits the rule that before the accreditation requirement applies, a developer may pick any verifier, but not one with a financial stake in the developer or in which the developer has a financial stake. The prior attempt's '2029' figure lacked a supporting quote, so this addition uses no new figure. Quote: \"a large frontier developer may retain, contract, or otherwise engage\""
   }
  ]
 }

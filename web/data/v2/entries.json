@@ -3075,7 +3075,7 @@
   "title": "S.10373 / A.11636 — third-party verification of RAISE compliance",
   "short_name": "NY S.10373 (verification)",
   "sponsor_text": "Sen. Andrew Gounardes (D) — the RAISE Act's own sponsor",
-  "mechanism": "Would require large frontier developers to hire a third-party verifier every year to check whether they follow their framework, whether their redactions are allowed, and whether their public statements match the findings. A summary would be published within 60 days, and the developer would have to link it on its website within 15 days. The verifier would get unredacted access, its pay could not depend on the results, and the report would be kept for at least five years. The state office in the Department of Financial Services would accredit verifiers by July 1, 2028, and only accredited verifiers could be used from Jan 1, 2029. The Attorney General's civil penalties ($1M first, $3M later) would cover these duties, and the reports would be exempt from public-records requests. The sponsor's memo says the amended RAISE Act \"left a significant gap: … no mechanism exists to verify\"; the bill brings back the audit requirement that the March 2026 chapter amendment removed.",
+  "mechanism": "Would require large frontier developers to hire a third-party verifier every year to check whether they follow their framework, whether their redactions are allowed, and whether their public statements match the findings. A summary would be published within 60 days, and the developer would have to link it on its website within 15 days. The verifier would get unredacted access, its pay could not depend on the results, and the report would be kept for at least five years. The state office in the Department of Financial Services would accredit verifiers by July 1, 2028, and only accredited verifiers could be used from Jan 1, 2029. Until accreditation applies, the developer may pick any verifier but not one with a financial stake in the developer or in which the developer has a financial stake. The Attorney General's civil penalties ($1M first, $3M later) would cover these duties, and the reports would be exempt from public-records requests. The sponsor's memo says the amended RAISE Act \"left a significant gap: … no mechanism exists to verify\"; the bill brings back the audit requirement that the March 2026 chapter amendment removed.",
   "thresholds": "Uses the RAISE Act definitions",
   "penalties": null,
   "status_text": "S.10373 was introduced May 15, 2026 and is in the Senate Internet & Technology Committee. The Assembly companion, A.11636, was introduced and referred to the Science & Technology Committee July 29, 2026.",
@@ -3121,12 +3121,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-03T00:05:44Z",
-   "run_id": "update-20261103-0005",
+   "checked_at": "2026-12-03T00:05:53Z",
+   "run_id": "update-20261203-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-03",
-  "last_changed": "2026-11-03",
+  "last_checked": "2026-12-03",
+  "last_changed": "2026-12-03",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-10373-a-11636-third-party-verification-of-raise-compliance-r",
    "section_name": "Pending, stalled and failed state bills"
@@ -3207,22 +3207,12 @@
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "Unredacted versions of all documents published by the large frontier developer",
+    "quote": "a large frontier developer may retain, contract, or otherwise engage",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373"
    },
    {
     "field": "mechanism",
-    "quote": "shall not condition any payment or form of compensation to a third party verifier upon the results of such verifier's assessment",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373"
-   },
-   {
-    "field": "mechanism",
-    "quote": "shall retain the third party verifier's report provided in subdivision one of this section for a minimum of five years",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373"
-   },
-   {
-    "field": "mechanism",
-    "quote": "shall clearly and conspicuously publish a link on its internet website to the summary provided in subdivision six of this section within fifteen days",
+    "quote": "a third party verifier with a financial stake in such developer",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373"
    }
   ],
@@ -3235,20 +3225,20 @@
     ]
    }
   },
-  "summary_line": "Would require large frontier developers to hire a third-party verifier each year to check compliance, with only accredited verifiers allowed from January 1, 2029.",
-  "thirty_seconds": {
-   "a": "Large frontier developers, as defined in the RAISE Act.",
-   "b": "Each year, would have to hire a third-party verifier to assess framework compliance, redactions and public statements; a summary would have to be published within 60 days.",
-   "c": "The Attorney General could seek up to $1,000,000 for a first violation and up to $3,000,000 for later ones."
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2026-12-03T00:05:53Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "af3844a7c7ac150d50996ccb1a02d5ecd2541e1023efb00db463c9a3bbde1748"
   },
+  "summary_line": "Would require large frontier developers to hire a third-party verifier each year to check their compliance with their own safety framework.",
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "page_verification": {
-   "method": "agent",
-   "checked_at": "2026-11-11T04:38:47.784Z",
-   "reviewer": "claude-opus-5-5",
-   "basis_sha256": "0fcfefff97399d5404a2afd5819a295eb1fcdf9a3522fd21260e4e39b83095b7"
+  "thirty_seconds": {
+   "a": "Large frontier developers covered by the RAISE Act definitions.",
+   "b": "Hire a third-party verifier every year to check compliance; the verifier's summary is published within 60 days and the developer links it within 15 days.",
+   "c": "The Attorney General could sue for civil penalties of up to $1,000,000 for a first violation and up to $3,000,000 for later ones."
   }
  },
  {
@@ -3797,7 +3787,7 @@
   "sponsor_text": "Rep. Jones (House); Senate companion S.F. 4509",
   "mechanism": "Would require a written safety and security protocol before deployment, published, with a redacted copy sent to the Attorney General; would ban deployment that creates an \"unreasonable risk of critical harm\"; and would require a yearly protocol review, reports of safety incidents to the Attorney General within 72 hours, test records kept so results can be repeated, and no false statements. The developer would keep an unredacted protocol with update records, and test records, for as long as the model is deployed plus five years. Enforcement: Attorney General civil penalties up to $10M for a first violation and $30M for later ones (the figures in the original New York RAISE Act), plus a right for any injured person to sue.",
   "thresholds": "No compute, cost or revenue threshold: \"developer\" = any person that has trained at least one AI model. \"Critical harm\" = death or serious physical or mental injury of 25 or more people, or at least $1,000,000 in damages (far lower than the $1B used by most bills), caused by a chemical, biological, radiological or nuclear weapon, or by autonomous conduct that would be a crime of intent, recklessness or gross negligence",
-  "penalties": "Attorney General civil penalty up to $10,000,000 for a first violation and $30,000,000 for a subsequent violation; private right of action for injured persons",
+  "penalties": "Attorney General civil penalty up to $10,000,000 for a first violation and $30,000,000 for a subsequent violation; private right of action for injured persons. Penalties are based on severity of the violation; the Attorney General may also seek injunctive or declaratory relief; injured persons may recover damages, costs, reasonable attorney fees, and other equitable relief.",
   "status_text": "Introduced Mar 23, 2026 and referred to the House Commerce Finance and Policy Committee. It had no further action and died when the 2026 session ended. Update (checked Nov 12, 2026): the official bill page lists only the introduction.",
   "signed_text": null,
   "effective_text": null,
@@ -3837,12 +3827,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-03T00:05:44Z",
-   "run_id": "update-20261103-0005",
+   "checked_at": "2026-12-03T00:05:53Z",
+   "run_id": "update-20261203-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-12",
-  "last_changed": "2026-11-03",
+  "last_checked": "2026-12-03",
+  "last_changed": "2026-12-03",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-f-4532-s-f-4509-titled-the-responsible-artificial-intelligence-safet",
    "section_name": "Catastrophic-risk regulation without a frontier threshold"
@@ -3941,6 +3931,26 @@
     "field": "mechanism",
     "quote": "is deployed, plus five years;",
     "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/"
+   },
+   {
+    "field": "penalties",
+    "quote": "based on severity of the violation:",
+    "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/"
+   },
+   {
+    "field": "penalties",
+    "quote": "injunctive or declaratory relief.",
+    "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/"
+   },
+   {
+    "field": "penalties",
+    "quote": "The attorney general may bring a civil action for a",
+    "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/"
+   },
+   {
+    "field": "penalties",
+    "quote": "to recover damages, costs, and disbursements, including reasonable",
+    "source_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/"
    }
   ],
   "identifiers": {
@@ -3952,28 +3962,27 @@
     ]
    }
   },
-  "summary_line": "Would have required any developer that has trained an AI model to adopt and publish a written safety protocol, and to report safety incidents to the Attorney General within 72 hours.",
-  "thirty_seconds": {
-   "a": "Any person that has trained at least one AI model; there is no compute, cost or revenue threshold.",
-   "b": "Would have had to adopt a written safety and security protocol before deployment, publish a redacted copy, send it to the Attorney General, review it yearly, and report safety incidents within 72 hours.",
-   "c": "The Attorney General could have sought civil penalties up to $10,000,000 for a first violation and $30,000,000 for a subsequent one. Injured persons could also have sued."
-  },
-  "key_facts": {
-   "enforced_by": "Attorney General"
-  },
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "94c822ac9f3b633ab21fdd3d3922f5209aaa6cadd61d96760e3721e708896119"
+   "method": "agent",
+   "checked_at": "2026-12-03T00:05:53Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "70d6e765d48668414daaffc46c133377559abcd62480469f28e1b4646fbba762"
   },
-  "display_name": "Minnesota AI safety protocol bill (no size threshold)",
   "more_links": [
    {
     "t": "Official source (checked 12 Nov 2026)",
     "u": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4532&ssn=0&y=2026"
    }
-  ]
+  ],
+  "summary_line": "Would have required any AI developer to adopt, publish and follow a safety protocol, report safety incidents within 72 hours, and avoid deploying models that create unreasonable risk of critical harm.",
+  "thirty_seconds": {
+   "a": "Any person that has trained at least one AI model; no compute, cost or revenue threshold applied. The bill failed and died when the 2026 session ended.",
+   "b": "Have a written safety and security protocol before deployment, publish a redacted copy, send it to the Attorney General, review it yearly, and report safety incidents within 72 hours.",
+   "c": "Attorney General civil penalties up to $10,000,000 for a first violation and $30,000,000 for later ones, plus a right for injured persons to sue."
+  },
+  "key_facts": {
+   "enforced_by": "Attorney General"
+  }
  },
  {
   "id": 20,
