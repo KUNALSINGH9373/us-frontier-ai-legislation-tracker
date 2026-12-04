@@ -1,6 +1,6 @@
 {
  "title": "Developments",
- "asof": "December 3, 2026",
+ "asof": "December 4, 2026",
  "intro": "A dated record of what happened around frontier-AI law in the United States from September 2026 onward, plus the June 2026 request to OpenAI recorded under Informal government requests to developers. It is wider than the tracker: it includes hearings, letters, investigations, executive statements and the industry incidents that lawmakers cited, none of which are legislation. Most items about a filed bill or published draft also have a tracker entry, linked from the item. Items were checked against the official page where one exists; where a source blocks automated access the item says so and names what corroborated it. Where the summary supplied to this site named the wrong sponsor or number, the correction is shown.",
  "bottom": "No federal frontier-AI bill became law in September or October 2026. California's SB 813 and AB 1405 were the period's enacted measures. New York's S.10701 was withdrawn on introduction; in October New York's S.10731 and Pennsylvania's H.B. 2829 were introduced, and Pennsylvania's H.B. 2800 and H.B. 2829 had a committee hearing. Every federal bill above remains at the referral stage; the administration's response through October was a voluntary accord, a terminology executive order, a task force with a 120-day report, and voluntary incident-response practices from NIST, NSA and CISA (Oct 16).",
  "kinds": {
@@ -2080,6 +2080,63 @@
      "field": "body",
      "quote": "We’re going to need to have Mr. Huang come back,",
      "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/round-2-for-jensen-huang-01191886"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "federal",
+   "title": "Nvidia CEO Jensen Huang testifies for about three hours before Senate Banking Committee on chip smuggling to China",
+   "body": "The Verge reports that Huang spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. Bloomberg reports that he said in testimony that a complex supply chain may have led to \"leakages.\"",
+   "basis": "press",
+   "links": [
+    {
+     "t": "The New York Times: Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+     "u": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html"
+    },
+    {
+     "t": "The Verge: Congress to Jensen: Seriously?",
+     "u": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
+    },
+    {
+     "t": "The Verge: 9 big moments from Jensen Huang’s hearing",
+     "u": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+    },
+    {
+     "t": "Politico: 'I think he's lying': Takeaways from Jensen Huang’s bruising testimony",
+     "u": "https://www.politico.com/news/2026/12/03/i-think-hes-lying-inside-jensen-huangs-bruising-testimony-01192028"
+    },
+    {
+     "t": "Wired: Jensen Huang’s Story Keeps Changing",
+     "u": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+    },
+    {
+     "t": "Bloomberg: Huang Hearing Wraps With Senators Warning More to Come",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video"
+    },
+    {
+     "t": "The New York Times: Huang Says He Had Security Clearance but Did Not Report His Affair",
+     "u": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html"
+    }
+   ],
+   "check": "From press reports (The New York Times, The Verge, Politico, Wired, Bloomberg); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-04T00:05:54Z",
+    "run_id": "update-20261204-0005",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.",
+     "source_url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+    },
+    {
+     "field": "body",
+     "quote": "in his testimony he said that a complex supply chain may have led to “leakages.”",
+     "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video"
     }
    ]
   }

@@ -1560,6 +1560,17 @@
    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10373",
    "tier": "C",
    "note": "self-correction (omission): The entry omits the rule that before the accreditation requirement applies, a developer may pick any verifier, but not one with a financial stake in the developer or in which the developer has a financial stake. The prior attempt's '2029' figure lacked a supporting quote, so this addition uses no new figure. Quote: \"a large frontier developer may retain, contract, or otherwise engage\""
+  },
+  {
+   "entry_key": "ny-s-10456-minimum-standards",
+   "field": "thresholds",
+   "old": "Uses the RAISE Act definitions",
+   "new": "Applies to \"large frontier developers\" and their \"frontier AI frameworks\"; takes effect tied to article 44-B of the general business law, as added by chapter 96 of the laws of 2026.",
+   "date": "2026-12-04",
+   "run_id": "update-20261204-0005",
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10456",
+   "tier": "C",
+   "note": "self-correction (error): The words \"Uses the RAISE Act definitions\" are not in SOURCE, which never says it adopts another act's definitions; it only ties the bill's effective date to article 44-B of the general business law, as added by chapter 96 of the laws of 2026. Those words are removed and replaced with the SOURCE terms and that timing link. Quote: \"if article 44-B of the general business law, as added by chapter 96 of the laws of 2026, shall not\""
   }
  ]
 }

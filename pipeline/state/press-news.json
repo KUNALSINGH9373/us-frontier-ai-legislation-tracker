@@ -93,6 +93,31 @@
     "bloomberg.com/news/videos/2026-12-03/bloomberg-open-interest-12-3-2026-video"
    ],
    "why": null
+  },
+  "9f4e0754de28691f": {
+   "at": "2026-12-04",
+   "decision": "publishable",
+   "event": "Senate Banking Committee hearing with Nvidia CEO Jensen Huang on chip smuggling to China on December 3, 2026",
+   "keys": [
+    "nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+    "theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+    "theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+    "politico.com/news/2026/12/03/i-think-hes-lying-inside-jensen-huangs-bruising-testimony-01192028",
+    "wired.com/story/jensen-huangs-story-keeps-changing",
+    "bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video",
+    "nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html"
+   ],
+   "why": null
+  },
+  "dee0a436b9e3aa83": {
+   "at": "2026-12-04",
+   "decision": "held",
+   "event": "Trump publicly urges Congress to investigate Nvidia and Huang quickly",
+   "keys": [
+    "politico.com/live-updates/2026/12/03/congress/trump-has-eyes-on-huang-01191467",
+    "nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
+   ],
+   "why": "the reviewer: not faithful; The title says Trump 'says Congress should investigate' Nvidia and Huang, which overstates the sources. The NYT says he told the paper Republicans 'should feel free to' investigate, which is permission, not a call to investigate. Politico says he urged Congress to conduct"
   }
  },
  "used": {
@@ -176,6 +201,13 @@
   "bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026": "out_of_scope",
   "bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares": "out_of_scope",
   "bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic": "out_of_scope",
-  "route-fifty.com/artificial-intelligence/2026/12/new-hampshire-legislators-seek-regulate-ai-one-issue-time/417505": "out_of_scope"
+  "route-fifty.com/artificial-intelligence/2026/12/new-hampshire-legislators-seek-regulate-ai-one-issue-time/417505": "out_of_scope",
+  "nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html": "9f4e0754de28691f",
+  "theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing": "9f4e0754de28691f",
+  "theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments": "9f4e0754de28691f",
+  "politico.com/news/2026/12/03/i-think-hes-lying-inside-jensen-huangs-bruising-testimony-01192028": "9f4e0754de28691f",
+  "wired.com/story/jensen-huangs-story-keeps-changing": "9f4e0754de28691f",
+  "bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video": "9f4e0754de28691f",
+  "nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html": "9f4e0754de28691f"
  }
 }

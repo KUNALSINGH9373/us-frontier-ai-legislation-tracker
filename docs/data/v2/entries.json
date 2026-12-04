@@ -3254,7 +3254,7 @@
   "short_name": "NY S.10456 (minimum standards)",
   "sponsor_text": "Sen. Andrew Gounardes (D)",
   "mechanism": "Would add a new section to New York's General Business Law requiring the state office to adopt rules by July 1, 2028 that set minimum standards for large frontier developers' frameworks, reviewed every year.",
-  "thresholds": "Uses the RAISE Act definitions",
+  "thresholds": "Applies to \"large frontier developers\" and their \"frontier AI frameworks\"; takes effect tied to article 44-B of the general business law, as added by chapter 96 of the laws of 2026.",
   "penalties": null,
   "status_text": "Introduced May 15, 2026; in the Senate Internet & Technology Committee.",
   "signed_text": null,
@@ -3290,12 +3290,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-03T00:05:44Z",
-   "run_id": "update-20261103-0005",
+   "checked_at": "2026-12-04T00:05:54Z",
+   "run_id": "update-20261204-0005",
    "rounds": 1
   },
-  "last_checked": "2026-11-03",
-  "last_changed": "2026-11-03",
+  "last_checked": "2026-12-04",
+  "last_changed": "2026-12-04",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-10456-minimum-standards-for-frontier-ai-frameworks-r",
    "section_name": "Pending, stalled and failed state bills"
@@ -3377,6 +3377,16 @@
     "field": "mechanism",
     "quote": "The office shall review the regulations promulgated under this section on an annual basis",
     "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10456"
+   },
+   {
+    "field": "thresholds",
+    "quote": "if article 44-B of the general business law, as added by chapter 96 of the laws of 2026, shall not",
+    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10456"
+   },
+   {
+    "field": "thresholds",
+    "quote": "require large frontier developers' frontier AI frameworks to meet minimum standards",
+    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S10456"
    }
   ],
   "identifiers": {
@@ -3387,17 +3397,17 @@
     ]
    }
   },
-  "summary_line": "Would require the state office to adopt regulations by July 1, 2028 setting minimum standards for large frontier developers' frontier AI frameworks, reviewed annually.",
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "f246f41997b85e6a43b92455b2fb5e7c92ab6ed578a7b6f25655e90e3bb27f5b"
+   "method": "agent",
+   "checked_at": "2026-12-04T00:05:54Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "dc02ac17c92eacad937719aa64b6e8639170b6d8d9f638c9754147ebe1337709"
   },
+  "summary_line": "Would require the state office to adopt rules by July 1, 2028 setting minimum standards for large frontier developers' frontier AI frameworks, reviewed every year.",
   "thirty_seconds": {
-   "a": "The state office set up under the RAISE Act, and large frontier developers whose frameworks the rules would cover.",
-   "b": "The office would have to adopt rules by July 1, 2028 setting minimum standards for frontier AI frameworks, and review them every year.",
-   "c": "The bill states no penalties of its own."
+   "a": "Large frontier developers and their frontier AI frameworks. The bill is pending in the Senate Internet & Technology Committee.",
+   "b": "The state office would have to adopt rules by July 1, 2028 setting minimum standards for these frameworks. The bill itself does not require a framework.",
+   "c": ""
   }
  },
  {
