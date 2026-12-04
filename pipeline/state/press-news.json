@@ -118,6 +118,27 @@
     "nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
    ],
    "why": "the reviewer: not faithful; The title says Trump 'says Congress should investigate' Nvidia and Huang, which overstates the sources. The NYT says he told the paper Republicans 'should feel free to' investigate, which is permission, not a call to investigate. Politico says he urged Congress to conduct"
+  },
+  "50ff11f743789009": {
+   "at": "2026-12-04",
+   "decision": "publishable",
+   "event": "Senate Banking Chair Tim Scott endorses including tougher AI chip and chip-equipment China export curbs in year-end defense bill",
+   "keys": [
+    "bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+    "politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
+   ],
+   "why": null
+  },
+  "6b4701a28ea0dc1d": {
+   "at": "2026-12-04",
+   "decision": "held",
+   "event": "Trump publicly urges and permits congressional investigation of Nvidia and Huang",
+   "keys": [
+    "politico.com/live-updates/2026/12/03/congress/trump-has-eyes-on-huang-01191467",
+    "nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+    "washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now"
+   ],
+   "why": "the reviewer: not faithful; The title says Trump 'says Congress should probe Nvidia and Huang', which overstates the sources. The NYT says Trump said Republicans 'should feel free' to investigate, which is permission, not endorsement. Politico says he urged Congress to finish its investigation swift"
   }
  },
  "used": {
@@ -208,6 +229,13 @@
   "politico.com/news/2026/12/03/i-think-hes-lying-inside-jensen-huangs-bruising-testimony-01192028": "9f4e0754de28691f",
   "wired.com/story/jensen-huangs-story-keeps-changing": "9f4e0754de28691f",
   "bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video": "9f4e0754de28691f",
-  "nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html": "9f4e0754de28691f"
+  "nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html": "9f4e0754de28691f",
+  "bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video": "out_of_scope",
+  "bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs": "50ff11f743789009",
+  "politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224": "50ff11f743789009",
+  "bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia": "out_of_scope",
+  "statescoop.com/states-could-use-ai-to-keep-their-own-ai-policies-up-to-date-researchers-say": "out_of_scope",
+  "bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot": "out_of_scope",
+  "bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown": "out_of_scope"
  }
 }

@@ -2139,6 +2139,43 @@
      "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/huang-hearing-wraps-with-senators-warning-more-to-come-video"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "federal",
+   "title": "Senate Banking Chair Scott backs adding China chip curbs to must-pass defense legislation, Bloomberg and Politico report",
+   "body": "Bloomberg reports that Congress is moving closer to passing tougher restrictions on sales of Nvidia's AI chips and ASML's chipmaking equipment to China, after Senate Banking Committee Chairman Tim Scott signed off on including the measures in must-pass defense legislation. Politico reports the endorsement came during questioning of Nvidia CEO Jensen Huang.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Politico: Scott endorses chip measures for year-end defense bill",
+     "u": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
+    },
+    {
+     "t": "Bloomberg: Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+    }
+   ],
+   "check": "From press reports (Bloomberg, Politico); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-04T01:14:46Z",
+    "run_id": "update-20261204-0114",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "Congress is moving closer to passing tougher restrictions on sales of Nvidia Corp.’s artificial intelligence chips and ASML Holding NV’s semiconductor-making equipment to China, after Senate Banking Committee Chairman Tim Scott signed off on including the measures in must-pass defense legislation.",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+    },
+    {
+     "field": "body",
+     "quote": "The endorsement came during questioning of Nvidia CEO Jensen Huang.",
+     "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
+    }
+   ]
   }
  ]
 }

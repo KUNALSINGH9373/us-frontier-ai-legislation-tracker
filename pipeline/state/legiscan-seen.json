@@ -18946,12 +18946,12 @@
  },
  "2158694": {
   "verdict": "no",
-  "reason": "Health Benefit Exchange technical amendment",
+  "reason": "Health benefit exchange technical amendment; no AI or computing connection shown",
   "title": "Health Benefit Exchange Authority Technical Amendment Act of 2026",
   "state": "DC",
   "number": "B26-0809",
-  "hash": "6840f4e156e7bc0a485e5fb29a4b9e1b",
-  "checked_at": "2026-10-13T07:14:36Z"
+  "hash": "52c8b8a4134c610f518a81a5ab47705f",
+  "checked_at": "2026-12-04T01:16:05Z"
  },
  "2158730": {
   "verdict": "other_jurisdiction",
@@ -20267,5 +20267,14 @@
   "number": "SB485",
   "hash": "18f28572a0223849a68cb0f80a815aab",
   "checked_at": "2026-12-04T00:06:47Z"
+ },
+ "2166131": {
+  "verdict": "no",
+  "reason": "Identity theft extended to AI deepfake impersonation; deepfakes/synthetic media",
+  "title": "Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology.",
+  "state": "NJ",
+  "number": "A5913",
+  "hash": "bbaebb60c56555d0af15d6836ab5bbe8",
+  "checked_at": "2026-12-04T01:16:05Z"
  }
 }
