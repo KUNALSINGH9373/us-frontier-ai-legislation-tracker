@@ -301,3 +301,9 @@
 {"at":"2026-12-04T08:09:50.510Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":2191,"output":76,"cost":0.0002571}
 {"at":"2026-12-04T08:09:53.204Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-04","input":1194,"output":215,"cost":0.004538}
 {"at":"2026-12-04T08:10:00.030Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261204-0805","input":2460,"output":1465,"cost":0.0009785}
+{"at":"2026-12-04T12:06:18.516Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":2902,"output":592,"cost":0.0005862}
+{"at":"2026-12-04T12:06:26.587Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":2351,"output":95,"cost":0.0002826}
+{"at":"2026-12-04T12:10:14.866Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":3711,"output":967,"cost":0.0008546000000000001}
+{"at":"2026-12-04T12:10:20.044Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-04","input":2283,"output":707,"cost":0.011636}
+{"at":"2026-12-04T12:10:23.827Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-04","input":5089,"output":462,"cost":0.014797999999999999}
+{"at":"2026-12-04T12:10:29.114Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261204-1205","input":2771,"output":1216,"cost":0.0008851}
