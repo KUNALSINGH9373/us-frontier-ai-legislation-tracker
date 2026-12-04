@@ -1181,6 +1181,37 @@
     }
    ],
    "added_by": "manual fix 26 Nov 2026"
+  },
+  "nj-a-5864": {
+   "bills": [
+    {
+     "bill_id": 2163579,
+     "number": "A5864",
+     "state": "NJ",
+     "session_id": 2250,
+     "session_name": "2026-2027 Regular Session",
+     "official_url": "https://www.njleg.state.nj.us/bill-search/2026/A5864",
+     "legiscan_url": "https://legiscan.com/NJ/bill/A5864/2026",
+     "year_end": 2027,
+     "session_open": true
+    }
+   ],
+   "status": "confirmed",
+   "entry_id": 118,
+   "short_name": "Frontier AI Safety Act",
+   "checks": [
+    {
+     "number": "A5864",
+     "found": true,
+     "bill_id": 2163579,
+     "session": "2026-2027 Regular Session",
+     "official_url": "https://www.njleg.state.nj.us/bill-search/2026/A5864",
+     "result": "match",
+     "note": "added by the pipeline from the LegiScan record the entry was drafted from (legiscan:2163579)"
+    }
+   ],
+   "added_by": "pipeline",
+   "run_id": "run-20261204-2320-6e04"
   }
  }
 }
