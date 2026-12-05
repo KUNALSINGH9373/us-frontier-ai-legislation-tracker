@@ -2,7 +2,7 @@
  "version": 1,
  "sources": {
   "legiscan": {
-   "last_success": "2026-12-05T12:06:22Z",
+   "last_success": "2026-12-05T15:57:35Z",
    "cursor": null,
    "hashes": {
     "1893423": "d3385d1ecaa0c403856481e3854f2c82",
@@ -560,13 +560,13 @@
    },
    "quota": {
     "period": "run",
-    "used": 15,
+    "used": 16,
     "limit": 100
    }
   },
   "congress_gov": {
-   "last_success": "2026-12-05T12:06:16Z",
-   "cursor": "2026-12-05T12:04:07Z",
+   "last_success": "2026-12-05T15:57:28Z",
+   "cursor": "2026-12-05T15:55:26Z",
    "hashes": {
     "119/hr/9925": "aaf161e11110510dc1852e3ef9b295427c9f00eee9a7e1fb7c88d0ee2d432d76",
     "119/s/1792": "01e7bbbd5cf87aa09c2850f3b456110cd1aae337aa7c7df363e83e933a7cd2d4",
@@ -862,7 +862,7 @@
    },
    "quota": {
     "period": "run",
-    "used": 54,
+    "used": 9,
     "limit": 400
    },
    "official_checked": {
@@ -1178,7 +1178,7 @@
     "119/hr/11142": "1d78e445109f5881ea28d1348adccc6442fcd1c3fd1b16043331c05e76aaba08",
     "119/hr/6731": "e17738c151f35e9f12099c1a1d52a991441507a9df1a9a189616aa9fb90ea5be",
     "119/hr/5106": "87b7a9f0e01f491b14cb5dbec960157114756fed93be33175be1e2ec7cc68da2",
-    "119/hr/2317": "ac8ee0412ffea7f951e5e3d744dd9baaabb9ded1c6c1b89ad4f123c4a3082f7d",
+    "119/hr/2317": "7a92cdeede03f3c244129f384b49b5ffee45410e0aac49480018c9da0adb9039",
     "119/hr/2709": "4d7c3a7a804b39579889f4ce18ac0813a12a7ba67e1d88f9c2c58668134901fa",
     "119/hr/1682": "c794360af744c7501fe8f40570d1d046ac17dd9e7ddef986f55b8fd5952975f4",
     "119/hr/1155": "c7584069b326f4b56b00a92a3de7edaa4dcc5a7be4ccb8eb0f8c31bec9aceca7",
@@ -1404,11 +1404,11 @@
     "119/hr/11178": "4451671989757c9648bf769f7018f381463fed905b3c18f14db72c7fea596e45",
     "119/hr/11181": "dea9eb8b4ea154ff7a564f5a19da9173c3cd2de3a3d7659cdc4e061c301ad54e",
     "119/s/5828": "d4aefafd2cca8f0ffaa6bd1eb8b83c2f9b9ede2f233e13c32c1f11b1a54126f0",
-    "119/hr/2001": "ac8ee0412ffea7f951e5e3d744dd9baaabb9ded1c6c1b89ad4f123c4a3082f7d",
-    "119/hr/1493": "ac8ee0412ffea7f951e5e3d744dd9baaabb9ded1c6c1b89ad4f123c4a3082f7d",
+    "119/hr/2001": "7a92cdeede03f3c244129f384b49b5ffee45410e0aac49480018c9da0adb9039",
+    "119/hr/1493": "7a92cdeede03f3c244129f384b49b5ffee45410e0aac49480018c9da0adb9039",
     "119/s/900": "cd366b619114c34aa2a4f8c2ff4136a8a3e27f6b25c53e04ce802a43094af907",
     "119/s/388": "8ae7fe3c29c4ff371331ae9a89ed9922e077843e354b66bae07be2f41859297c",
-    "119/hr/8463": "ac8ee0412ffea7f951e5e3d744dd9baaabb9ded1c6c1b89ad4f123c4a3082f7d",
+    "119/hr/8463": "7a92cdeede03f3c244129f384b49b5ffee45410e0aac49480018c9da0adb9039",
     "119/hr/8705": "083da6a2253e80a3a0e18f544712243df15f876370a09ca831b4155cabd05364",
     "119/hr/11192": "a1c24d28528507a8d1d80ca216147dcc8e40728a94017a9bcc8e7f3aa4546b11",
     "119/hr/8997": "426f46365b6d6e8aa278e25269de7b4e71b1c7660b217a81bff2d526f5479578",
@@ -1505,7 +1505,7 @@
    }
   },
   "federal_register": {
-   "last_success": "2026-12-05T12:06:18Z",
+   "last_success": "2026-12-05T15:57:30Z",
    "cursor": "2026-12-05",
    "hashes": {
     "2026-20023": "2224a32ef5f0d63f651a4011e8f5a281337d66f5a905aab7b6d538cb235a4d7b",

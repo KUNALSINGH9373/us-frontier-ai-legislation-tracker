@@ -391,3 +391,7 @@
 {"at":"2026-12-05T12:10:07.054Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-05","input":1439,"output":265,"cost":0.005528}
 {"at":"2026-12-05T12:10:08.826Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-05","input":1167,"output":106,"cost":0.0033940000000000003}
 {"at":"2026-12-05T12:10:14.063Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261205-1205","input":2577,"output":1202,"cost":0.0008587}
+{"at":"2026-12-05T16:01:22.782Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":2761,"output":810,"cost":0.0006811}
+{"at":"2026-12-05T16:01:25.492Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2026-12-05","input":1535,"output":244,"cost":0.005509999999999999}
+{"at":"2026-12-05T16:01:27.614Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2026-12-05","input":1173,"output":89,"cost":0.003236}
+{"at":"2026-12-05T16:01:34.538Z","role":"validator","model":"claude-haiku-5-5","itemId":"press-news:update-20261205-1557","input":2510,"output":1504,"cost":0.001003}
