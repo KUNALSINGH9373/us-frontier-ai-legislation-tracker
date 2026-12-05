@@ -139,6 +139,16 @@
     "washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now"
    ],
    "why": "the reviewer: not faithful; The title says Trump 'says Congress should probe Nvidia and Huang', which overstates the sources. The NYT says Trump said Republicans 'should feel free' to investigate, which is permission, not endorsement. Politico says he urged Congress to finish its investigation swift"
+  },
+  "40837408df91e75b": {
+   "at": "2026-12-05",
+   "decision": "publishable",
+   "event": "Public release of the transcript of Jensen Huang's 11-hour closed-door interview with House lawmakers.",
+   "keys": [
+    "washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows",
+    "bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+   ],
+   "why": null
   }
  },
  "used": {
@@ -260,6 +270,8 @@
   "bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says": "out_of_scope",
   "nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html": "out_of_scope",
   "nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html": "out_of_scope",
-  "bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video": "out_of_scope"
+  "bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video": "out_of_scope",
+  "washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows": "40837408df91e75b",
+  "bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript": "40837408df91e75b"
  }
 }

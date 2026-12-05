@@ -2176,6 +2176,43 @@
      "source_url": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "federal",
+   "title": "Transcript of 11-hour closed-door interview of Nvidia CEO Jensen Huang with four House lawmakers released",
+   "body": "Bloomberg reports that the transcript of the 11-hour, closed-door interview between Nvidia CEO Jensen Huang and four US House lawmakers has been publicly released. The Washington Post reports that Huang sought to defend his company but at numerous points said he could not recall or did not know key details about its relationship with China.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "The Washington Post: Lawmakers pressed Huang on his memory in private interview, transcript shows",
+     "u": "https://www.washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows/"
+    },
+    {
+     "t": "Bloomberg: Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+    }
+   ],
+   "check": "From press reports (The Washington Post, Bloomberg); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-05T08:05:56Z",
+    "run_id": "update-20261205-0805",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+    },
+    {
+     "field": "body",
+     "quote": "Nvidia CEO Jensen Huang sought to defend his company but at numerous points said he could not recall or did not know key details about the company’s relationship with China.",
+     "source_url": "https://www.washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows/"
+    }
+   ]
   }
  ]
 }
