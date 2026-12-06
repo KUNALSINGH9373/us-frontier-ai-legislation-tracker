@@ -9,7 +9,7 @@
    "last_tried": "2026-12-06T08:05:52Z",
    "tries": 6,
    "replay": {
-    "run_id": "run-20261206-0806-a114",
+    "run_id": "run-20261206-1206-83bc",
     "item": {
      "item_id": "congress_gov:119/hr/10152",
      "source": "congress_gov",
@@ -18,7 +18,7 @@
      "change": "new",
      "reason": "discovery",
      "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
-     "fetched_at": "2026-12-06T08:18:27Z",
+     "fetched_at": "2026-12-06T12:19:16Z",
      "raw_hash": "47b4d4ffa2c63adb3c22267cbc111feaa7e5836bdf6f28e7c163e7be353356ae",
      "raw_path": "raw/congress_gov/119-hr-10152.json",
      "title": "Open-Source AI Leadership Act"
@@ -41,7 +41,7 @@
       "outcome": "publishable",
       "operation": "create",
       "attempts": 3,
-      "tokens": 153546,
+      "tokens": 149100,
       "reason": null
      },
      "draft": {
@@ -60,12 +60,12 @@
        "title": "H.R. 10152 — Open-Source AI Leadership Act",
        "short_name": "Open-Source AI Leadership Act",
        "sponsor_text": "Rep. Gabe Evans (R-CO)",
-       "mechanism": "The Secretary must take any of the following actions as appropriate, including designating a single point of contact to coordinate any effort between the Department of Commerce, any relevant private sector entity, and any other relevant stakeholder to support qualified open models.; The Secretary must take any of the following actions as appropriate, including reviewing any relevant program or power of the Secretary related to qualified open models and directing the head of any such program, as appropriate, to support such adoption and use.; The Secretary must take any of the following actions as appropriate, including identifying any barrier to the adoption and use of qualified open models and taking any action as appropriate to address any such barrier.; The Secretary must take any of the following actions as appropriate, including entering into agreements, as appropriate, to support qualified open models with a private sector entity (including a startup), an agency, a State, or a qualified foreign partner.; The Secretary must take any of the following actions as appropriate, including developing policy and recommendations to facilitate the adoption and use of qualified open models.; The Secretary must take any of the following actions as appropriate, including identifying any relevant evidence-based approach, best practice, framework, benchmark, or other method, as appropriate, to monitor the adoption and use of qualified open models and foreign adversary models.; The Secretary must identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including risks related to training, personal and proprietary information, supply chains, outputs, safety features, and chemical, biological, radiological, or nuclear capabilities.; The Secretary must publish on a publicly facing website, not later than 18 months after the date of the enactment of this Act and annually thereafter, a report assessing foreign adversary model risks, with information on their adoption, cost, capability and performance, and a comparison with qualified open models, as available; under Sec. 3(d) this requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act.; The Secretary must submit the report to the House Committee on Energy and Commerce and the Senate Committee on Commerce, Science, and Transportation not later than 30 days after its publication under subsection (b).",
-       "thresholds": "The risk assessment in Sec. 3 concerns foreign adversary models: open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to its control.; Sec. 2 support actions concern qualified open models: open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.; \"Covered nation\" has the meaning given in section 4872(f) of title 10, United States Code.; \"Foreign adversary model\" means an open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to the control of a covered nation.; An open AI model is an AI model with model weights publicly released for download or distribution, or one distributed under an open license that permits use, modification, and redistribution of its source code and model weights.; An AI model is a software component of an information system that incorporates AI and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.; \"Artificial intelligence\" has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).; A qualified open model is an open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to the control of a covered nation.; A U.S. person is a person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.; A qualified foreign partner is a foreign country or foreign political and economic union that is not a covered nation.; \"Secretary\" means the Secretary of Commerce.; \"State\" means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.; \"Agency\" has the meaning given in section 551 of title 5, United States Code.",
+       "mechanism": "The Secretary must take any of the following actions as appropriate to support qualified open models: designate a single point of contact to coordinate Commerce, relevant private sector entities and other relevant stakeholders.; The Secretary must take any of the following actions as appropriate to support qualified open models: review any relevant program or power and direct the head of any such program, as appropriate, to support such adoption and use.; The Secretary must take any of the following actions as appropriate to support qualified open models: identify any barrier to their adoption and use and take any action as appropriate to address any such barrier.; The Secretary must take any of the following actions as appropriate to support qualified open models: enter into agreements, as appropriate, with a private sector entity (including a startup), an agency, a State or a qualified foreign partner.; The Secretary must take any of the following actions as appropriate to support qualified open models: develop policy and recommendations to facilitate their adoption and use.; The Secretary must take any of the following actions as appropriate to support qualified open models: identify any relevant evidence-based approach, best practice, framework, benchmark or other method, as appropriate, to monitor adoption and use of qualified open models and foreign adversary models.; The Secretary must identify, assess, and, as appropriate, make publicly known any risk related to the adoption and use of foreign adversary models, including any risk related to the matters listed in Sec. 3(a)(1)-(6).; The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation, including safety or security features.; The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.; The Secretary must publish on a publicly facing website, not later than 18 months after enactment and annually thereafter, a report assessing foreign adversary model risks and their adoption, cost, capability and performance, compared with qualified open models as available.; The Secretary must submit the report to the House Committee on Energy and Commerce and the Senate Committee on Commerce, Science, and Transportation not later than 30 days after its publication under subsection (b).",
+       "thresholds": "The models the Secretary must assess under Sec. 3 are open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.; The models the Secretary acts to support under Sec. 2 are open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not by a covered nation or an entity or individual it controls.; An open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.; An AI model with publicly released weights for download or distribution, or distributed under an open license permitting use, modification and redistribution of its source code and model weights.; A software component of an information system that incorporates artificial intelligence and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.; An open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.; Has the meaning given in section 4872(f) of title 10, United States Code; the bill does not list the nations itself.; A person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.; A foreign country or foreign political and economic union that is not a covered nation.; The Secretary of Commerce.; Has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).; Has the meaning given in section 551 of title 5, United States Code.; Each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
        "penalties": null,
        "status_text": "Introduced / status: Aug 27, 2026; Ordered to be Reported by the Yeas and Nays: 26 - 21 (Sept 16, 2026)",
        "signed_text": null,
-       "effective_text": "Not stated in the bill; the Secretary's first report is due not later than 18 months after the date of enactment, and annually thereafter, and the report requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act",
+       "effective_text": "Not stated in the bill; the Secretary must publish the first report not later than 18 months after the date of the enactment of this Act",
        "events": [
         {
          "date": "2026-08-27",
@@ -89,7 +89,7 @@
          "label": "Congress.gov record: Open-Source AI Leadership Act",
          "url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
          "kind": "primary",
-         "retrieved_at": "2026-12-06T08:18:27Z"
+         "retrieved_at": "2026-12-06T12:19:16Z"
         }
        ],
        "confidence": {
@@ -113,11 +113,6 @@
         },
         {
          "field": "thresholds",
-         "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code.",
-         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
-        },
-        {
-         "field": "thresholds",
          "quote": "The term ``foreign adversary model'' means an open artificial intelligence model that is developed or made available in interstate or foreign commerce by-- (A) a covered nation; or (B) an entity or individual that is subject to the control of a covered nation.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
@@ -133,12 +128,12 @@
         },
         {
          "field": "thresholds",
-         "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
+         "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
          "field": "thresholds",
-         "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation.",
+         "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
@@ -158,12 +153,17 @@
         },
         {
          "field": "thresholds",
-         "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
+         "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
          "field": "thresholds",
          "quote": "The term ``agency'' has the meaning given that term in section 551 of title 5, United States Code.",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "thresholds",
+         "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
@@ -228,7 +228,27 @@
         },
         {
          "field": "mechanism",
-         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following: (1) The training of a foreign adversary model, including any risk related to a covered nation, or an entity or individual that is subject to the control of a covered nation, conducting any such training through any unauthorized use of an artificial intelligence model. (2) The confidentiality, integrity, and accessibility of personal and proprietary information, including any risk of access to such information by a covered nation or an entity or individual that is subject to the control of a covered nation. (3) The security and resiliency of any organization that uses or adopts a foreign adversary model and any risk that may result to the supply chain of such organization as a result of any such use or adoption. (4) Any output of a foreign adversary model, including with respect to historical accuracy, scientific inquiry, and freedom of expression. (5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation. (6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.",
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "mechanism",
+         "quote": "(5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation.",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "mechanism",
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "mechanism",
+         "quote": "(6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "mechanism",
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
@@ -243,22 +263,22 @@
         },
         {
          "field": "effective_text",
-         "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter,",
+         "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish on a publicly facing website a report",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
          "field": "effective_text",
-         "quote": "Not later than 30 days after the publication of a report under subsection (b),",
-         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
-        },
-        {
-         "field": "mechanism",
-         "quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
+         "quote": "Not later than 30 days after the publication of a report under subsection (b), the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate the report.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
          "field": "mechanism",
          "quote": "Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce.",
+         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+        },
+        {
+         "field": "mechanism",
+         "quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
          "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
         },
         {
@@ -286,8 +306,8 @@
        },
        "verification": {
         "method": "agent",
-        "checked_at": "2026-12-06T08:20:57Z",
-        "run_id": "run-20261206-0806-a114",
+        "checked_at": "2026-12-06T12:23:26Z",
+        "run_id": "run-20261206-1206-83bc",
         "rounds": 3
        },
        "last_checked": "2026-12-06",
@@ -342,11 +362,8 @@
          "summary": "Not in the bill text."
         },
         "effective_date": {
-         "value": "partial",
-         "summary": "The bill states no effective date for the Act as a whole; the Secretary's first report is due not later than 18 months after enactment, and annually thereafter, until the requirement stops applying 10 years after enactment (Sec. 3(d)).",
-         "section": "Sec. 3(b)",
-         "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter,",
-         "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152"
+         "value": "not_in_bill",
+         "summary": "Not in the bill text."
         }
        },
        "duties_basis": {
@@ -354,131 +371,132 @@
         "sha256": "2430def49fdd5205b66582ef5e6f8a5cac0b07367671c4de568b621f16480858",
         "chars": 10216,
         "method": "agent",
-        "checked_at": "2026-12-06T08:20:57Z"
+        "checked_at": "2026-12-06T12:23:26Z"
        },
        "plain": {
         "name_quote": "This Act may be cited as the ``Open-Source AI Leadership Act''.",
         "box": {
-         "applies_to": "The Secretary of Commerce; no duties on private parties. Risk assessments concern foreign adversary models: open AI models developed or made available by a covered nation or an entity or individual subject to its control.",
+         "applies_to": "the Secretary of Commerce; no duties on private parties. Covers open AI models developed or made available in interstate or foreign commerce by a covered nation or by an entity or individual subject to its control (foreign adversary models), and open models developed and made available by a U.S. person (domiciled, headquartered and organized in the United States) and not developed or made available by a covered nation or a controlled entity (qualified open models).",
          "requires_lead": "Directs",
-         "requires": "the Secretary to identify, assess and, as appropriate, make publicly known risks of foreign adversary models; publish a report not later than 18 months after enactment and annually thereafter, but that requirement does not apply beginning 10 years after enactment; and take listed actions, as appropriate, to support qualified open models, among other duties.",
+         "requires": "the Secretary of Commerce to identify, assess and, as appropriate, make publicly known risks of foreign adversary models; publish a report on a publicly facing website not later than 18 months after enactment and annually thereafter; and take listed actions, as appropriate, to support qualified open models, among other duties.",
          "enforcement": "none",
-         "effective": "Not stated in the bill; the Secretary's first report is due not later than 18 months after the date of enactment, and annually thereafter, and the report requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act"
+         "effective": "Not stated in the bill; the Secretary must publish the first report not later than 18 months after the date of the enactment of this Act"
         },
         "items": {
          "coverage": [
           {
            "id": "c1",
-           "text": "The risk assessment in Sec. 3 concerns foreign adversary models: open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to its control.",
+           "text": "The models the Secretary must assess under Sec. 3 are open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.",
            "quote": "The term ``foreign adversary model'' means an open artificial intelligence model that is developed or made available in interstate or foreign commerce by-- (A) a covered nation; or (B) an entity or individual that is subject to the control of a covered nation.",
            "sec": "Sec. 5(5)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "conditions": [
             "open artificial intelligence model",
             "developed or made available in interstate or foreign commerce",
-            "by a covered nation or an entity or individual that is subject to the control of a covered nation"
+            "by a covered nation or an entity or individual subject to the control of a covered nation"
            ]
           },
           {
            "id": "c2",
-           "text": "Sec. 2 support actions concern qualified open models: open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.",
+           "text": "The models the Secretary acts to support under Sec. 2 are open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not by a covered nation or an entity or individual it controls.",
            "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation.",
            "sec": "Sec. 5(8)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "conditions": [
+            "open artificial intelligence model",
             "developed and made available by a U.S. person in interstate or foreign commerce",
-            "not developed or made available by a covered nation or an entity or individual that is subject to the control of a covered nation"
+            "not developed or made available by a covered nation or an entity or individual subject to its control"
            ]
           }
          ],
          "definitions": [
           {
            "id": "d1",
-           "text": "\"Covered nation\" has the meaning given in section 4872(f) of title 10, United States Code.",
-           "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code.",
-           "sec": "Sec. 5(4)",
-           "term": "covered nation"
-          },
-          {
-           "id": "d2",
-           "text": "\"Foreign adversary model\" means an open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to the control of a covered nation.",
+           "text": "An open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.",
            "quote": "The term ``foreign adversary model'' means an open artificial intelligence model that is developed or made available in interstate or foreign commerce by-- (A) a covered nation; or (B) an entity or individual that is subject to the control of a covered nation.",
            "sec": "Sec. 5(5)",
            "term": "foreign adversary model"
           },
           {
-           "id": "d3",
-           "text": "An open AI model is an AI model with model weights publicly released for download or distribution, or one distributed under an open license that permits use, modification, and redistribution of its source code and model weights.",
+           "id": "d2",
+           "text": "An AI model with publicly released weights for download or distribution, or distributed under an open license permitting use, modification and redistribution of its source code and model weights.",
            "quote": "The term ``open artificial intelligence model'' means an artificial intelligence model-- (A) with model weights that are publicly released for download or distribution; or (B) that is distributed under an open license that permits use, modification, and redistribution of the source code and model weights of the model.",
            "sec": "Sec. 5(6)",
            "term": "open artificial intelligence model"
           },
           {
-           "id": "d4",
-           "text": "An AI model is a software component of an information system that incorporates AI and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.",
+           "id": "d3",
+           "text": "A software component of an information system that incorporates artificial intelligence and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.",
            "quote": "The term ``artificial intelligence model'' means a software component of an information system that incorporates artificial intelligence and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.",
            "sec": "Sec. 5(3)",
            "term": "artificial intelligence model"
           },
           {
-           "id": "d5",
-           "text": "\"Artificial intelligence\" has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
-           "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
-           "sec": "Sec. 5(2)",
-           "term": "artificial intelligence"
-          },
-          {
-           "id": "d6",
-           "text": "A qualified open model is an open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to the control of a covered nation.",
+           "id": "d4",
+           "text": "An open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.",
            "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation.",
            "sec": "Sec. 5(8)",
            "term": "qualified open model"
           },
           {
-           "id": "d7",
-           "text": "A U.S. person is a person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.",
+           "id": "d5",
+           "text": "Has the meaning given in section 4872(f) of title 10, United States Code; the bill does not list the nations itself.",
+           "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code.",
+           "sec": "Sec. 5(4)",
+           "term": "covered nation"
+          },
+          {
+           "id": "d6",
+           "text": "A person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.",
            "quote": "The term ``U.S. person'' means a person that-- (A) is domiciled in the United States; (B) is headquartered in the United States; and (C) is organized under the laws of the United States.",
            "sec": "Sec. 5(11)",
            "term": "U.S. person"
           },
           {
-           "id": "d8",
-           "text": "A qualified foreign partner is a foreign country or foreign political and economic union that is not a covered nation.",
+           "id": "d7",
+           "text": "A foreign country or foreign political and economic union that is not a covered nation.",
            "quote": "The term ``qualified foreign partner'' means a foreign country or foreign political and economic union that is not a covered nation.",
            "sec": "Sec. 5(7)",
            "term": "qualified foreign partner"
           },
           {
-           "id": "d9",
-           "text": "\"Secretary\" means the Secretary of Commerce.",
+           "id": "d8",
+           "text": "The Secretary of Commerce.",
            "quote": "The term ``Secretary'' means the Secretary of Commerce.",
            "sec": "Sec. 5(9)",
            "term": "Secretary"
           },
           {
-           "id": "d10",
-           "text": "\"State\" means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
-           "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
-           "sec": "Sec. 5(10)",
-           "term": "State"
+           "id": "d9",
+           "text": "Has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
+           "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).",
+           "sec": "Sec. 5(2)",
+           "term": "artificial intelligence"
           },
           {
-           "id": "d11",
-           "text": "\"Agency\" has the meaning given in section 551 of title 5, United States Code.",
+           "id": "d10",
+           "text": "Has the meaning given in section 551 of title 5, United States Code.",
            "quote": "The term ``agency'' has the meaning given that term in section 551 of title 5, United States Code.",
            "sec": "Sec. 5(1)",
            "term": "agency"
+          },
+          {
+           "id": "d11",
+           "text": "Each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
+           "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
+           "sec": "Sec. 5(10)",
+           "term": "State"
           }
          ],
          "exclusions": [],
          "duties": [
           {
            "id": "u1",
-           "text": "The Secretary must take any of the following actions as appropriate, including designating a single point of contact to coordinate any effort between the Department of Commerce, any relevant private sector entity, and any other relevant stakeholder to support qualified open models.",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: designate a single point of contact to coordinate Commerce, relevant private sector entities and other relevant stakeholders.",
            "quote": "(1) Designate a single point of contact to coordinate any effort between the Department of Commerce, any relevant private sector entity, and any other relevant stakeholder to support the adoption and use of qualified open models.",
            "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
            "sec": "Sec. 2(1)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
@@ -489,111 +507,139 @@
           },
           {
            "id": "u2",
-           "text": "The Secretary must take any of the following actions as appropriate, including reviewing any relevant program or power of the Secretary related to qualified open models and directing the head of any such program, as appropriate, to support such adoption and use.",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: review any relevant program or power and direct the head of any such program, as appropriate, to support such adoption and use.",
            "quote": "(2) Review any relevant program or power of the Secretary related to the adoption and use of qualified open models and direct the head of any such program, as appropriate, to support such adoption and use.",
            "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
            "sec": "Sec. 2(2)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
             "any of the following actions",
             "as appropriate",
-            "direct the head of any such program, as appropriate"
+            "to support the adoption and use of qualified open models in interstate and foreign commerce"
            ]
           },
           {
            "id": "u3",
-           "text": "The Secretary must take any of the following actions as appropriate, including identifying any barrier to the adoption and use of qualified open models and taking any action as appropriate to address any such barrier.",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: identify any barrier to their adoption and use and take any action as appropriate to address any such barrier.",
            "quote": "(3) Identify any barrier to the adoption and use of qualified open models and take any action as appropriate to address any such barrier.",
            "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
            "sec": "Sec. 2(3)",
-           "party": "the Secretary of Commerce",
-           "kind": "agency",
-           "force": "duty",
-           "conditions": [
-            "any of the following actions",
-            "as appropriate"
-           ]
-          },
-          {
-           "id": "u4",
-           "text": "The Secretary must take any of the following actions as appropriate, including entering into agreements, as appropriate, to support qualified open models with a private sector entity (including a startup), an agency, a State, or a qualified foreign partner.",
-           "quote": "(4) Enter into agreements, as appropriate, to support the adoption and use of qualified open models with any of the following: (A) A private sector entity, including a startup. (B) An agency. (C) A State. (D) A qualified foreign partner.",
-           "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
-           "sec": "Sec. 2(4)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
             "any of the following actions",
             "as appropriate",
-            "with a private sector entity (including a startup), an agency, a State, or a qualified foreign partner"
+            "to support the adoption and use of qualified open models in interstate and foreign commerce"
+           ]
+          },
+          {
+           "id": "u4",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: enter into agreements, as appropriate, with a private sector entity (including a startup), an agency, a State or a qualified foreign partner.",
+           "quote": "(4) Enter into agreements, as appropriate, to support the adoption and use of qualified open models with any of the following: (A) A private sector entity, including a startup. (B) An agency. (C) A State. (D) A qualified foreign partner.",
+           "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
+           "sec": "Sec. 2(4)",
+           "party": "the Secretary (of Commerce)",
+           "kind": "agency",
+           "force": "duty",
+           "conditions": [
+            "any of the following actions",
+            "as appropriate",
+            "to support the adoption and use of qualified open models in interstate and foreign commerce"
            ]
           },
           {
            "id": "u5",
-           "text": "The Secretary must take any of the following actions as appropriate, including developing policy and recommendations to facilitate the adoption and use of qualified open models.",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: develop policy and recommendations to facilitate their adoption and use.",
            "quote": "(5) Develop policy and recommendations to facilitate the adoption and use of qualified open models.",
            "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
            "sec": "Sec. 2(5)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
             "any of the following actions",
-            "as appropriate"
+            "as appropriate",
+            "to support the adoption and use of qualified open models in interstate and foreign commerce"
            ]
           },
           {
            "id": "u6",
-           "text": "The Secretary must take any of the following actions as appropriate, including identifying any relevant evidence-based approach, best practice, framework, benchmark, or other method, as appropriate, to monitor the adoption and use of qualified open models and foreign adversary models.",
+           "text": "The Secretary must take any of the following actions as appropriate to support qualified open models: identify any relevant evidence-based approach, best practice, framework, benchmark or other method, as appropriate, to monitor adoption and use of qualified open models and foreign adversary models.",
            "quote": "(6) Identify any relevant evidence-based approach, best practice, framework, benchmark, or other method, as appropriate, to monitor the adoption and use of qualified open models and foreign adversary models.",
            "lead_in": "The Secretary shall take any of the following actions as appropriate to support the adoption and use of qualified open models in interstate and foreign commerce:",
            "sec": "Sec. 2(6)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
             "any of the following actions",
-            "as appropriate"
+            "as appropriate",
+            "to support the adoption and use of qualified open models in interstate and foreign commerce"
            ]
           },
           {
            "id": "u7",
-           "text": "The Secretary must identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including risks related to training, personal and proprietary information, supply chains, outputs, safety features, and chemical, biological, radiological, or nuclear capabilities.",
-           "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following: (1) The training of a foreign adversary model, including any risk related to a covered nation, or an entity or individual that is subject to the control of a covered nation, conducting any such training through any unauthorized use of an artificial intelligence model. (2) The confidentiality, integrity, and accessibility of personal and proprietary information, including any risk of access to such information by a covered nation or an entity or individual that is subject to the control of a covered nation. (3) The security and resiliency of any organization that uses or adopts a foreign adversary model and any risk that may result to the supply chain of such organization as a result of any such use or adoption. (4) Any output of a foreign adversary model, including with respect to historical accuracy, scientific inquiry, and freedom of expression. (5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation. (6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.",
+           "text": "The Secretary must identify, assess, and, as appropriate, make publicly known any risk related to the adoption and use of foreign adversary models, including any risk related to the matters listed in Sec. 3(a)(1)-(6).",
+           "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
            "sec": "Sec. 3(a)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "conditions": [
-            "make publicly known, as appropriate",
-            "risk related to the adoption and use of foreign adversary models"
+            "as appropriate (for making risks publicly known)",
+            "risks related to the adoption and use of foreign adversary models"
            ]
           },
           {
            "id": "u8",
-           "text": "The Secretary must publish on a publicly facing website, not later than 18 months after the date of the enactment of this Act and annually thereafter, a report assessing foreign adversary model risks, with information on their adoption, cost, capability and performance, and a comparison with qualified open models, as available; under Sec. 3(d) this requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
+           "text": "The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation, including safety or security features.",
+           "quote": "(5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation.",
+           "lead_in": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
+           "sec": "Sec. 3(a)(5)",
+           "party": "the Secretary (of Commerce)",
+           "kind": "agency",
+           "force": "duty",
+           "conditions": [
+            "as appropriate (for making risks publicly known)"
+           ]
+          },
+          {
+           "id": "u9",
+           "text": "The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.",
+           "quote": "(6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.",
+           "lead_in": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:",
+           "sec": "Sec. 3(a)(6)",
+           "party": "the Secretary (of Commerce)",
+           "kind": "agency",
+           "force": "duty",
+           "conditions": [
+            "as appropriate (for making risks publicly known)"
+           ]
+          },
+          {
+           "id": "u10",
+           "text": "The Secretary must publish on a publicly facing website, not later than 18 months after enactment and annually thereafter, a report assessing foreign adversary model risks and their adoption, cost, capability and performance, compared with qualified open models as available.",
            "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish on a publicly facing website a report that assesses any risk related to a foreign adversary model identified and assessed under subsection (a) and information relating to the following: (1) An overview of the adoption and use of leading foreign adversary models. (2) The cost, capability, and performance of foreign adversary models. (3) A comparison between the information required by paragraphs (1) and (2) relating to foreign adversary models and such information, as available, relating to qualified open models.",
            "sec": "Sec. 3(b)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "deadline": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter",
            "conditions": [
             "on a publicly facing website",
             "annually thereafter",
-            "comparison with qualified open models, as available",
-            "Sec. 3(d): the requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act"
+            "comparison with qualified open models uses such information as available"
            ]
           },
           {
-           "id": "u9",
+           "id": "u11",
            "text": "The Secretary must submit the report to the House Committee on Energy and Commerce and the Senate Committee on Commerce, Science, and Transportation not later than 30 days after its publication under subsection (b).",
            "quote": "Not later than 30 days after the publication of a report under subsection (b), the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate the report.",
            "sec": "Sec. 3(c)",
-           "party": "the Secretary of Commerce",
+           "party": "the Secretary (of Commerce)",
            "kind": "agency",
            "force": "duty",
            "deadline": "Not later than 30 days after the publication of a report under subsection (b)",
@@ -606,31 +652,31 @@
          "effective": [
           {
            "id": "e1",
-           "text": "The Secretary's first report is due not later than 18 months after the date of the enactment of this Act, and annually thereafter; under Sec. 3(d) the requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act. The bill states no enactment date.",
-           "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter,",
+           "text": "The Secretary must publish the report not later than 18 months after the date of the enactment of this Act, and annually thereafter. The bill states no other effective date.",
+           "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish on a publicly facing website a report",
            "sec": "Sec. 3(b)"
           },
           {
            "id": "e2",
-           "text": "The Secretary must submit each report to the congressional committees not later than 30 days after the publication of a report under subsection (b).",
-           "quote": "Not later than 30 days after the publication of a report under subsection (b),",
+           "text": "The Secretary must submit each report to the named congressional committees not later than 30 days after its publication under subsection (b).",
+           "quote": "Not later than 30 days after the publication of a report under subsection (b), the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate the report.",
            "sec": "Sec. 3(c)"
           }
          ],
          "other_provisions": [
           {
            "id": "o1",
+           "text": "Nothing in the Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open AI model in interstate or foreign commerce.",
+           "quote": "Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce.",
+           "sec": "Sec. 4",
+           "kind": "other"
+          },
+          {
+           "id": "o2",
            "text": "The requirement in Sec. 3(b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
            "quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
            "sec": "Sec. 3(d)",
            "kind": "sunset"
-          },
-          {
-           "id": "o2",
-           "text": "Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open AI model in interstate or foreign commerce.",
-           "quote": "Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce.",
-           "sec": "Sec. 4",
-           "kind": "other"
           }
          ]
         },
@@ -640,13 +686,13 @@
       "patch": {
        "operation": "create",
        "in_scope": true,
-       "scope_reason": "Sec. 3(a) and 3(b) require Commerce to identify, assess and publicly report risks of foreign adversary open AI models, including chemical, biological, radiological or nuclear capabilities and the efficacy of safety features, which is a federal program that evaluates and monitors advanced-AI risks. The rest of the bill (Sec. 2) is broader: it supports adoption of U.S. open models and sets no duties on private parties.",
+       "scope_reason": "Sec. 3(a)-(b) require the Secretary of Commerce to assess and publish risks of foreign adversary open AI models, including the efficacy of their safety features and chemical, biological, radiological or nuclear capabilities (type 4, a federal program that evaluates AI risks); the rest of the bill, and the model coverage, is broader and has no size or capability threshold.",
        "fields": {
         "short_name": "Open-Source AI Leadership Act",
-        "mechanism": "The Secretary must take any of the following actions as appropriate, including designating a single point of contact to coordinate any effort between the Department of Commerce, any relevant private sector entity, and any other relevant stakeholder to support qualified open models.; The Secretary must take any of the following actions as appropriate, including reviewing any relevant program or power of the Secretary related to qualified open models and directing the head of any such program, as appropriate, to support such adoption and use.; The Secretary must take any of the following actions as appropriate, including identifying any barrier to the adoption and use of qualified open models and taking any action as appropriate to address any such barrier.; The Secretary must take any of the following actions as appropriate, including entering into agreements, as appropriate, to support qualified open models with a private sector entity (including a startup), an agency, a State, or a qualified foreign partner.; The Secretary must take any of the following actions as appropriate, including developing policy and recommendations to facilitate the adoption and use of qualified open models.; The Secretary must take any of the following actions as appropriate, including identifying any relevant evidence-based approach, best practice, framework, benchmark, or other method, as appropriate, to monitor the adoption and use of qualified open models and foreign adversary models.; The Secretary must identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including risks related to training, personal and proprietary information, supply chains, outputs, safety features, and chemical, biological, radiological, or nuclear capabilities.; The Secretary must publish on a publicly facing website, not later than 18 months after the date of the enactment of this Act and annually thereafter, a report assessing foreign adversary model risks, with information on their adoption, cost, capability and performance, and a comparison with qualified open models, as available; under Sec. 3(d) this requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act.; The Secretary must submit the report to the House Committee on Energy and Commerce and the Senate Committee on Commerce, Science, and Transportation not later than 30 days after its publication under subsection (b).",
-        "thresholds": "The risk assessment in Sec. 3 concerns foreign adversary models: open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to its control.; Sec. 2 support actions concern qualified open models: open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.; \"Covered nation\" has the meaning given in section 4872(f) of title 10, United States Code.; \"Foreign adversary model\" means an open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to the control of a covered nation.; An open AI model is an AI model with model weights publicly released for download or distribution, or one distributed under an open license that permits use, modification, and redistribution of its source code and model weights.; An AI model is a software component of an information system that incorporates AI and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.; \"Artificial intelligence\" has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).; A qualified open model is an open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to the control of a covered nation.; A U.S. person is a person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.; A qualified foreign partner is a foreign country or foreign political and economic union that is not a covered nation.; \"Secretary\" means the Secretary of Commerce.; \"State\" means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.; \"Agency\" has the meaning given in section 551 of title 5, United States Code.",
+        "mechanism": "The Secretary must take any of the following actions as appropriate to support qualified open models: designate a single point of contact to coordinate Commerce, relevant private sector entities and other relevant stakeholders.; The Secretary must take any of the following actions as appropriate to support qualified open models: review any relevant program or power and direct the head of any such program, as appropriate, to support such adoption and use.; The Secretary must take any of the following actions as appropriate to support qualified open models: identify any barrier to their adoption and use and take any action as appropriate to address any such barrier.; The Secretary must take any of the following actions as appropriate to support qualified open models: enter into agreements, as appropriate, with a private sector entity (including a startup), an agency, a State or a qualified foreign partner.; The Secretary must take any of the following actions as appropriate to support qualified open models: develop policy and recommendations to facilitate their adoption and use.; The Secretary must take any of the following actions as appropriate to support qualified open models: identify any relevant evidence-based approach, best practice, framework, benchmark or other method, as appropriate, to monitor adoption and use of qualified open models and foreign adversary models.; The Secretary must identify, assess, and, as appropriate, make publicly known any risk related to the adoption and use of foreign adversary models, including any risk related to the matters listed in Sec. 3(a)(1)-(6).; The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation, including safety or security features.; The Secretary must identify, assess and, as appropriate, make publicly known any risk related to the development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States.; The Secretary must publish on a publicly facing website, not later than 18 months after enactment and annually thereafter, a report assessing foreign adversary model risks and their adoption, cost, capability and performance, compared with qualified open models as available.; The Secretary must submit the report to the House Committee on Energy and Commerce and the Senate Committee on Commerce, Science, and Transportation not later than 30 days after its publication under subsection (b).",
+        "thresholds": "The models the Secretary must assess under Sec. 3 are open AI models developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.; The models the Secretary acts to support under Sec. 2 are open AI models developed and made available by a U.S. person in interstate or foreign commerce, and not by a covered nation or an entity or individual it controls.; An open AI model developed or made available in interstate or foreign commerce by a covered nation, or by an entity or individual subject to a covered nation's control.; An AI model with publicly released weights for download or distribution, or distributed under an open license permitting use, modification and redistribution of its source code and model weights.; A software component of an information system that incorporates artificial intelligence and uses computational, statistical, or machine-learning techniques to produce outputs from a defined set of inputs.; An open AI model developed and made available by a U.S. person in interstate or foreign commerce, and not developed or made available by a covered nation or an entity or individual subject to its control.; Has the meaning given in section 4872(f) of title 10, United States Code; the bill does not list the nations itself.; A person that is domiciled in the United States, is headquartered in the United States, and is organized under the laws of the United States.; A foreign country or foreign political and economic union that is not a covered nation.; The Secretary of Commerce.; Has the meaning given in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401).; Has the meaning given in section 551 of title 5, United States Code.; Each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe.",
         "penalties": null,
-        "effective_text": "Not stated in the bill; the Secretary's first report is due not later than 18 months after the date of enactment, and annually thereafter, and the report requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act",
+        "effective_text": "Not stated in the bill; the Secretary must publish the first report not later than 18 months after the date of the enactment of this Act",
         "section": "F"
        },
        "events_add": [],
@@ -658,10 +704,6 @@
         {
          "field": "thresholds",
          "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation."
-        },
-        {
-         "field": "thresholds",
-         "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code."
         },
         {
          "field": "thresholds",
@@ -677,11 +719,11 @@
         },
         {
          "field": "thresholds",
-         "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401)."
+         "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation."
         },
         {
          "field": "thresholds",
-         "quote": "The term ``qualified open model'' means an open artificial intelligence model that is-- (A) developed and made available by a U.S. person in interstate or foreign commerce; and (B) not developed or made available by-- (i) a covered nation; or (ii) an entity or individual that is subject to the control of a covered nation."
+         "quote": "The term ``covered nation'' has the meaning given that term in section 4872(f) of title 10, United States Code."
         },
         {
          "field": "thresholds",
@@ -697,11 +739,15 @@
         },
         {
          "field": "thresholds",
-         "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe."
+         "quote": "The term ``artificial intelligence'' has the meaning given that term in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401)."
         },
         {
          "field": "thresholds",
          "quote": "The term ``agency'' has the meaning given that term in section 551 of title 5, United States Code."
+        },
+        {
+         "field": "thresholds",
+         "quote": "The term ``State'' means each State of the United States, the District of Columbia, each commonwealth, territory, or possession of the United States, and each federally recognized Indian Tribe."
         },
         {
          "field": "mechanism",
@@ -753,7 +799,23 @@
         },
         {
          "field": "mechanism",
-         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following: (1) The training of a foreign adversary model, including any risk related to a covered nation, or an entity or individual that is subject to the control of a covered nation, conducting any such training through any unauthorized use of an artificial intelligence model. (2) The confidentiality, integrity, and accessibility of personal and proprietary information, including any risk of access to such information by a covered nation or an entity or individual that is subject to the control of a covered nation. (3) The security and resiliency of any organization that uses or adopts a foreign adversary model and any risk that may result to the supply chain of such organization as a result of any such use or adoption. (4) Any output of a foreign adversary model, including with respect to historical accuracy, scientific inquiry, and freedom of expression. (5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation. (6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States."
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:"
+        },
+        {
+         "field": "mechanism",
+         "quote": "(5) The efficacy, or lack thereof, of any feature of a foreign adversary model intended to prevent misuse or exploitation of such model, including any safety or security feature intended to prevent any such misuse or exploitation."
+        },
+        {
+         "field": "mechanism",
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:"
+        },
+        {
+         "field": "mechanism",
+         "quote": "(6) The development and use of chemical, biological, radiological, or nuclear capabilities, or any other similar risk related to the national security and economic security of the United States."
+        },
+        {
+         "field": "mechanism",
+         "quote": "The Secretary shall identify, assess, and make publicly known, as appropriate, any risk related to the adoption and use of foreign adversary models, including any risk related to the following:"
         },
         {
          "field": "mechanism",
@@ -765,19 +827,19 @@
         },
         {
          "field": "effective_text",
-         "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter,"
+         "quote": "Not later than 18 months after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish on a publicly facing website a report"
         },
         {
          "field": "effective_text",
-         "quote": "Not later than 30 days after the publication of a report under subsection (b),"
-        },
-        {
-         "field": "mechanism",
-         "quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act."
+         "quote": "Not later than 30 days after the publication of a report under subsection (b), the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate the report."
         },
         {
          "field": "mechanism",
          "quote": "Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce."
+        },
+        {
+         "field": "mechanism",
+         "quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act."
         },
         {
          "field": "short_name",
@@ -793,8 +855,6 @@
        "writer_calls": 3,
        "check_problems": [
         [
-         "coverage[cov1]: id must be c and a number",
-         "coverage[cov2]: id must be c and a number",
          "definitions[def1]: id must be d and a number",
          "definitions[def2]: id must be d and a number",
          "definitions[def3]: id must be d and a number",
@@ -806,29 +866,29 @@
          "definitions[def9]: id must be d and a number",
          "definitions[def10]: id must be d and a number",
          "definitions[def11]: id must be d and a number",
-         "duties[duty1]: id must be u and a number",
-         "duties[duty2]: id must be u and a number",
-         "duties[duty3]: id must be u and a number",
-         "duties[duty4]: id must be u and a number",
-         "duties[duty5]: id must be u and a number",
-         "duties[duty6]: id must be u and a number",
-         "duties[duty7]: id must be u and a number",
-         "duties[duty8]: id must be u and a number",
-         "duties[duty9]: id must be u and a number",
-         "effective[eff1]: id must be e and a number",
-         "effective[eff2]: id must be e and a number",
-         "other_provisions[oth1]: id must be o and a number",
-         "other_provisions[oth2]: id must be o and a number",
-         "duties[duty1]: force \"must\" is not one of duty, power, ban",
-         "duties[duty2]: force \"must\" is not one of duty, power, ban",
-         "duties[duty3]: force \"must\" is not one of duty, power, ban",
-         "duties[duty4]: force \"must\" is not one of duty, power, ban",
-         "duties[duty5]: force \"must\" is not one of duty, power, ban",
-         "duties[duty6]: force \"must\" is not one of duty, power, ban",
-         "duties[duty7]: force \"must\" is not one of duty, power, ban",
-         "duties[duty8]: force \"must\" is not one of duty, power, ban",
-         "duties[duty9]: force \"must\" is not one of duty, power, ban",
-         "mechanism states a duty no quote backs (\"The Secretary must take any of the listed actions as appropriate, including identifying ba\") — rewrite that line of the matching item's text closer to the bill's own words (keep every condition)"
+         "duties[d1]: id must be u and a number",
+         "duties[d2]: id must be u and a number",
+         "duties[d3]: id must be u and a number",
+         "duties[d4]: id must be u and a number",
+         "duties[d5]: id must be u and a number",
+         "duties[d6]: id must be u and a number",
+         "duties[d7]: id must be u and a number",
+         "duties[d8]: id must be u and a number",
+         "duties[d9]: id must be u and a number",
+         "duties[d10]: id must be u and a number",
+         "duties[d11]: id must be u and a number",
+         "duties[d1]: force \"must\" is not one of duty, power, ban",
+         "duties[d2]: force \"must\" is not one of duty, power, ban",
+         "duties[d3]: force \"must\" is not one of duty, power, ban",
+         "duties[d4]: force \"must\" is not one of duty, power, ban",
+         "duties[d5]: force \"must\" is not one of duty, power, ban",
+         "duties[d6]: force \"must\" is not one of duty, power, ban",
+         "duties[d7]: force \"must\" is not one of duty, power, ban",
+         "duties[d8]: force \"must\" is not one of duty, power, ban",
+         "duties[d9]: force \"must\" is not one of duty, power, ban",
+         "duties[d10]: force \"must\" is not one of duty, power, ban",
+         "duties[d11]: force \"must\" is not one of duty, power, ban",
+         "mechanism states a duty no quote backs (\"The Secretary must take any of the listed actions, as appropriate, including identifying b\") — rewrite that line of the matching item's text closer to the bill's own words (keep every condition)"
         ]
        ],
        "reviews": [
@@ -838,27 +898,19 @@
          "findings": [
           {
            "severity": "MISLEADING",
-           "where": "box.requires",
-           "bill_quote": "The requirement described in subsection (b) does not apply beginning on the date that is 10 years after the date of the enactment of this Act.",
-           "problem": "The box says the Secretary must publish the report 'annually thereafter' with no end. A reader of the box alone would believe the annual report duty is permanent. Sec. 3(d) ends it 10 years after enactment. The sunset appears only in o1. The same open-ended wording appears in box.effective, u8, e1 and the effective_date row.",
-           "fix": "Add to box.requires (and to box.effective, u8 and e1): 'the annual report requirement does not apply beginning on the date that is 10 years after the date of the enactment of this Act (Sec. 3(d)).'"
+           "where": "box.applies_to",
+           "bill_quote": "The term ``foreign adversary model'' means an open artificial intelligence model that is developed or made available in interstate or foreign commerce by-- (A) a covered nation; or (B) an entity or individual that is subject to the control of a covered nation.",
+           "problem": "The box describes foreign adversary models as open models \"made by\" a covered nation or a controlled entity. The bill also covers models that such a party only makes available, so the box narrows the set of models the Secretary must assess under Sec. 3. It also describes qualified open models as \"open models made by U.S. persons\". That drops the bill's requirement that the model be developed and made available by a U.S. person, which the bill defines as domiciled, headquartered and organized in the United States. It also drops the requirement that the model not be developed or made available by a covered nation or a controlled entity.",
+           "fix": "Covers open AI models developed or made available in interstate or foreign commerce by a covered nation or by an entity or individual subject to its control (foreign adversary models). Also covers open models developed and made available by a U.S. person (domiciled, headquartered and organized in the United States) and not developed or made available by a covered nation or a controlled entity (qualified open models)."
           }
          ],
          "discarded": 0,
          "missing": []
         },
         {
-         "verdict": "fix",
+         "verdict": "pass",
          "wrong": 0,
-         "findings": [
-          {
-           "severity": "MISLEADING",
-           "where": "scope_reason",
-           "bill_quote": "The term ``foreign adversary model'' means an open artificial intelligence model that is developed or made available in interstate or foreign commerce by-- (A) a covered nation; or (B) an entity or individual that is subject to the control of a covered nation.",
-           "problem": "Calling the Sec. 3 assessment a program on \"advanced-AI risks\" implies the bill limits it to advanced or frontier models. The bill sets no compute, cost, revenue or capability threshold. A foreign adversary model is any open AI model developed or made available by a covered nation or an entity or individual it controls. The link to the tracker comes from the catastrophic-risk aim of Sec. 3(a)(6), not from model capability.",
-           "fix": "Sec. 3(a) and 3(b) require the Secretary of Commerce to identify, assess and, as appropriate, make publicly known risks of foreign adversary models, and to publish an annual report on them. Foreign adversary models are open AI models developed or made available by a covered nation or an entity or individual subject to its control, with no capability threshold. The listed risks include \"the development and use of chemical, biological, radiological, or nuclear capabilities\" and the efficacy of safety features, so this is a federal program that evaluates catastrophic AI risks. Sec. 2 supports adoption of qualified open models, and the bill sets no duties on private parties."
-          }
-         ],
+         "findings": [],
          "discarded": 0,
          "missing": []
         }
@@ -866,11 +918,11 @@
        "scope_check": {
         "in_scope": true,
         "proved": true,
-        "sec": "Sec. 3(a)",
-        "reason": "Sec. 3 sets up a binding Commerce program to assess and publicly report risks of foreign adversary AI models. The listed risks expressly include the development and use of chemical, biological, radiological or nuclear capabilities and the efficacy of model safety features, and annual reports go to Congress. That makes it a federal program that evaluates and monitors catastrophic advanced-AI risks (type 4), which needs no compute or size threshold."
+        "sec": "Sec. 3(a)(6)",
+        "reason": "Sec. 3 creates a binding federal program: Commerce must assess, and publish annually, risks from foreign adversary open AI models. Among those risks are the efficacy of misuse safeguards and \"the development and use of chemical, biological, radiological, or nuclear capabilities.\" That makes it a federal program evaluating AI risks aimed at catastrophic harm (type 4), in the mould of government evaluations of leading foreign models. The rest of the bill is adoption promotion and would not qualify on its own."
        }
       },
-      "tokens": 153546
+      "tokens": 149100
      }
     }
    }
