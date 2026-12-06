@@ -2213,6 +2213,53 @@
      "source_url": "https://www.washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows/"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "federal",
+   "title": "Blanche says DOJ has no evidence Nvidia or CEO Jensen Huang broke the law or posed a security risk",
+   "body": "The Washington Post reports that Attorney General Todd Blanche said the DOJ has no evidence Nvidia or Jensen Huang broke the law, days after a bipartisan Senate grilling over an affair. The New York Times reports Blanche said, \"I don’t even know that she is a spy.\"",
+   "basis": "press",
+   "links": [
+    {
+     "t": "The New York Times: Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
+     "u": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
+    },
+    {
+     "t": "The Washington Post: DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+     "u": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
+    }
+   ],
+   "check": "From press reports (The New York Times, The Washington Post); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-06T20:05:53Z",
+    "run_id": "update-20261206-2005",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+     "source_url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
+    },
+    {
+     "field": "body",
+     "quote": "comes days after Huang faced a bipartisan grilling in the Senate over an affair",
+     "source_url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
+    },
+    {
+     "field": "body",
+     "quote": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
+     "source_url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
+    },
+    {
+     "field": "body",
+     "quote": "“I don’t even know that she is a spy,”",
+     "source_url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
+    }
+   ]
   }
  ]
 }
