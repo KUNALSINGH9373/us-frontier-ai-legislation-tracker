@@ -1240,10 +1240,10 @@
    "dead": false
   },
   "congress_gov:119/s/5508": {
-   "raw_hash": "e4bc3c30e436d60e4c060cd13a62c1a44473ff32ef1e968717511b6dd32a1426",
+   "raw_hash": "03090901e236ab96aeaaf7172314076ecf3e9c9c1f9958e40756362740a78170",
    "reason": "not created: no passage of the text meets the criterion of section D or F (D: a federal bill that puts binding duties on frontier, large or advanced-AI developers or their models, defined by a frontier threshold or definition (training compute such as 10^26 operations, a \"frontier model\", \"covered m",
    "proposal": "congress_gov:119/s/5508 (\"Telecommunications Cybersecurity and Resilience Act\") meets neither federal section's criterion; not created",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "dead": false
   },
   "congress_gov:119/hr/10563": {
@@ -1699,6 +1699,13 @@
    "reason": "not created: no passage of the text meets the criterion of section D or F (D: a federal bill that puts binding duties on frontier, large or advanced-AI developers or their models, defined by a frontier threshold or definition (training compute such as 10^26 operations, a \"frontier model\", \"covered m",
    "proposal": "congress_gov:119/hr/11241 (\"Water Cyber Shield Act of 2026\") meets neither federal section's criterion; not created",
    "date": "2026-12-05",
+   "dead": false
+  },
+  "legiscan:2165991": {
+   "raw_hash": "2d05eefb12febe960a30dc9032d1e4f0488343f3c1e264fae8b6f50e7be58665",
+   "reason": "not created: no passage of the text meets the criterion of section B, B.2, C (B: a bill that puts binding duties on frontier or large AI developers defined by a frontier threshold (training compute such as 10^26 operations, a \"frontier model\" or \"large developer\" definition); B.2: a bill that puts d",
+   "proposal": "legiscan:2165991 (\"Establishes the Missouri Consumer Fair Pricing Protection Act\") meets no state section's criterion; not created",
+   "date": "2026-12-06",
    "dead": false
   }
  }
