@@ -1707,6 +1707,20 @@
    "proposal": "legiscan:2165991 (\"Establishes the Missouri Consumer Fair Pricing Protection Act\") meets no state section's criterion; not created",
    "date": "2026-12-06",
    "dead": false
+  },
+  "federal_register:2026-24702": {
+   "raw_hash": "5fc2927fed6bff9fc7ec29407462464cb295fcc4ae6562bf2bafa32932254357",
+   "reason": "still failing after 3 rounds: claim about mechanism (\"Long-Term Stock Exchange (LTSE) proposes Rule 14.430, a voluntary Long-Term AI Leaders (Long TAIL) listing segment; part\") is not supported: The claim says the independent exam",
+   "proposal": "federal_register:2026-24702: held (still failing after 3 rounds: claim about mechanism (\"Long-Term Stock Exchange (LTSE) proposes Rule 14.430, a voluntary Long-Term AI Leaders (Long TAIL) listing); not created",
+   "date": "2026-12-07",
+   "dead": false
+  },
+  "legiscan:2161592": {
+   "raw_hash": "72372fbc28bc9ddf878953152a3b6d8573bd4ecbf23e684adf338043fab30c90",
+   "reason": "not created: no passage of the text meets the criterion of section B, B.2, C (B: a bill that puts binding duties on frontier or large AI developers defined by a frontier threshold (training compute such as 10^26 operations, a \"frontier model\" or \"large developer\" definition); B.2: a bill that puts d",
+   "proposal": "legiscan:2161592 (\"Revises provisions relating to trade practices. (BDR 52-548)\") meets no state section's criterion; not created",
+   "date": "2026-12-07",
+   "dead": false
   }
  }
 }
