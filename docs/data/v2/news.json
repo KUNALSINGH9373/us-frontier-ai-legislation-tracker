@@ -2260,6 +2260,56 @@
      "source_url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "federal",
+   "title": "House releases Nvidia general counsel testimony on chip exports",
+   "body": "Politico reports that the House released testimony from Nvidia general counsel Tim Teter, in which lawmakers questioned him about chip exports. Bloomberg reports that, according to testimony from its top lawyer, Nvidia blocked several sales deals with Super Micro Computer over concerns about the potential end users of its technology.",
+   "basis": "press",
+   "links": [
+    {
+     "t": "Politico: House releases Nvidia general counsel testimony",
+     "u": "https://www.politico.com/live-updates/2026/12/07/congress/house-releases-nvidia-general-counsel-testimony-01196525"
+    },
+    {
+     "t": "Bloomberg: Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm"
+    },
+    {
+     "t": "Bloomberg: Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips"
+    },
+    {
+     "t": "The Washington Post: Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview",
+     "u": "https://www.washingtonpost.com/technology/2026/12/07/nvidias-top-lawyer-appeared-contradict-jensen-huang-congressional-interview/"
+    }
+   ],
+   "check": "From press reports (Politico, Bloomberg, The Washington Post); not confirmed by an official record. Written by the pipeline from the outlets' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-08T00:05:53Z",
+    "run_id": "update-20261208-0005",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "House releases Nvidia general counsel testimony",
+     "source_url": "https://www.politico.com/live-updates/2026/12/07/congress/house-releases-nvidia-general-counsel-testimony-01196525"
+    },
+    {
+     "field": "body",
+     "quote": "Lawmakers questioned Tim Teter about chip exports.",
+     "source_url": "https://www.politico.com/live-updates/2026/12/07/congress/house-releases-nvidia-general-counsel-testimony-01196525"
+    },
+    {
+     "field": "body",
+     "quote": "Nvidia Corp. blocked several sales deals with server-computer provider Super Micro Computer Inc. over concerns about the potential end users of the chipmaker’s technology, according to testimony from its top lawyer.",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips"
+    }
+   ]
   }
  ]
 }
