@@ -2310,6 +2310,39 @@
      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "federal",
+   "title": "California AG Bonta announces sponsorship of initial package of AI bills this legislative session",
+   "body": "California Attorney General Rob Bonta announced he is sponsoring an initial package of bills this legislative session that will strengthen the regulatory framework surrounding AI and the enforcement authority of the California Department of Justice, according to the office's press release. The release says the efforts build on existing laws addressing frontier AI models, like SB 53.",
+   "basis": "official",
+   "links": [
+    {
+     "t": "California Attorney General: Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health",
+     "u": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    }
+   ],
+   "check": "From the official release (California Attorney General). Written by the pipeline from the sources' own words and checked by an independent reviewer.",
+   "origin": "automated",
+   "verification": {
+    "method": "agent",
+    "checked_at": "2026-12-08T02:14:24Z",
+    "run_id": "update-20261208-0214",
+    "rounds": 1
+   },
+   "evidence": [
+    {
+     "field": "body",
+     "quote": "California Attorney General Rob Bonta today announced sponsoring an initial package of bills this legislative session that will strengthen the regulatory framework surrounding AI and the enforcement authority of the California Department of Justice (DOJ).",
+     "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    },
+    {
+     "field": "body",
+     "quote": "Today’s efforts build on California's existing laws addressing frontier AI models and children's AI safety, like SB 53",
+     "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    }
+   ]
   }
  ]
 }
