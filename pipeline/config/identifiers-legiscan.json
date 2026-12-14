@@ -1212,6 +1212,37 @@
    ],
    "added_by": "pipeline",
    "run_id": "run-20261204-2320-6e04"
+  },
+  "ca-sb-27": {
+   "bills": [
+    {
+     "bill_id": 2166750,
+     "number": "SB27",
+     "state": "CA",
+     "session_id": 2290,
+     "session_name": "2027-2028 Regular Session",
+     "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27",
+     "legiscan_url": "https://legiscan.com/CA/bill/SB27/2027",
+     "year_end": 2028,
+     "session_open": true
+    }
+   ],
+   "status": "confirmed",
+   "entry_id": 120,
+   "short_name": "Very large frontier developers: research and development reports",
+   "checks": [
+    {
+     "number": "SB27",
+     "found": true,
+     "bill_id": 2166750,
+     "session": "2027-2028 Regular Session",
+     "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27",
+     "result": "match",
+     "note": "added by the pipeline from the LegiScan record the entry was drafted from (legiscan:2166750)"
+    }
+   ],
+   "added_by": "pipeline",
+   "run_id": "run-20261214-1652-6a0d"
   }
  }
 }
