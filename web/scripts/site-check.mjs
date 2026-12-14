@@ -22,8 +22,9 @@ const strip = ({ last_checked, ...e }, ut) => ({ ...e, events: (e.events || []).
 
 // before, after: { entries, news, relationships, site } as publish/run.mjs loadData returns them. changed: entry keys the run changed
 // or added. linksChanged: the link network was edited on purpose (a manual change), so old links may change or go; none may lose an
-// end. Returns { problems: [text], built } (problems name the entry key first, so a caller can tell which entries they are about).
-export async function siteCheck({ before, after, changed = [], linksChanged = false }) {
+// end. newsChanged: news items were edited on purpose (a manual change), so a headline or kind may change; none may go or move to
+// another entry. Returns { problems: [text], built } (problems name the entry key first, so a caller can tell which entries they are about).
+export async function siteCheck({ before, after, changed = [], linksChanged = false, newsChanged = false }) {
   const problems = [], claimed = new Set(changed);
   let D1, D2;
   try { D2 = (await import(lib + '?after' + ++instance)).buildV2(after.entries, after.news, after.relationships, after.site); }
@@ -55,9 +56,13 @@ export async function siteCheck({ before, after, changed = [], linksChanged = fa
   same('lane events', per(D1.tev, (e) => [e.date, e.precision, e.inferredYear, e.type, e.clause]), per(D2.tev, (e) => [e.date, e.precision, e.inferredYear, e.type, e.clause]));
 
   // news: an item about an untouched entry (or about none) that was shown is still shown, the same; a new item points at a real entry
-  const newsRow = (n) => norm([n.date, n.kind, n.title, n.entryId, n.tracker]);
+  const newsRow = (n) => norm([n.date, n.kind, n.title, n.entryId, n.tracker]), newsPlace = (n) => norm([n.date, n.entryId, n.tracker]);
   const shown = new Set(D2.N.map(newsRow));
-  D1.N.filter((n) => !n.entryId || untouched(n.entryId)).filter((n) => !shown.has(newsRow(n))).forEach((n) => problems.push(`${n.entryId ? D1.byId[n.entryId].v2key : 'news'}: news item no longer shown as before: ${n.date} ${n.title}`));
+  if (newsChanged) { // every item is still there, on its date and about the same entry
+    const count = (list) => { const m = new Map(); list.forEach((n) => m.set(newsPlace(n), (m.get(newsPlace(n)) || 0) + 1)); return m; };
+    const c2 = count(D2.N); count(D1.N).forEach((n, k) => { if ((c2.get(k) || 0) < n) problems.push(`news: an item of ${k} is gone or moved`); });
+  }
+  else D1.N.filter((n) => !n.entryId || untouched(n.entryId)).filter((n) => !shown.has(newsRow(n))).forEach((n) => problems.push(`${n.entryId ? D1.byId[n.entryId].v2key : 'news'}: news item no longer shown as before: ${n.date} ${n.title}`));
   const oldNews = new Set(D1.N.map(newsRow));
   D2.N.filter((n) => !oldNews.has(newsRow(n)) && n.tracker && !n.entryId).forEach((n) => problems.push(`news: new item ${n.date} "${n.title}" points at no entry`));
 
@@ -84,7 +89,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (list === 'auto') console.log(`${changed.length} changed entr${changed.length === 1 ? 'y' : 'ies'}: ${changed.join(', ') || 'none'}`);
   const linksChanged = list === 'auto' && norm(before.relationships) !== norm(after.relationships);
   if (linksChanged) console.log('the link network changed: old links are not required to stay as they were');
-  const { problems, built } = await siteCheck({ before, after, changed, linksChanged });
+  const newsChanged = list === 'auto' && norm(before.news) !== norm(after.news);
+  if (newsChanged) console.log('news items changed: a headline or kind may differ; every item must still be there, on its date and entry');
+  const { problems, built } = await siteCheck({ before, after, changed, linksChanged, newsChanged });
   if (problems.length) { console.log(`${problems.length} problem(s):\n- ` + problems.join('\n- ')); process.exit(1); }
   console.log(`site check passed: ${built.entries} entries, ${built.steps} timeline steps, ${built.lane} lane events, ${built.news} news items, ${built.links} links; everything the run did not change builds as before.`);
 }

@@ -461,7 +461,7 @@
    "basis_sha256": "4e9a8105bc233af1398b914111ea49e54e99280e49f53ba757c96418107393a7"
   },
   "summary_line": "Requires frontier AI developers to publish safety frameworks and transparency reports and to report critical safety incidents to a new state office in the Department of Financial Services.",
-  "display_name": "RAISE Act",
+  "display_name": "RAISE Act (Responsible AI Safety and Education Act)",
   "key_facts": {
    "enforced_by": "AG civil action, DFS office"
   }
@@ -985,7 +985,8 @@
    "a": "Frontier AI developers, with extra duties for large ones earning over $500,000,000 a year; only the Senate version (S.3178) has this AI language.",
    "b": "Would require a published frontier AI framework, risk reports every 180 days, incident reports to the Attorney General within 15 days, and a yearly independent audit.",
    "c": "The Attorney General could sue in civil court, seeking penalties up to $1,000,000 for a first violation and $3,000,000 for later ones."
-  }
+  },
+  "display_name": "Massachusetts economic development bill with Senate frontier AI language"
  },
  {
   "id": 5,
@@ -1417,7 +1418,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "New Jersey frontier AI risk-disclosure bill"
  },
  {
   "id": 7,
@@ -1460,7 +1462,7 @@
     "date": "2025-04-11",
     "precision": "day",
     "type": "Referred / stalled / hearing",
-    "text": "Sent back to the Rules Committee under Rule 19(a); inactive since",
+    "text": "Sent back to the Rules Committee under Rule 19(a); inactive since then",
     "clause": "re-referred to Rules under Rule 19(a) Apr. 11, 2025. Inactive, but not formally dead while the 104th General Assembly remains open",
     "inferred_year": false,
     "scheduled": false
@@ -1598,7 +1600,7 @@
    "method": "agent",
    "checked_at": "2026-11-28T00:05:52Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "15934c35287096de72a3eb5b7182e924fece5cec77924bfd0f3e47e1dd0beb8e"
+   "basis_sha256": "fa61aff24374de857907a5a9c73fae3bbd93d2e7cb24786340cbeeab46aa6bd1"
   },
   "identifiers": {
    "session": "104th General Assembly",
@@ -2018,7 +2020,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "AI Safety Measures Act (first, standalone version of the enacted law)"
  },
  {
   "id": 10,
@@ -2874,7 +2877,7 @@
   "mechanism": "A different design: strict liability in tort. Developers of covered models would have been strictly liable for injuries to non-users caused by model conduct that would be negligent, wrongful or criminal if a human did it, where the user or any fine-tuner did not intend or reasonably expect that conduct. The AI would be presumed to meet any mental-state element of the claim (\"it shall not be a defense that AI systems are incapable of having mental states\"); this presumption could be rebutted. Defenses: the conduct met the human standard of care, or it was a pure capability failure. Excludes defamation claims: \"Except with respect to any causes of action for defamation\".",
   "thresholds": "The same thresholds as California SB 1047: 10^26 operations and more than $100M compute cost; for fine-tunes, 3×10^25 operations and more than $10M. Also covers copies of covered models: unmodified copies, copies changed after training in ways other than fine-tuning, copies fine-tuned with 3×10^25 operations or less and $1,000,000 or less, and copies combined with other software.",
   "penalties": null,
-  "status_text": "H.5224 was introduced Jan 29, 2025 and sent to House Judiciary, which heard it Feb 11, 2025 and held it for further study. S.358 was introduced Feb 21, 2025 and sent to Senate Judiciary, which heard it Mar 18, 2025 and held it for further study. Rhode Island does not carry bills over between years, so both bills died when the 2025 session ended. Update (checked Nov 12, 2026): the official record shows no further action.",
+  "status_text": "H.5224 was introduced Jan 29, 2025 and sent to House Judiciary, which heard it Feb 11, 2025 and held it for further study. S.358 was introduced Feb 21, 2025 and sent to Senate Judiciary, which heard it Mar 18, 2025 and held it for further study. Rhode Island does not carry bills over between years, so both bills died when the 2025 session ended. As of Nov 12, 2026, the official record showed no further action.",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -3032,7 +3035,7 @@
    "method": "agent",
    "checked_at": "2026-11-18T00:05:44Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "5549a3b59a26a56c24c8d285f1e6c8932ee5f3e3af82c9d6f08eb97622e4bf90"
+   "basis_sha256": "73b1d67503dc0c6efdca17b2f4452e6421bb1e3d0d4ed34936aea7b2ed176caf"
   },
   "more_links": [
    {
@@ -3061,7 +3064,8 @@
    "a": "Developers of covered models: those trained with more than 10^26 operations costing over $100,000,000, plus certain fine-tunes and copies. The bill died in 2025.",
    "b": "Developers would have been strictly liable, regardless of care, for injuries to non-users from model conduct the user or fine-tuner did not intend or reasonably expect.",
    "c": "Injured people could sue; the text sets no fine or agency enforcement. Defenses: the conduct met the human standard of care, or it was a pure capability failure."
-  }
+  },
+  "display_name": "Rhode Island strict-liability bill for AI developers"
  },
  {
   "id": 15,
@@ -3239,7 +3243,8 @@
    "a": "Large frontier developers covered by the RAISE Act definitions.",
    "b": "Hire a third-party verifier every year to check compliance; the verifier's summary is published within 60 days and the developer links it within 15 days.",
    "c": "The Attorney General could sue for civil penalties of up to $1,000,000 for a first violation and up to $3,000,000 for later ones."
-  }
+  },
+  "display_name": "Third-party verification of compliance with New York's RAISE Act"
  },
  {
   "id": 16,
@@ -3408,7 +3413,8 @@
    "a": "Large frontier developers and their frontier AI frameworks. The bill is pending in the Senate Internet & Technology Committee.",
    "b": "The state office would have to adopt rules by July 1, 2028 setting minimum standards for these frameworks. The bill itself does not require a framework.",
    "c": ""
-  }
+  },
+  "display_name": "New York minimum standards for large developers' frontier AI frameworks"
  },
  {
   "id": 17,
@@ -3588,7 +3594,7 @@
   "mechanism": "A stand-alone act on the California SB 53 pattern, with registration added (printer's number 3904, 26 pages). Large frontier developers would file a registration form and ownership disclosure with the Pennsylvania Emergency Management Agency (PEMA) and pay a yearly fee. They would publish and follow a frontier AI framework, review it at least yearly, and re-publish it within 30 days of a material change. Developers would publish transparency reports before deployment, and large ones would get a yearly third-party audit of compliance, with limits to keep auditors independent. Critical safety incidents would be reported to PEMA and the Attorney General within 72 hours, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury. Whistleblower protections keep the state Whistleblower Law in place. PEMA and the Attorney General would enforce it: civil penalties up to $1,000,000 for a first violation and $3,000,000 for a later one, PEMA penalties up to $1,000 a day after notice and a hearing, and court orders. Private right of action precluded.",
   "thresholds": "Frontier model = trained on more than 10^26 operations, counting the original run and later fine-tuning and reinforcement learning; large frontier developer = more than $500,000,000 annual gross revenue with affiliates; catastrophic risk = death or serious injury to more than 50 people or more than $1,000,000,000 in property damage from a single incident",
   "penalties": null,
-  "status_text": "Introduced Sept 22, 2026 and referred to the House Communications & Technology Committee Sept 23, 2026. Update (checked Nov 12, 2026): the official bill page lists a committee public hearing on HB 2800 and HB 2829 (\"Mitigating Risks from Frontier AI Models\") for Oct 19, 2026; no committee vote or other action is recorded after Sept 23, 2026.",
+  "status_text": "Introduced Sept 22, 2026 and referred to the House Communications & Technology Committee Sept 23, 2026. The committee considered HB 2800 and HB 2829 at a public hearing, \"Mitigating Risks from Frontier AI Models\", on Oct 19, 2026 (House committee meeting archive). As of Dec 14, 2026, the official bill page records no committee vote or other action after the Sept 23 referral.",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -3618,6 +3624,16 @@
     "clause": "Checked: no hearing scheduled yet",
     "inferred_year": false,
     "scheduled": false
+   },
+   {
+    "date": "2026-10-19",
+    "precision": "day",
+    "type": "Referred / stalled / hearing",
+    "text": "Public hearing in the House Communications & Technology Committee, with H.B. 2829",
+    "clause": "Public hearing on Mitigating Risks from Frontier AI Models: HB 2800 and HB 2829",
+    "inferred_year": false,
+    "scheduled": false,
+    "source_url": "https://www.palegis.us/house/committees/meeting-archive?MeetingId=5856"
    }
   ],
   "sources": [
@@ -3634,6 +3650,11 @@
    {
     "label": "Bill text (official)",
     "url": "https://www.palegis.us/legislation/bills/2025/hb2800",
+    "kind": "primary"
+   },
+   {
+    "label": "Committee hearing, Oct 19, 2026 — House meeting archive",
+    "url": "https://www.palegis.us/house/committees/meeting-archive?MeetingId=5856",
     "kind": "primary"
    }
   ],
@@ -3776,7 +3797,7 @@
    "method": "agent",
    "checked_at": "2026-11-30T00:05:55Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "1bd1258226a4d1e8803a2d95edea5a7128c42101b44edf49cb8651dc801c90a8"
+   "basis_sha256": "5e40b83fb95cb2c6f21fe58778373b1c4f1005955f65dcffb2eab620e39b5354"
   },
   "summary_line": "Would require large frontier AI developers to register, publish safety frameworks, report critical incidents, and get yearly third-party audits.",
   "key_facts": {
@@ -3798,7 +3819,7 @@
   "mechanism": "Would require a written safety and security protocol before deployment, published, with a redacted copy sent to the Attorney General; would ban deployment that creates an \"unreasonable risk of critical harm\"; and would require a yearly protocol review, reports of safety incidents to the Attorney General within 72 hours, test records kept so results can be repeated, and no false statements. The developer would keep an unredacted protocol with update records, and test records, for as long as the model is deployed plus five years. Enforcement: Attorney General civil penalties up to $10M for a first violation and $30M for later ones (the figures in the original New York RAISE Act), plus a right for any injured person to sue.",
   "thresholds": "No compute, cost or revenue threshold: \"developer\" = any person that has trained at least one AI model. \"Critical harm\" = death or serious physical or mental injury of 25 or more people, or at least $1,000,000 in damages (far lower than the $1B used by most bills), caused by a chemical, biological, radiological or nuclear weapon, or by autonomous conduct that would be a crime of intent, recklessness or gross negligence",
   "penalties": "Attorney General civil penalty up to $10,000,000 for a first violation and $30,000,000 for a subsequent violation; private right of action for injured persons. Penalties are based on severity of the violation; the Attorney General may also seek injunctive or declaratory relief; injured persons may recover damages, costs, reasonable attorney fees, and other equitable relief.",
-  "status_text": "Introduced Mar 23, 2026 and referred to the House Commerce Finance and Policy Committee. It had no further action and died when the 2026 session ended. Update (checked Nov 12, 2026): the official bill page lists only the introduction.",
+  "status_text": "Introduced Mar 23, 2026 and referred to the House Commerce Finance and Policy Committee. It had no further action and died when the 2026 session ended. As of Nov 12, 2026, the official bill page listed only the introduction.",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -3976,7 +3997,7 @@
    "method": "agent",
    "checked_at": "2026-12-03T00:05:53Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "70d6e765d48668414daaffc46c133377559abcd62480469f28e1b4646fbba762"
+   "basis_sha256": "682f0496733b1a30d9f4245c6193895629b4615dedb1ec35f1cc3985af99292a"
   },
   "more_links": [
    {
@@ -4140,7 +4161,8 @@
    "a": "Anyone who offers, sells or conducts a covered AI audit. Licensed CPAs who follow AICPA standards count as compliant.",
    "b": "From Jan 1, 2029, be registered before doing a covered AI audit. Disclose standards used, follow report and independence rules, and show the registration number in all advertising.",
    "c": "The Government Operations Agency may investigate, remove an auditor from the registry after written notice and a chance to cure or contest, and refer cases to the Attorney General."
-  }
+  },
+  "display_name": "California registry of AI auditors (AB 1405)"
  },
  {
   "id": 21,
@@ -4294,7 +4316,8 @@
    "a": "The Government Operations Agency, which must set up the designation of independent verification organizations (IVOs) that assess AI risk.",
    "b": "By Jan 1, 2028, set designation criteria and suspension procedures, convene working groups, and report to the Legislature. Designated IVOs file yearly reports.",
    "c": "Failing a standard alone creates no liability. No one must use an IVO or undergo a covered audit, and an audit gives no presumption of reasonable care."
-  }
+  },
+  "display_name": "California independent verification organizations for AI (SB 813)"
  },
  {
   "id": 22,
@@ -4440,7 +4463,8 @@
    "a": "Independent verification organizations (IVOs) that get a license from the Attorney General; developers may choose to have models verified, but none must.",
    "b": "Each IVO would propose which specific risks it will verify. No developer would have to seek verification.",
    "c": "A model verified at injury time by a licensed IVO, for a licensed risk and segment, would get a presumption against liability in personal-injury and property-damage suits. Overcoming it needs clear and convincing evidence of the defendant's misconduct or misrepresentation, plus proximate cause of the injuries."
-  }
+  },
+  "display_name": "Ohio licensing of AI risk mitigation organizations"
  },
  {
   "id": 23,
@@ -4523,7 +4547,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "4f02ed777bc49d4b88d93379866cfd27f7868a1c6066ab244686f0b1edcee831"
-  }
+  },
+  "display_name": "Minnesota licensing of independent AI verification organizations"
  },
  {
   "id": 24,
@@ -4659,7 +4684,8 @@
    "a": "The Joint Commission on Technology and Science (JCOTS) must do the study. It places no requirement on AI developers or anyone else.",
    "b": "Evaluate the feasibility and impact of a framework for independent verification organizations that check AI models against standards for preventing injury and property damage.",
    "c": ""
-  }
+  },
+  "display_name": "Virginia study of independent verification organizations for AI"
  },
  {
   "id": 25,
@@ -4754,7 +4780,8 @@
   "summary_line": "Sets up a Department of Consumer Protection pilot for up to five independent verification organizations and limits how their verifications may be used in court.",
   "key_facts": {
    "enforced_by": "Department of Consumer Protection"
-  }
+  },
+  "display_name": "Connecticut pilot program for independent verification organizations (IVOs)"
  },
  {
   "id": 26,
@@ -8689,7 +8716,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Executive Order 14365: one national AI policy and challenges to state AI laws"
  },
  {
   "id": 53,
@@ -8801,7 +8829,8 @@
     "t": "Official source (checked 12 Nov 2026)",
     "u": "https://www.courtlistener.com/docket/72380208/"
    }
-  ]
+  ],
+  "display_name": "Feb. 27, 2026 presidential directive to stop federal use of Anthropic"
  },
  {
   "id": 54,
@@ -8913,7 +8942,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Executive Order 14409: voluntary pre-release government access to AI models"
  },
  {
   "id": 55,
@@ -9025,7 +9055,8 @@
    "checked_at": "2026-11-11T04:48:56.813Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "e8a9bc1bbf28ce521d7128c27e7685ca5504ca658f5d94c5361aa9978d9d4d20"
-  }
+  },
+  "display_name": "June 12, 2026 export controls on Anthropic's Fable 5 and Mythos 5 models"
  },
  {
   "id": 56,
@@ -9374,7 +9405,8 @@
    "checked_at": "2026-11-11T04:50:24.376Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "f26042c01a8e6f2057abd296409eb36944ee3471507ab21ae585de918fc38dcd"
-  }
+  },
+  "display_name": "Illinois Artificial Intelligence Cabinet (Executive Order 2026-07)"
  },
  {
   "id": 60,
@@ -9452,7 +9484,8 @@
    "checked_at": "2026-11-11T04:50:31.360Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "15e892fc01e9edf1f4683f20cf48365f95974595cc8ee7b77dff0ab5cde3a0bb"
-  }
+  },
+  "display_name": "Oregon AI procurement safety standards for state agencies (EO 26-26)"
  },
  {
   "id": 61,
@@ -9635,7 +9668,7 @@
    "method": "agent",
    "checked_at": "2026-11-12T08:05:45Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "0ef4647a60ede69f57a0e76baf7d58bb47996c69fc08f0ec7a04721010d85bc9"
+   "basis_sha256": "199ceabc6cfaa1a797e14f0c1796f083f02a4c4fd93c4f2c282c95723f709608"
   },
   "exec_checklist": {
    "binding": {
@@ -9693,7 +9726,8 @@
     "quote": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
     "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
    }
-  ]
+  ],
+  "display_name": "Executive Order 14434: renaming AI \"Super Intelligence\" in federal documents"
  },
  {
   "id": 63,
@@ -9776,7 +9810,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "ce0da29c0f267ca21cd559b7bf4052d4661889ae03d8ec11681d0962270f0e7b"
-  }
+  },
+  "display_name": "\"Super Intelligence Force\": presidential task force led by DNI Jay Clayton"
  },
  {
   "id": 64,
@@ -9972,7 +10007,8 @@
    "a": "Whether the Task Force brings a case against a frontier AI law. It was created Jan 9, 2026 under EO 14365.",
    "b": "The Justice Department did join the Colorado case X.AI v. Weiser, but the sources do not say the Task Force did so.",
    "c": "As of Nov 26, 2026, searches, including every Justice Department press release since Sept 25, found no case clearly brought by the Task Force."
-  }
+  },
+  "display_name": "Justice Department AI Litigation Task Force: cases against state AI laws"
  },
  {
   "id": 66,
@@ -10181,7 +10217,8 @@
    "court": "D. Colo.",
    "plaintiff": "X.AI LLC",
    "defendants": "Weiser"
-  }
+  },
+  "display_name": "X.AI v. Weiser: xAI's challenge to Colorado's AI discrimination law"
  },
  {
   "id": 68,
@@ -10389,7 +10426,8 @@
     "note": "Summary judgment was largely for Anthropic, but the record does not say how this count was treated.",
     "source_url": "https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv01996/465515/1"
    }
-  ]
+  ],
+  "display_name": "Anthropic v. Department of War: the supply-chain-risk designation"
  },
  {
   "id": 69,
@@ -10554,7 +10592,8 @@
    "judge": "Katsas, Rao, Henderson",
    "plaintiff": "Anthropic PBC",
    "defendants": "U.S. Department of War"
-  }
+  },
+  "display_name": "Anthropic v. Department of War (D.C. Circuit): the § 4713 exclusion"
  },
  {
   "id": 70,
@@ -10680,7 +10719,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "4a91078f3258e9d4e034535a02ac8a98f8134ac7afd1ed96dd2eb5b1f497a985"
-  }
+  },
+  "display_name": "Protect Democracy v. ONCD: records on pre-release review of AI models"
  },
  {
   "id": 71,
@@ -10880,7 +10920,8 @@
    "a": "Whether the California DOJ is hiring technical staff and bringing enforcement actions under SB 53.",
    "b": "A job posting sought Investigative Technologists for technical investigations in consumer-protection, privacy and technology-enforcement cases. It shows hiring, but no plan to enforce SB 53 specifically.",
    "c": "As of Nov 26, 2026, none of the Attorney General's press releases since Aug 31 announces SB 53 enforcement. No action was found as of Sept 5, 2026."
-  }
+  },
+  "display_name": "California Department of Justice: staffing to enforce its frontier AI law"
  },
  {
   "id": 73,
@@ -10975,7 +11016,7 @@
   "key_facts": {
    "lead_agencies": "BIS, Commerce"
   },
-  "display_name": "BIS \"Framework for AI Diffusion\"",
+  "display_name": "BIS \"Framework for AI Diffusion\" (rescinded chip export rule)",
   "page_verification": {
    "method": "session",
    "checked_at": "2026-11-25T18:00:00Z",
@@ -11080,7 +11121,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Commerce (BIS) final rule on licensing AI-chip exports to China and Macau"
  },
  {
   "id": 75,
@@ -11353,7 +11395,7 @@
   "mechanism": "The rule extends Entity List and Military End-User (MEU) restrictions to unlisted foreign entities owned 50% or more, directly or indirectly, individually or in aggregate, by listed entities, subject to exclusions. A later final rule suspended these provisions from Nov. 10, 2025, and a Nov. 9, 2026 rule extended the suspension through Jan. 10, 2027.",
   "thresholds": null,
   "penalties": null,
-  "status_text": "Date / status: Took effect Sept. 29, 2025. Suspended Nov. 10, 2025 through Nov. 9, 2026; it was scheduled to be reimposed Nov. 10, 2026. Update (checked Nov 12, 2026): a BIS final rule published and effective Nov. 9, 2026 extended the suspension through Jan. 10, 2027, so the rule is still suspended.",
+  "status_text": "Date / status: Took effect Sept. 29, 2025. Suspended Nov. 10, 2025 through Nov. 9, 2026; it was scheduled to be reimposed Nov. 10, 2026. A BIS final rule published and effective Nov. 9, 2026 extended the suspension through Jan. 10, 2027; as of Nov 12, 2026, the rule was still suspended.",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -11428,7 +11470,7 @@
    "method": "session",
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "75b8f1c9ee9b6d9a79eb894eb24ee6a6292d42e39e5641af87d566313e9bc04a"
+   "basis_sha256": "6d448d0b35a9e713b26914c796801d1cdb6bb7341e7164a7cc9554689618f5d9"
   },
   "more_links": [
    {
@@ -11453,7 +11495,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "BIS Affiliates Rule: export limits extended to firms owned by listed entities"
  },
  {
   "id": 78,
@@ -11544,7 +11587,7 @@
   "key_facts": {
    "lead_agencies": "BIS"
   },
-  "display_name": "Documentary lineage of the 10²⁶ threshold",
+  "display_name": "Where the 10²⁶ compute threshold comes from (EO 14110 onward)",
   "page_verification": {
    "method": "session",
    "checked_at": "2026-11-12T12:00:00Z",
@@ -11717,7 +11760,7 @@
    }
   ],
   "summary_line": "Would require Commerce licences for exports of advanced AI chips to countries of concern, with a 30-day congressional review, and codify denial for the most capable chips.",
-  "display_name": "AI OVERWATCH Act"
+  "display_name": "AI OVERWATCH Act (congressional review of AI-chip exports)"
  },
  {
   "id": 80,
@@ -11961,7 +12004,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "5896b353b88862aba49f87f0a259848cabb81da4903d72450f1c181b8c2f55be"
-  }
+  },
+  "display_name": "California ballot initiative to regulate large AI companies (withdrawn)"
  },
  {
   "id": 83,
@@ -12096,7 +12140,7 @@
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "display_name": "C.A.R.T. Act"
+  "display_name": "Connecticut C.A.R.T. Act: online safety law with AI whistleblower protections"
  },
  {
   "id": 84,
@@ -12142,7 +12186,13 @@
     "t": "LegiScan",
     "u": "https://legiscan.com/PA/bill/HB2705/2025"
    }
-  ]
+  ],
+  "display_name": "Pennsylvania H.B. 2705: report on AI in the workforce",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "04eb4579916097f16035b751f837acb47c1a1ac1659ecd7dcd6e15d0c848c98e"
+  }
  },
  {
   "id": 85,
@@ -12182,6 +12232,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-colorado-sb-24-205-sb-26-189",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Colorado SB 24-205 and SB 26-189: rules for AI in consequential decisions",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "753063d014f5377667cad7d58f5a9824dec643c08cce48cb5668e6887ffb067a"
   }
  },
  {
@@ -12222,6 +12278,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-texas-traiga-hb-149",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Texas TRAIGA (HB 149): prohibited uses of AI",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "3a4b00a0cf9c0eb2a359a70808da7881cd600ae66d1c913617ae62c5a0af7954"
   }
  },
  {
@@ -12262,6 +12324,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-washington-sb-5395",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Washington SB 5395: AI auditability in health insurance",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "d099f40d2bf2f64e683abb74f4e647334ff4c454e08689d098b97916e0006d8a"
   }
  },
  {
@@ -12302,6 +12370,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-virginia-hb-2094-2025",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Virginia HB 2094 (vetoed 2025): high-risk automated decision systems",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "3ad4939f2cba120341307856d0c5da4e47dac87a2f6274a5cb1f2df514e9bbd1"
   }
  },
  {
@@ -12348,7 +12422,13 @@
     "t": "Governor's release Sept 10",
     "u": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
    }
-  ]
+  ],
+  "display_name": "California SB 1119 (\"Adam's Law\") and SB 867: chatbot child-safety laws",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "b862e0423b5882c074f8da143848185b146f0cac4a0401423f4feef6ad84e681"
+  }
  },
  {
   "id": 90,
@@ -12394,7 +12474,13 @@
     "t": "Bill text — njleg",
     "u": "https://pub.njleg.gov/Bills/2026/S2000/1802_I1.HTM"
    }
-  ]
+  ],
+  "display_name": "New Jersey S 1802: yearly AI safety-test reports to the state",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "540049d3a8e68deff12702b972d0fa91c7c565c89e379aa0d4a9ccc5a682ba9d"
+  }
  },
  {
   "id": 91,
@@ -12440,7 +12526,13 @@
     "t": "Governor's release, July 14, 2026",
     "u": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul"
    }
-  ]
+  ],
+  "display_name": "New York data-center permit moratorium (S10642 / A11560) and Executive Order 62",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "eccbf58c3c172d32ec24c4e478c0a73ea5d97faea6a223bd70fe3726a89aa41c"
+  }
  },
  {
   "id": 92,
@@ -12480,6 +12572,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-mi-sb-757-760-kids-over-clicks-u",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Michigan SB 757–760 (\"Kids Over Clicks\"): minors, feeds and chatbots",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "f74b28e5e551a0be66037a092eaa19fe33b155b98141e0d9218bc68b283e766a"
   }
  },
  {
@@ -12520,6 +12618,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-china-firewall-act-gottheimer-lalota-u",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "China FIREWALL Act: Chinese AI models barred from federal devices",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "5d7b89b6e3c597eac67d2fb8682cffca6a25ccae72eb1d9f37955dd7ab03cbfb"
   }
  },
  {
@@ -13626,7 +13730,8 @@
    "checked_at": "2026-11-11T04:58:14.725Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "cd2469ee3e9f6dce1478a120af411e185487be8d325e4877432b21d12471cae5"
-  }
+  },
+  "display_name": "Arizona bill on risk assessments for businesses using frontier AI models"
  },
  {
   "type": "bill",
@@ -13658,7 +13763,7 @@
   "sponsor_text": "Sens. Salvador, Garrett and Murdock (primary sponsors)",
   "mechanism": "Would create the North Carolina Artificial Intelligence Innovation Trust Fund in the Department of Commerce (grants for AI companies, $750,000 appropriated for 2025-26) and, in the same part, duties modelled on California's vetoed SB 1047 for developers of covered models: before training, cybersecurity protections, full-shutdown capability, a written safety and security protocol implemented as written, retained five years, reviewed annually and published in redacted form to the Attorney General (G.S. 143B-472.83B(c)); pre-deployment assessment of critical-harm capability, test records and safeguards (83B(d)); a ban on use or release with an unreasonable risk of critical harm (83B(e)); an annual independent third-party compliance investigation (83B(g)); an annual signed statement of compliance to the Attorney General (83B(h)); safety incident reports within 72 hours (83B(i)); know-your-customer and shutdown duties for computing-cluster operators (83C); Attorney General enforcement with penalties tied to training compute cost (83D) (investigators and cluster operators: $25,000 first offense, $50,000 subsequent, $5,000,000 aggregate); whistleblower protections and an anonymous internal process (83E); Secretary of Commerce regulations and annual threshold updates (83)",
   "thresholds": "Covered model = an AI model the Secretary of Commerce identifies as warranting oversight, considering computing power, training cost, scope and foreseeable risks; covered model derivative includes fine-tuning with up to 3 x 10^25 operations costing over $10,000,000; computing cluster = at least 10^20 operations per second; critical harm = mass casualties from CBRN weapons, or mass casualties or at least $500,000,000 of damage from cyberattacks on critical infrastructure or autonomous crime-like conduct (G.S. 143B-472.83A(b))",
-  "status_text": "Status: Filed Mar 26, 2025, referred to Senate Rules and Operations, then withdrawn from that committee and re-referred to Appropriations/Base Budget the same day. Update (checked Nov 12, 2026): the official record shows no later action; the 2025-2026 session is still open, so the bill remains pending. Its stated effective date, July 1, 2025, has passed.",
+  "status_text": "Status: Filed Mar 26, 2025, referred to Senate Rules and Operations, then withdrawn from that committee and re-referred to Appropriations/Base Budget the same day. As of Nov 12, 2026, the official record showed no later action; the 2025-2026 session was still open, so the bill remained pending. Its stated effective date, July 1, 2025, has passed.",
   "events": [
    {
     "date": "2025-03-26",
@@ -13783,7 +13888,7 @@
    "method": "agent",
    "checked_at": "2026-11-27T00:05:47Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "2aef9f029722af1bff76204b984366c0b23742ca6c6f1423a96a0a9e3781e099"
+   "basis_sha256": "52693ff259119c43f97fbec36090bf5b76a6128deddf7570bc0837c6470f91c0"
   },
   "identifiers": {
    "session": "2025-2026 Session",
@@ -13818,7 +13923,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "North Carolina AI Innovation Trust Fund and safety duties for AI developers"
  },
  {
   "id": 102,
@@ -15237,7 +15343,8 @@
    "checked_at": "2026-11-21T12:00:00Z",
    "reviewer": "session 21 Nov 2026 (section G.4 added)",
    "basis_sha256": "1d47886ba306f062fc992ec99d5ec0f7b4f9dd8631339437007a904963d68097"
-  }
+  },
+  "display_name": "June 2026 request that OpenAI limit the GPT-5.6 release to approved partners"
  },
  {
   "id": 109,
@@ -15364,7 +15471,8 @@
    "checked_at": "2026-11-21T12:00:00Z",
    "reviewer": "session 21 Nov 2026 (section G.4 added)",
    "basis_sha256": "03d5c6fb61676499fb42f12bb9deddd363cb696f870b1fd7fe8293789b21c275"
-  }
+  },
+  "display_name": "Sept 2026 request to hold new AI models from UK testers until US review"
  },
  {
   "id": 110,
@@ -15376,7 +15484,7 @@
   "state": null,
   "status": "pending",
   "title": "H.R. 11076 — AI INSIGHT Act",
-  "short_name": "Improving Nonhuman-Agent Security, Identification, Governance, Handling, and Traceability Act",
+  "short_name": "H.R. 11076 AI INSIGHT Act",
   "sponsor_text": "Rep. Matt Van Epps (R-TN)",
   "mechanism": "Within 90 days after enactment, the Director must seek to convene representatives of the listed entities to identify the most pressing cybersecurity risks of AI agents on executive agency systems and practical approaches to address them.; Within 270 days after enactment, the Director must make public a report summarizing the identifications from the convening, including the priorities in paragraph (4).; Within one year after enactment, the Director, in consultation with OMB, NIST and other relevant agency heads, must establish capabilities and processes enabling executive agencies to securely adopt, discover, monitor and enforce security policies for AI agents at runtime.; In carrying out subsection (d), the Director must develop and make available capabilities, services, guidance, directives and reference materials enabling agencies to manage each AI agent as an identifiable and accountable asset.; The Director's capabilities and guidance must enable executive agencies to maintain real-time inspection of AI agent actions and immediately suspend or terminate an agent that deviates from its task or authorized scope, among other activities.; The Director must conduct operational pilots evaluating multiple technical approaches from multiple providers for the subsection (e)(3) activities and incorporate the results into Agency services.; The Director must disseminate threat information, indicators, mitigations and other cybersecurity guidance on malicious, compromised, over-permissioned or untrusted AI agent behavior, including threats from agent interactions with users, applications, models, tools, data or other agents.; The Director must issue guidance on the traceability, verification, integrity and evidentiary reliability of outputs of AI agents or AI systems on executive agency systems that agencies rely on for investigations, enforcement referrals and other official actions, developed in consultation with the Attorney General.; The Director must, on a regular basis and as appropriate, share operational data and lessons learned from implementing this section with the Director of NIST to inform voluntary consensus standards.; Within one year after enactment and semiannually for three years after, the Director must brief the appropriate congressional committees on the outcomes and operational impact of the published capabilities, services, guidance, directives and reference materials.; The Director must support executive agencies' implementation through guidance, technical assistance and directives authorized by law, for AI agents deployed through cloud, managed or other hosted services.",
   "thresholds": "The section covers AI agents on information systems owned or operated by or on behalf of an executive agency, other than national security systems.; An AI agent is a software system that uses AI to plan or sequence actions toward an assigned objective, has access or permissions to act within an information system, and can act without human approval of each action; it excludes predetermined-instruction software and content-only systems that cannot act.; Executive agency has the meaning given in section 2, except it does not include the Department of Defense, a military department, or an element of the intelligence community.. Excludes: The Department of Defense, military departments and elements of the intelligence community are not executive agencies under this section.",
@@ -15855,7 +15963,7 @@
    "method": "agent",
    "checked_at": "2026-11-24T08:05:44Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "d799de8e485e14b29ce393a7156c8a06eba179fa0cf2f8627da500514f68c1ae"
+   "basis_sha256": "50f776f7e9a50b47e8d3ee3c3a9a35ff8dd148535cf07c30e34f4a5aa13f6f90"
   }
  },
  {
@@ -16758,7 +16866,7 @@
   "state": null,
   "status": "pending",
   "title": "H.R. 11069 — SECURE IT Act",
-  "short_name": "Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Tech",
+  "short_name": "H.R. 11069 SECURE IT Act",
   "sponsor_text": "Rep. Andrew Ogles (R-TN)",
   "mechanism": "The Director may not presume that any such entity has access to, control over, or responsibility for all systems, data, or activities within a facility or service.; The bill says 'The Directory' may not disseminate customer system information derived from security testing if it identifies or could identify the customer, except with the customer's consent or as required by law.; The Director may use existing processes for identifying significant systems and assets as appropriate, but may not establish under this section any regulatory designation, public ranking, or mandatory inventory of sector entities or their systems and assets.; Cryptographic upgrade activities must account for product support periods, supplier readiness, and availability risks, and may not establish a mandatory migration schedule or a separate cryptographic standard.; Assistance and guidance under this section may not presume that using multiple providers, relocating workloads, or replacing an integrated platform is necessary or feasible in every case.; Non-Federal entities' participation is voluntary; the Director may not condition assistance on unrelated information, treat non-participation as evidence of deficient security or noncompliance, or require or request AI model weights, model parameters, or proprietary source code.; In providing a briefing, the Director may not disclose actionable exploitation details or unmitigated security vulnerabilities in any unclassified session.; The Department must be the Sector Risk Management Agency for the information technology sector, in accordance with its designation under National Security Memorandum-22.; The Secretary, acting through the Director, must carry out the Department's responsibilities as Sector Risk Management Agency for the information technology sector, including those in section 2218 and this section.; The Director must, within 90 days after enactment of this section, designate a senior official of the Agency to oversee implementation and serve as the Department's principal point of contact for the sector.; The Director must assign personnel who have, or have access to, sector expertise, including in data centers, cloud computing, supply chains, artificial intelligence, quantum computing, cybersecurity, security testing, and physical security.; In engagement, assessments and assistance, the Director must account for the operational control, access, and security responsibilities of facility owners, suppliers, cloud and managed service providers, software and AI developers and deployers, security testers, and customers.; The Director must address the sector's dependence on other critical infrastructure sectors, and their dependence on it, through the coordination under section 2218(b).; The Director must serve as the Department's day-to-day interface for sector security and resilience activities and as chair of the Federal Government coordinating council for the sector.; The Director must offer sector entities, on a voluntary basis and with priority to those with limited resources, vulnerability and physical security assessments, architecture reviews, security control evaluations, and other technical assistance.; The Director must facilitate timely sharing of cyber threat indicators, defensive measures, and threat information among the Agency, sector entities, and the Homeland Security Enterprise.; The Director must, in consultation with sector entities, identify their threat information needs and provide responsive threat information with practical mitigations, at the lowest classification level consistent with protecting sources and methods.; The Director must make available and routinely review the security clearance application process for appropriate sector representatives, and facilitate access to classified threat briefings by appropriately cleared representatives.; The Director must support incident management, restoration, and asset response activities affecting the sector and coordinate with affected entities and their customers, without displacing their operational control over their own systems and assets.; The Director must conduct, or facilitate sector entities' participation in, voluntary exercises on disruption and recovery of products, services, and providers that multiple sectors depend on, and use the lessons learned.; The Director must support resilience, continuity and recovery planning, including by promoting voluntary preparedness standards, that accounts for dependencies among facilities, services, and providers.; The Director must collaborate with sector entities to prioritize limited resources toward the risks with the greatest potential consequences to the sector and to the critical infrastructure sectors that depend on it.; The Director must promote sector entities' use of existing voluntary consensus standards, security practices, and guidance, and work to reduce duplicative or conflicting security recommendations.; The Director must coordinate, as appropriate, with SLTT entities and emergency response providers on emergency preparedness, physical security, incident response, and recovery affecting sector systems in their jurisdictions.; The Director must collaborate with the Information Technology Sector Coordinating Council, as the Department's private sector counterpart, in identifying priorities and developing, implementing, and evaluating activities under this section.; The Director must seek input, as relevant to each activity, from sector entities of different sizes and capabilities, including small and midsize entities, data center operators, AI and quantum developers, open source maintainers, security testers, and researchers.; The Secretary and the Director must, to the maximum extent practicable, carry out this section through existing partnerships, government coordinating councils, and advisory mechanisms.; The bill says the Federal Government coordinating council chair for the sector must be composed of representatives of executive agencies with sector security responsibilities, and may include representatives of SLTT entities.; The Director must, to the maximum extent practicable, share information with sector entities, let them help shape and review plans and voluntary guidance, provide a point of contact, reduce duplicate requests during incidents, and account for their resources and capabilities.; The Director must maintain a capability, using existing systems and to the maximum extent practicable, for participating sector entities to exchange threat information with Agency analysts; it may not require a particular platform or continuous access to participants' systems.; The Director must facilitate existing channels for voluntary sharing of incident and vulnerability information, tell sharing entities how it is protected, and, to the extent practicable, give them analysis and feedback.; The Director must, in consultation with NIST's Director and in collaboration with developers, providers and researchers, improve the Agency's coordinated vulnerability disclosure processes and develop a secure mechanism for sharing vulnerability information among trusted partners before disclosure.; The improvements and mechanism must account for mechanisms to protect good-faith security researchers and independent AI safety evaluators doing testing under established voluntary disclosure policies from civil or criminal liability.; The Director must, within 18 months after enactment of this section and in collaboration with the Information Technology Sector Coordinating Council, develop a sector risk assessment and a sector risk management plan informed by it.; The Director must review and update the assessment and plan at least once every two years after they are first developed.; The Director must provide targeted updates between reviews when a material change in risk warrants one.; Each assessment must identify and prioritize the most significant risks to the sector's security or resilience, based on threats and hazards, vulnerabilities, likelihood and consequences of disruption or compromise, and existing mitigations.; In each assessment the Director must use relevant lawfully available information, without requiring any entity to prepare a separate assessment or submit information under this section.; Each assessment must consider, to the extent relevant, cybersecurity risks to AI systems, including unauthorized access to model weights and actions by such systems beyond their authorized access or intended operational boundaries.; Each assessment must consider, to the extent relevant, the use of AI by threat actors to find and exploit vulnerabilities at scale, to inform defensive uses of AI and improve detection, mitigation, and recovery.; Each assessment must consider, to the extent relevant, insider threats, including deceptive hiring practices by people acting for covered foreign adversaries and insider threats posed by AI agents.; Each plan must include activities to address risks to data centers, AI compute infrastructure, AI systems, supply chains, internet infrastructure, or quantum computing, as warranted by the most recent assessment.; Each plan must include the Department's prioritized activities to address the most significant risks, the responsible officials, milestones, and the personnel and resources available or needed.; The Director must align each assessment and plan with national critical infrastructure risk management planning, including planning under National Security Memorandum-22 or any successor document.; The Director may make a one-time adjustment of not more than six months to the update schedule, to align with a national planning cycle, after giving the appropriate congressional committees a notice explaining it.; The Director must use each assessment and plan to prioritize voluntary assistance based on potential consequences, dependencies, existing mitigations, or need for Federal support, including among entities with limited resources.; The Director must, based on the latest assessment and plan and in consultation with data center and AI compute operators, develop, adapt, or make available voluntary guidance on physical and cyber security risks across the life of such facilities.; The voluntary data center and AI compute guidance must include the protection of model weights and other sensitive data against unauthorized access, theft, or exfiltration.; The Director must provide threat briefings, including classified briefings for appropriately cleared personnel, to owners and operators of data centers and AI compute infrastructure on cybersecurity and physical threats.; The Director must facilitate access by eligible data center and AI compute operators to relevant voluntary Agency programs, such as CyberSentry, consistent with each program's eligibility, consent, and resource limits.; The Director must, with NIST's Director and AI developers and deployers, develop or make available voluntary guidance on cybersecurity risks to AI systems: model weights, supply integrity, access controls, detecting and containing systems that exceed authorized access, and mechanisms to halt AI used for security testing.; The Director must support voluntary collaboration among sector entities on supply chain compromise risk through existing partnerships, addressing component integrity and provenance, foreign adversary control, limited alternatives, and mitigation costs.; The Director must facilitate access to existing standards and guidance, and offer voluntary assistance, on cryptographic dependencies, migration, and upgrades to quantum-resistant algorithms.; The Director must account for differences in entities' size, capabilities, environments, and resources, supplier and customer responsibilities, and the need to validate changes and avoid unnecessary interruption of essential services.; Any access to or monitoring of a non-Federal entity's information system to provide assistance requires the entity's express consent and a written agreement on scope, purposes, information handling, and how access ends.; The Director must maintain procedures that limit collection and use of information, protect sensitive information including AI model weights and evaluation data, apply access controls and retention limits, and disseminate analysis without identifying the submitting entity.; The Director must carry out this section in consultation with the senior official appointed under section 222 and the Department's Officer for Civil Rights and Civil Liberties.; The Director must, within 180 days after enactment of this section, brief the appropriate congressional committees on the designated official, the partnerships, and the milestones and resources needed to implement this section.; The Director must submit each assessment and plan to the appropriate congressional committees within 30 days after completing or updating it, in unclassified form to the extent practicable, with a classified annex allowed.; The Director must publish a summary of each plan and update, and make additional actionable information available to sector entities consistent with applicable protections; a summary may not disclose vulnerabilities, sensitive dependencies, or any entity's confidential information.; The Director must brief the appropriate congressional committees on sector cybersecurity and physical threats and Department activities, starting within 30 days after the first briefing and at least once every 90 days after that.; At least once each year, a quarterly briefing must include any recommendation of the Director for legislative or administrative action to improve the security or resilience of the sector.; The Secretary must include in the Department's budget justification materials for each fiscal year the amounts and full-time equivalent positions requested to carry out this section.; In providing a briefing to the appropriate congressional committees, the Director must protect the identity and confidential information of any sector entity that voluntarily shared information under this section, unless the entity expressly consents to disclosure.; In providing a briefing, the Director must give any named or identifiable sector entity a reasonable opportunity to verify the technical accuracy of information on its products or services before the briefing.; In each briefing, the Director must describe each significant incident, ransomware attack, or supply chain compromise without identifying an affected entity whose involvement has not been publicly disclosed, unless an appropriate congressional committee requests identification.",
   "thresholds": "The sector functions the Director must address include the design, development, or provision of hardware, firmware, or software used to create, process, store, secure, or exchange data through information systems.; The sector functions the Director must address include operating data centers and AI compute infrastructure that provide computing, storage, or data processing capacity.; The sector functions the Director must address include products or services provided by cloud service providers or managed service providers.; The sector functions the Director must address include the development, provision, or security of AI models and AI systems, and the software and services that support them.; The sector functions the Director must address include developing, providing, or operating quantum computing systems or services or other emerging computing technologies.; The sector functions the Director must address include identity management, authentication, cryptographic key management, digital certificate services, and other services that establish or verify trust.; The sector functions the Director must address include cybersecurity products or services, including security testing, whether performed by individuals or AI systems.; The sector functions the Director must address include software development, maintenance, or distribution, including open-source software, repositories, build systems, and update mechanisms.; The sector functions the Director must address include domain name resolution and other internet infrastructure services, to the extent they are specific functions of the information technology sector.; The sector functions the Director must address include other functions the Director, in collaboration with the Information Technology Sector Coordinating Council, identifies as critical functions of the sector.; An information technology sector entity is an owner or operator of systems or assets within the information technology sector, or a provider of products, services, or functions described in subsection (b)(1).; The information technology sector is the sector identified as such in National Security Memorandum-22, issued April 30, 2024, or any successor document, and includes the systems, assets, key resources, and functions described in subsection (b).; An artificial intelligence system is artificial intelligence, or a system, software, hardware, model, tool, or other utility that operates in whole or in part through the utilization of artificial intelligence.; An AI agent is a software system that uses AI to plan or sequence actions toward an assigned objective, has been granted access or permissions to act within or through an information system, and can act without human approval of each action.; Model weights are the numerical parameters of an AI model, including biases and other learned parameters, derived through training that, with the model's architecture, are sufficient to enable it to function.; AI compute infrastructure means specialized computing hardware and its associated networking, storage, power, cooling, and control systems that are used at scale to train, evaluate, or operate AI models.; A data center is a facility or group of facilities, or part of one, primarily used to house and operate information systems providing computing, storage, or data processing, with supporting systems the owner or operator controls.. Excludes: Nothing in section 2218A applies to a national security system.; An AI agent does not include software that runs only predetermined instructions, or an AI system that only produces content, recommendations, or analysis for human review and cannot itself act within or through an information system.; A data center does not include a communications network, electric utility system, or other infrastructure solely because it serves the facility.; The Director must apply the listed functions without regard to any particular technology or deployment model, and may not treat an entity as part of the sector solely because it uses an information system or AI.",
@@ -18644,7 +18752,7 @@
    "method": "agent",
    "checked_at": "2026-12-01T20:05:58Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "0602f5f6807a53f15b0d7459163f468feb92ca2144f6b4617baebc1db00f3293"
+   "basis_sha256": "d585c988a8578935dec7e3f227b697bc105693395227331f759268940539ea2a"
   }
  },
  {
@@ -21158,7 +21266,8 @@
    "checked_at": "2026-12-04T23:19:46Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "1f8fec506bf83951358ccc10960480d7a888a5c2764e5313bd830ca891eb8be6"
-  }
+  },
+  "display_name": "Frontier AI Safety Act (New Jersey)"
  },
  {
   "id": 119,

@@ -76,13 +76,13 @@
   "H": "H. Precursors, withdrawn proposals, and legislative history",
   "I": "I. Adjacent — partial frontier provisions inside broader AI laws",
   "J": "J. Checked and excluded (with reason)",
-  "K": "K. Cross-cutting divergences (raw material for the ambiguity taxonomy)",
-  "K.2": "K.2 Assurance layers",
-  "L": "L. Completeness methodology and known gaps",
+  "K": "K. Where the seven main laws and bills differ, point by point",
+  "K.2": "K.2 Who checks the developer: self-governance, compliance audits and independent evaluation",
+  "L": "L. How completeness was checked, and known gaps",
   "G.4": "Informal government requests to developers (reported, not ordered)"
  },
  "comparison": {
-  "heading": "K. Cross-cutting divergences (raw material for the ambiguity taxonomy)",
+  "heading": "K. Where the seven main laws and bills differ, point by point",
   "columns": [
    "CA SB 53",
    "NY RAISE (amended)",
@@ -94,7 +94,7 @@
   ],
   "clusters": "**Two textual clusters (from primary texts; similarity ≠ proven copying):** *Original-RAISE / SSP cluster* — IL HB 3506 (filed Feb 7, 2025), NY S.6953 as passed June 2025, MI HB 4668 (June 24, 2025), MN HF 4532 (Mar 2026, threshold removed). Illinois's bill predates New York's passage, so direction of influence within this cluster is not established; the shared features (compute-cost thresholds, 90-day reports, annual audit, whistleblower private action) point to a common drafting source rather than sequential copying. *TFAIA cluster* — CA SB 53 (Sept 2025) → NY Chapter 96 (Mar 2026) → IL SB 315 (July 2026, + audit), with MA H.5576's Senate text, LA SB 474, TN HB 1898, **UT HB 286**, and NJ S.4446/A.5275 as variants. **Supportable claim:** New York and Illinois demonstrably shifted from the SSP/audit structure toward the TFAIA framework (NY by amending its own law; IL by moving away from HB 3506 to SB 315); Michigan and Minnesota retain variants of the earlier approach.",
   "assurance": {
-   "heading": "K.2 Assurance layers",
+   "heading": "K.2 Who checks the developer: self-governance, compliance audits and independent evaluation",
    "intro": [
     "One \"third-party audit\" column hid the distinction that matters most for the paper. Three separable layers:"
    ],
@@ -250,7 +250,7 @@
   }
  },
  "methodology": {
-  "heading": "L. Completeness methodology and known gaps",
+  "heading": "L. How completeness was checked, and known gaps",
   "paragraphs": [
    {
     "label": "How this list was built.",
@@ -321,7 +321,7 @@
    },
    {
     "type": "h3",
-    "text": "The derived views"
+    "text": "Other views of the same data"
    },
    {
     "type": "h4",

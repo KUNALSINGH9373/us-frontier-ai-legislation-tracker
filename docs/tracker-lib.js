@@ -174,6 +174,62 @@ function deriveStatus(x) {
   if (s === 'G') return 'executive'; if (s === 'G.2') return 'litigation'; if (s === 'G.3') return 'export'; if (s === 'G.4') return 'request';
   if (s === 'H') return 'failed'; return 'excluded';
 }
+// One link per address: the same page under a different letter case, a trailing slash or a fragment is listed once (the first label wins),
+// and a link already under Primary sources is not repeated under More links.
+const linkKey = (u) => String(u || '').trim().replace(/#.*$/, '').replace(/\/+$/, '').toLowerCase();
+export function uniqueLinks(src, more) {
+  const seen = new Set(), once = (l) => { const k = linkKey(l.u); if (!k || seen.has(k)) return false; seen.add(k); return true; };
+  const srcLinks = src.filter(once);
+  return { srcLinks, moreLinks: more.filter(once) };
+}
+// ---------- "Where it stands" steps from an entry's structured events ----------
+// The steps used to be cut out of the status sentence at each date, which left fragments ("And referred to…", "Update (checked", a step
+// ending on "for"). Every v2 entry carries its events as data (date, kind, text), so the steps are those events, tidied for display:
+// the step's own date is not repeated in its text, a bare date gets the event's verb, and the first letter is a capital.
+const MONTH_RE = ['Jan(?:uary)?', 'Feb(?:ruary)?', 'Mar(?:ch)?', 'Apr(?:il)?', 'May', 'June?', 'July?', 'Aug(?:ust)?', 'Sept?(?:ember)?', 'Oct(?:ober)?', 'Nov(?:ember)?', 'Dec(?:ember)?'];
+const BARE_DATE = /^(Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(?:,?\s*\d{4})?$/;
+// What a bare-date event is, by its kind and the entry's type.
+const EVENT_VERB = { 'Signed / enacted': 'Signed', 'Effective': 'Takes effect', 'Passed / advanced': 'Advanced', 'Vetoed / failed / rescinded': 'Failed', 'Referred / stalled / hearing': 'Referred', 'Litigation': 'Court action' };
+const FIRST_VERB = { draft: 'Released', executive: 'Issued', litigation: 'Filed', request: 'Requested', export: 'Published' };
+// The event's text without its own date. A date that follows "from", "by", "through", "until", "since", "for" or "as of" is part of the
+// sentence and stays ("obligations from Jan 1, 2028"); "on" goes with the date.
+export function stepText(ev, entryType) {
+  const d = noonOf(ev.date);
+  let t = clean(ev.text);
+  if (!t || BARE_DATE.test(t)) return ev.type === 'Introduced / published' ? (FIRST_VERB[entryType] || 'Introduced') : (EVENT_VERB[ev.type] || 'Dated step');
+  if (ev.precision === 'day' || !ev.precision) {
+    const own = new RegExp(`(\\b(?:from|by|through|until|since|for|as of|before|after|to)\\s+)?(?:\\bon\\s+)?\\b${MONTH_RE[d.getMonth()]}\\.?\\s+${d.getDate()}(?![\\d–-])(?:,?\\s*${d.getFullYear()})?`, 'g');
+    const cut = t.replace(own, (m, keep) => (keep ? m : '')).replace(/\(\s*\)/g, '').replace(/\s{2,}/g, ' ').replace(/\s+([,;:.)])/g, '$1').replace(/,\s*([;:.])/g, '$1').replace(/^[\s,;:.–—-]+|[\s,;:–—-]+$/g, '');
+    // "Jan 1, 2027 (disclosure statements, incident reporting)" is the event's verb with a note, not a note on its own
+    if (cut.length >= 4) t = /^\(/.test(cut) ? `${ev.type === 'Introduced / published' ? (FIRST_VERB[entryType] || 'Introduced') : (EVENT_VERB[ev.type] || 'Dated step')} ${cut}` : cut;
+  }
+  if (/^to\s/.test(t) && ev.type === 'Referred / stalled / hearing') t = 'Referred ' + t; // "to its Cybersecurity Subcommittee"
+  // a capital first letter, unless the first word carries its own capitals ("xAI sues…")
+  return /^[a-z][a-z-]*(?:[\s,;:.]|$)/.test(t) ? t[0].toUpperCase() + t.slice(1) : t;
+}
+// A dated check that found nothing new ("Official history re-checked: no change", "No votes as of Oct 31, 2026") is not a step in the
+// measure's history: the page shows when the official record was last checked on its own line.
+// The verb beside the latest date ("Signed · 6 Jul 2026"): a whole word among the step's first words, so "assigned", "third-party
+// approved" deep in a sentence or "not enacted" never label a step.
+const LEAD_VERB = new RegExp(`^(?:[^\\s;:,(]+\\s+){0,3}?\\b(?:re-)?${VERB.source}\\b`, 'i');
+function leadVerb(t) {
+  if (/^Takes effect\b/.test(t)) return 'Effective';
+  const m = LEAD_VERB.exec(t);
+  return m && !/\b(?:not|never|no)\s+$/i.test(t.slice(0, m.index + m[0].length - m[1].length)) ? m[1] : null;
+}
+export const isCheckEvent = (ev) => /^Search/.test(ev.type) && !ev.scheduled && /\b(?:re-?)?checked\b|^search\b|\bas of\b|^no\b/i.test(clean(ev.text));
+function stepsFromEvents(events, entryType) {
+  const all = events.map((ev) => ({ d: noonOf(ev.date), t: stepText(ev, entryType), check: isCheckEvent(ev) }));
+  // entries whose whole record is a dated search (section G.2's "none located" findings) keep their searches: they are the content
+  const real = all.filter((s) => !s.check), kept = (real.length ? real : all).map(({ d, t }) => ({ d, t }));
+  const dated = kept.filter((s, i) => kept.findIndex((o) => +o.d === +s.d && o.t === s.t) === i).sort((a, b) => a.d - b.d);
+  const first = dated.length ? dated[0].d : null;
+  const past = dated.filter((s) => s.d <= ASOF);
+  const kd = past.length ? past[past.length - 1] : dated[0];
+  const verb = kd ? leadVerb(kd.t) : null;
+  return { dated, first, kd, verb };
+}
+
 const TYPE_OF = {A:'law',I:'law',B:'bill','B.2':'bill',C:'auditor',D:'bill',F:'bill',E:'draft',G:'executive','G.2':'litigation','G.3':'export','G.4':'request',H:'precursor',J:'excluded'};
 
 // Dated steps from a status line: the parts of the text tied to each date, plus the first date and the key (latest past) step.
@@ -361,7 +417,9 @@ export function buildV2(entries, news, rel, site, content) {
     // years as the year filter uses them: anything after the data year is grouped as "<next year>+"
     const later = ASOF.getFullYear() + 1, st = x.state || null, years = [...new Set(x.events.map((e) => { const y = +e.date.slice(0, 4); return y >= later ? later + '+' : String(y); }))].sort();
     const fy = years.find((y) => /^\d{4}$/.test(y));
-    const { segs, dated, first, kd, verb } = stepsOf(x.status_text, fy);
+    // steps from the structured events; an entry with none (a reported draft, an ongoing programme) falls back to its status sentence
+    const fromText = stepsOf(x.status_text, fy), segs = fromText.segs;
+    const { dated, first, kd, verb } = x.events.length ? stepsFromEvents(x.events, x.type) : fromText;
     const mech = clean(x.mechanism);
     const lead = leadOf(mech);
     const tags = x.tags || {}, conf = x.confidence || {};
@@ -371,7 +429,7 @@ export function buildV2(entries, news, rel, site, content) {
       years, U: !!tags.updated_after_verification, R: tags.found_via === 'dedicated_search', NCSL: tags.found_via === 'ncsl', segs, dated, first, kd,
       kdLabel: kd ? `${verb ? verb[0].toUpperCase() + verb.slice(1).toLowerCase() + ' · ' : ''}${fmt(kd.d)}` : 'No dated event',
       summary: USE_DRAFT_SUMMARIES ? (SUM[x.id] || null) : null, lead, link: x.legacy ? x.legacy.permalink : null,
-      srcLinks: (x.sources || []).map((l) => ({ t: l.label, u: l.url })), moreLinks: (x.more_links || []).map((l) => ({ t: l.t, u: l.u })),
+      ...uniqueLinks((x.sources || []).map((l) => ({ t: l.label, u: l.url })), (x.more_links || []).map((l) => ({ t: l.t, u: l.u }))),
       penalties: clean(x.penalties), signed: clean(x.signed_text), effective: clean(x.effective_text), statusText: statusOf(x.status_text),
       origin: x.origin, lastChecked: x.last_checked, v2events: x.events };
     dated.forEach((sg) => events.push({ d: sg.d, id: x.id, t: sg.t }));
