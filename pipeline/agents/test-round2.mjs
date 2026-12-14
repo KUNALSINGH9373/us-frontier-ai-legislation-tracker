@@ -124,6 +124,16 @@ const diffOf = (item) => ({ item_id: item.item_id, verdict: 'new_entry_candidate
   ok('N1 run 1 reads it once, holds it and reports the proposal once', a.g.calls === 1 && a.s.items[0].outcome === 'held' && a.s.proposals.length === 1);
   ok('N1 run 2 (record unchanged) spends no tokens and reports nothing again', b.g.calls === 0 && b.s.items[0].tokens === 0 && b.s.not_reread === 1 && b.s.proposals.length === 0);
   ok('N1 a changed record is read again', c.g.calls === 1);
+  // the time budget: past the deadline no item is started; it is reported as not processed and named for the next run
+  {
+    fs.writeFileSync(path.join(dir, 'changeset.json'), JSON.stringify({ run_id: 'run-t', items: [{ ...r.item, raw_path: 'raw/ct.json', raw_hash: 'hash-3' }] }));
+    const g = scripted([]), factory = { keyName: 'K', ledger: { itemTokens: () => 0, totals: () => ({}) }, make: (role) => (role === 'generator' ? g : role === 'writer' ? null : trap()) };
+    const late = await runAgents({ runDir: dir, entries: ENTRIES, config: {}, factory, today: '2026-10-29', memoFile, deadline: 1000, clock: () => 2000 });
+    ok('N2 past the time budget nothing is read: the item is not processed and listed to come again', g.calls === 0 && late.stopped_by_time && late.unread.length === 1 && late.unread[0] === r.item.item_id && late.items[0].outcome === 'not_processed', JSON.stringify(late.items));
+    const g2 = scripted([{ operation: 'create', in_scope: true, scope_reason: 'IVO pilot.', fields: { mechanism: ct.mechanism }, events_add: [], evidence: [], notes: '' }]), f2 = { ...factory, ledger: { itemTokens: () => g2.calls * 1000, totals: () => ({}) }, make: (role) => (role === 'generator' ? g2 : role === 'writer' ? null : trap()) };
+    const early = await runAgents({ runDir: dir, entries: ENTRIES, config: {}, factory: f2, today: '2026-10-29', memoFile, deadline: 3000, clock: () => 2000 });
+    ok('N2 before the deadline the item is read as usual', g2.calls === 1 && !early.stopped_by_time && early.unread.length === 0);
+  }
 }
 // 8. news for a new entry describes its current status today
 {

@@ -379,7 +379,7 @@ export function commitCounters({ P, git, usageFile, ledgerDir, log, step = null,
 export async function runUpdate({ P = defaultPaths(), config: publishConfig, models, factory, flags = {}, env = process.env, now = () => new Date(), deps = {}, log = (m) => console.log(m), logErr = (m) => console.error(m) } = {}) {
   const dry = !!flags.dry, source = flags.source || 'all';
   const SOURCES = source === 'all' ? ALL_SOURCES : [source];
-  const startedAt = now();
+  const startedAt = now(), wallStart = Date.now();
   const stamp = startedAt.toISOString().replace(/[-:]/g, '').slice(0, 13).replace('T', '-');
   const rep = newReport({ id: 'update-' + stamp, now: startedAt, dry, sources: SOURCES });
   // ---- the accuracy gate, enforced: an auto_publish switch (new entries, relationships, news, the reading fields) is used only when the
@@ -463,6 +463,10 @@ export async function runUpdate({ P = defaultPaths(), config: publishConfig, mod
     const aiOff = dry ? 'dry run (no AI calls are made)' : flags.noAi ? 'turned off with --no-ai' : !ai.enabled ? 'turned off in config/publish.json' : !factory.hasKey ? `${factory.keyName} is not set` : factory.monthStatus().over ? 'the monthly AI cost cap is reached' : null;
     rep.ai.enabled = !aiOff; rep.ai.skipped_why = aiOff;
     const capOff = () => aiOff || (factory.monthStatus().over ? 'the monthly AI cost cap is reached' : null);
+    // The AI step's time budget, counted from the start of the run on the real clock: after it no new item is started, so the run goes
+    // on to publish, check and commit what it has instead of being cut off by the job's limit with nothing saved (8-14 Dec 2026: four
+    // days of new bills took over 45 minutes to read, every run was cancelled and started again from the same point).
+    const aiDeadline = wallStart + (ai.time_budget_minutes ?? 60) * 60e3;
 
     // ---- 2. compare, 3. AI step, 4. publish: one run after another (each publish reads the staged data the previous one wrote) ----
     const published = [], summaries = [], newKeys = [], checked = {};
@@ -493,7 +497,12 @@ export async function runUpdate({ P = defaultPaths(), config: publishConfig, mod
       if (!aiOff && (diff.summary.material || diff.summary.new_entry_candidate)) {
         step = 'AI step';
         log(`agents ${id}: up to ${ai.max_items_per_run || 10} item(s)`);
-        const s = await (deps.runAgents || runAgents)({ runDir, entries, config: models, factory, today, maxItems: ai.max_items_per_run || 10, memoFile: S.stateFile(AGENT_MEMO_FILE), newEntriesOn: !!(config.auto_publish && config.auto_publish.new_entries), log: (m) => log('  ' + m) });
+        const s = await (deps.runAgents || runAgents)({ runDir, entries, config: models, factory, today, maxItems: ai.max_items_per_run || 10, memoFile: S.stateFile(AGENT_MEMO_FILE), newEntriesOn: !!(config.auto_publish && config.auto_publish.new_entries), deadline: aiDeadline, log: (m) => log('  ' + m) });
+        // Items the time budget left unread: their hash (and cursor) is forgotten in the staged state, so the next grab brings them again.
+        if (s.unread && s.unread.length) {
+          s.unread.forEach((item_id) => { const rp = replayOf(runDir, item_id); forgetItem(S.stateDir, { item_id, raw: rp ? rp.raw : null, change: rp && rp.item ? rp.item.change : null, title: rp && rp.item ? rp.item.title : null, today }); });
+          rep.notes.push(`AI step: the time budget (${ai.time_budget_minutes ?? 60} min) was used up; ${s.unread.length} item(s) of ${id} were not read and come again on the next run`);
+        }
         // newEntriesOn: the GATED switch. Off, no new entry can publish, so the escalated pass and the referee's scope/section confirmation
         // are skipped; a draft the readers pass is reported below as a proposal, "not confirmed: new entries are switched off".
         // Items held for good are reported once each, as proposals (production has no reviewer); they are not read again until their record changes.
