@@ -461,7 +461,7 @@
    "basis_sha256": "4e9a8105bc233af1398b914111ea49e54e99280e49f53ba757c96418107393a7"
   },
   "summary_line": "Requires frontier AI developers to publish safety frameworks and transparency reports and to report critical safety incidents to a new state office in the Department of Financial Services.",
-  "display_name": "RAISE Act",
+  "display_name": "RAISE Act (Responsible AI Safety and Education Act)",
   "key_facts": {
    "enforced_by": "AG civil action, DFS office"
   }
@@ -985,7 +985,8 @@
    "a": "Frontier AI developers, with extra duties for large ones earning over $500,000,000 a year; only the Senate version (S.3178) has this AI language.",
    "b": "Would require a published frontier AI framework, risk reports every 180 days, incident reports to the Attorney General within 15 days, and a yearly independent audit.",
    "c": "The Attorney General could sue in civil court, seeking penalties up to $1,000,000 for a first violation and $3,000,000 for later ones."
-  }
+  },
+  "display_name": "Massachusetts economic development bill with Senate frontier AI language"
  },
  {
   "id": 5,
@@ -1417,7 +1418,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "New Jersey frontier AI risk-disclosure bill"
  },
  {
   "id": 7,
@@ -2018,7 +2020,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "AI Safety Measures Act (first, standalone version of the enacted law)"
  },
  {
   "id": 10,
@@ -3061,7 +3064,8 @@
    "a": "Developers of covered models: those trained with more than 10^26 operations costing over $100,000,000, plus certain fine-tunes and copies. The bill died in 2025.",
    "b": "Developers would have been strictly liable, regardless of care, for injuries to non-users from model conduct the user or fine-tuner did not intend or reasonably expect.",
    "c": "Injured people could sue; the text sets no fine or agency enforcement. Defenses: the conduct met the human standard of care, or it was a pure capability failure."
-  }
+  },
+  "display_name": "Rhode Island strict-liability bill for AI developers"
  },
  {
   "id": 15,
@@ -3239,7 +3243,8 @@
    "a": "Large frontier developers covered by the RAISE Act definitions.",
    "b": "Hire a third-party verifier every year to check compliance; the verifier's summary is published within 60 days and the developer links it within 15 days.",
    "c": "The Attorney General could sue for civil penalties of up to $1,000,000 for a first violation and up to $3,000,000 for later ones."
-  }
+  },
+  "display_name": "Third-party verification of compliance with New York's RAISE Act"
  },
  {
   "id": 16,
@@ -3408,7 +3413,8 @@
    "a": "Large frontier developers and their frontier AI frameworks. The bill is pending in the Senate Internet & Technology Committee.",
    "b": "The state office would have to adopt rules by July 1, 2028 setting minimum standards for these frameworks. The bill itself does not require a framework.",
    "c": ""
-  }
+  },
+  "display_name": "New York minimum standards for large developers' frontier AI frameworks"
  },
  {
   "id": 17,
@@ -4155,7 +4161,8 @@
    "a": "Anyone who offers, sells or conducts a covered AI audit. Licensed CPAs who follow AICPA standards count as compliant.",
    "b": "From Jan 1, 2029, be registered before doing a covered AI audit. Disclose standards used, follow report and independence rules, and show the registration number in all advertising.",
    "c": "The Government Operations Agency may investigate, remove an auditor from the registry after written notice and a chance to cure or contest, and refer cases to the Attorney General."
-  }
+  },
+  "display_name": "California registry of AI auditors (AB 1405)"
  },
  {
   "id": 21,
@@ -4309,7 +4316,8 @@
    "a": "The Government Operations Agency, which must set up the designation of independent verification organizations (IVOs) that assess AI risk.",
    "b": "By Jan 1, 2028, set designation criteria and suspension procedures, convene working groups, and report to the Legislature. Designated IVOs file yearly reports.",
    "c": "Failing a standard alone creates no liability. No one must use an IVO or undergo a covered audit, and an audit gives no presumption of reasonable care."
-  }
+  },
+  "display_name": "California independent verification organizations for AI (SB 813)"
  },
  {
   "id": 22,
@@ -4455,7 +4463,8 @@
    "a": "Independent verification organizations (IVOs) that get a license from the Attorney General; developers may choose to have models verified, but none must.",
    "b": "Each IVO would propose which specific risks it will verify. No developer would have to seek verification.",
    "c": "A model verified at injury time by a licensed IVO, for a licensed risk and segment, would get a presumption against liability in personal-injury and property-damage suits. Overcoming it needs clear and convincing evidence of the defendant's misconduct or misrepresentation, plus proximate cause of the injuries."
-  }
+  },
+  "display_name": "Ohio licensing of AI risk mitigation organizations"
  },
  {
   "id": 23,
@@ -4538,7 +4547,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "4f02ed777bc49d4b88d93379866cfd27f7868a1c6066ab244686f0b1edcee831"
-  }
+  },
+  "display_name": "Minnesota licensing of independent AI verification organizations"
  },
  {
   "id": 24,
@@ -4674,7 +4684,8 @@
    "a": "The Joint Commission on Technology and Science (JCOTS) in Virginia. It is a study, so no company or person is required to do anything.",
    "b": "JCOTS must evaluate the feasibility and impact of a framework for independent verification organizations that would check AI models against standards for preventing injury and property damage.",
    "c": ""
-  }
+  },
+  "display_name": "Virginia study of independent verification organizations for AI"
  },
  {
   "id": 25,
@@ -4769,7 +4780,8 @@
   "summary_line": "Sets up a Department of Consumer Protection pilot for up to five independent verification organizations and limits how their verifications may be used in court.",
   "key_facts": {
    "enforced_by": "Department of Consumer Protection"
-  }
+  },
+  "display_name": "Connecticut pilot program for independent verification organizations (IVOs)"
  },
  {
   "id": 26,
@@ -8686,7 +8698,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Executive Order 14365: one national AI policy and challenges to state AI laws"
  },
  {
   "id": 53,
@@ -8798,7 +8811,8 @@
     "t": "Official source (checked 12 Nov 2026)",
     "u": "https://www.courtlistener.com/docket/72380208/"
    }
-  ]
+  ],
+  "display_name": "Feb. 27, 2026 presidential directive to stop federal use of Anthropic"
  },
  {
   "id": 54,
@@ -8910,7 +8924,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Executive Order 14409: voluntary pre-release government access to AI models"
  },
  {
   "id": 55,
@@ -9022,7 +9037,8 @@
    "checked_at": "2026-11-11T04:48:56.813Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "e8a9bc1bbf28ce521d7128c27e7685ca5504ca658f5d94c5361aa9978d9d4d20"
-  }
+  },
+  "display_name": "June 12, 2026 export controls on Anthropic's Fable 5 and Mythos 5 models"
  },
  {
   "id": 56,
@@ -9371,7 +9387,8 @@
    "checked_at": "2026-11-11T04:50:24.376Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "f26042c01a8e6f2057abd296409eb36944ee3471507ab21ae585de918fc38dcd"
-  }
+  },
+  "display_name": "Illinois Artificial Intelligence Cabinet (Executive Order 2026-07)"
  },
  {
   "id": 60,
@@ -9449,7 +9466,8 @@
    "checked_at": "2026-11-11T04:50:31.360Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "15e892fc01e9edf1f4683f20cf48365f95974595cc8ee7b77dff0ab5cde3a0bb"
-  }
+  },
+  "display_name": "Oregon AI procurement safety standards for state agencies (EO 26-26)"
  },
  {
   "id": 61,
@@ -9672,7 +9690,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Executive Order 14434: renaming AI \"Super Intelligence\" in federal documents"
  },
  {
   "id": 63,
@@ -9755,7 +9774,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "ce0da29c0f267ca21cd559b7bf4052d4661889ae03d8ec11681d0962270f0e7b"
-  }
+  },
+  "display_name": "\"Super Intelligence Force\": presidential task force led by DNI Jay Clayton"
  },
  {
   "id": 64,
@@ -9951,7 +9971,8 @@
    "a": "Whether the Task Force brings a case against a frontier AI law. It was created Jan 9, 2026 under EO 14365.",
    "b": "The Justice Department did join the Colorado case X.AI v. Weiser, but the sources do not say the Task Force did so.",
    "c": "As of Nov 26, 2026, searches, including every Justice Department press release since Sept 25, found no case clearly brought by the Task Force."
-  }
+  },
+  "display_name": "Justice Department AI Litigation Task Force: cases against state AI laws"
  },
  {
   "id": 66,
@@ -10160,7 +10181,8 @@
    "court": "D. Colo.",
    "plaintiff": "X.AI LLC",
    "defendants": "Weiser"
-  }
+  },
+  "display_name": "X.AI v. Weiser: xAI's challenge to Colorado's AI discrimination law"
  },
  {
   "id": 68,
@@ -10368,7 +10390,8 @@
     "note": "Summary judgment was largely for Anthropic, but the record does not say how this count was treated.",
     "source_url": "https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv01996/465515/1"
    }
-  ]
+  ],
+  "display_name": "Anthropic v. Department of War: the supply-chain-risk designation"
  },
  {
   "id": 69,
@@ -10533,7 +10556,8 @@
    "judge": "Katsas, Rao, Henderson",
    "plaintiff": "Anthropic PBC",
    "defendants": "U.S. Department of War"
-  }
+  },
+  "display_name": "Anthropic v. Department of War (D.C. Circuit): the § 4713 exclusion"
  },
  {
   "id": 70,
@@ -10659,7 +10683,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "4a91078f3258e9d4e034535a02ac8a98f8134ac7afd1ed96dd2eb5b1f497a985"
-  }
+  },
+  "display_name": "Protect Democracy v. ONCD: records on pre-release review of AI models"
  },
  {
   "id": 71,
@@ -10859,7 +10884,8 @@
    "a": "Whether the California DOJ is hiring technical staff and bringing enforcement actions under SB 53.",
    "b": "A job posting sought Investigative Technologists for technical investigations in consumer-protection, privacy and technology-enforcement cases. It shows hiring, but no plan to enforce SB 53 specifically.",
    "c": "As of Nov 26, 2026, none of the Attorney General's press releases since Aug 31 announces SB 53 enforcement. No action was found as of Sept 5, 2026."
-  }
+  },
+  "display_name": "California Department of Justice: staffing to enforce its frontier AI law"
  },
  {
   "id": 73,
@@ -10954,7 +10980,7 @@
   "key_facts": {
    "lead_agencies": "BIS, Commerce"
   },
-  "display_name": "BIS \"Framework for AI Diffusion\"",
+  "display_name": "BIS \"Framework for AI Diffusion\" (rescinded chip export rule)",
   "page_verification": {
    "method": "session",
    "checked_at": "2026-11-25T18:00:00Z",
@@ -11059,7 +11085,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "Commerce (BIS) final rule on licensing AI-chip exports to China and Macau"
  },
  {
   "id": 75,
@@ -11432,7 +11459,8 @@
      }
     ]
    }
-  }
+  },
+  "display_name": "BIS Affiliates Rule: export limits extended to firms owned by listed entities"
  },
  {
   "id": 78,
@@ -11523,7 +11551,7 @@
   "key_facts": {
    "lead_agencies": "BIS"
   },
-  "display_name": "Documentary lineage of the 10²⁶ threshold",
+  "display_name": "Where the 10²⁶ compute threshold comes from (EO 14110 onward)",
   "page_verification": {
    "method": "session",
    "checked_at": "2026-11-12T12:00:00Z",
@@ -11696,7 +11724,7 @@
    }
   ],
   "summary_line": "Would require Commerce licences for exports of advanced AI chips to countries of concern, with a 30-day congressional review, and codify denial for the most capable chips.",
-  "display_name": "AI OVERWATCH Act"
+  "display_name": "AI OVERWATCH Act (congressional review of AI-chip exports)"
  },
  {
   "id": 80,
@@ -11940,7 +11968,8 @@
    "checked_at": "2026-11-12T12:00:00Z",
    "reviewer": "site review 12 Nov 2026",
    "basis_sha256": "5896b353b88862aba49f87f0a259848cabb81da4903d72450f1c181b8c2f55be"
-  }
+  },
+  "display_name": "California ballot initiative to regulate large AI companies (withdrawn)"
  },
  {
   "id": 83,
@@ -12075,7 +12104,7 @@
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "display_name": "C.A.R.T. Act"
+  "display_name": "Connecticut C.A.R.T. Act: online safety law with AI whistleblower protections"
  },
  {
   "id": 84,
@@ -12121,7 +12150,13 @@
     "t": "LegiScan",
     "u": "https://legiscan.com/PA/bill/HB2705/2025"
    }
-  ]
+  ],
+  "display_name": "Pennsylvania H.B. 2705: report on AI in the workforce",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "04eb4579916097f16035b751f837acb47c1a1ac1659ecd7dcd6e15d0c848c98e"
+  }
  },
  {
   "id": 85,
@@ -12161,6 +12196,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-colorado-sb-24-205-sb-26-189",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Colorado SB 24-205 and SB 26-189: rules for AI in consequential decisions",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "753063d014f5377667cad7d58f5a9824dec643c08cce48cb5668e6887ffb067a"
   }
  },
  {
@@ -12201,6 +12242,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-texas-traiga-hb-149",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Texas TRAIGA (HB 149): prohibited uses of AI",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "3a4b00a0cf9c0eb2a359a70808da7881cd600ae66d1c913617ae62c5a0af7954"
   }
  },
  {
@@ -12241,6 +12288,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-washington-sb-5395",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Washington SB 5395: AI auditability in health insurance",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "d099f40d2bf2f64e683abb74f4e647334ff4c454e08689d098b97916e0006d8a"
   }
  },
  {
@@ -12281,6 +12334,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-virginia-hb-2094-2025",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Virginia HB 2094 (vetoed 2025): high-risk automated decision systems",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "3ad4939f2cba120341307856d0c5da4e47dac87a2f6274a5cb1f2df514e9bbd1"
   }
  },
  {
@@ -12327,7 +12386,13 @@
     "t": "Governor's release Sept 10",
     "u": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
    }
-  ]
+  ],
+  "display_name": "California SB 1119 (\"Adam's Law\") and SB 867: chatbot child-safety laws",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "b862e0423b5882c074f8da143848185b146f0cac4a0401423f4feef6ad84e681"
+  }
  },
  {
   "id": 90,
@@ -12373,7 +12438,13 @@
     "t": "Bill text — njleg",
     "u": "https://pub.njleg.gov/Bills/2026/S2000/1802_I1.HTM"
    }
-  ]
+  ],
+  "display_name": "New Jersey S 1802: yearly AI safety-test reports to the state",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "540049d3a8e68deff12702b972d0fa91c7c565c89e379aa0d4a9ccc5a682ba9d"
+  }
  },
  {
   "id": 91,
@@ -12419,7 +12490,13 @@
     "t": "Governor's release, July 14, 2026",
     "u": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul"
    }
-  ]
+  ],
+  "display_name": "New York data-center permit moratorium (S10642 / A11560) and Executive Order 62",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "eccbf58c3c172d32ec24c4e478c0a73ea5d97faea6a223bd70fe3726a89aa41c"
+  }
  },
  {
   "id": 92,
@@ -12459,6 +12536,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-mi-sb-757-760-kids-over-clicks-u",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "Michigan SB 757–760 (\"Kids Over Clicks\"): minors, feeds and chatbots",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "f74b28e5e551a0be66037a092eaa19fe33b155b98141e0d9218bc68b283e766a"
   }
  },
  {
@@ -12499,6 +12582,12 @@
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-china-firewall-act-gottheimer-lalota-u",
    "section_name": "Checked and excluded"
+  },
+  "display_name": "China FIREWALL Act: Chinese AI models barred from federal devices",
+  "page_verification": {
+   "method": "session",
+   "checked_at": "2026-12-14T15:42:03Z",
+   "basis_sha256": "5d7b89b6e3c597eac67d2fb8682cffca6a25ccae72eb1d9f37955dd7ab03cbfb"
   }
  },
  {
@@ -13605,7 +13694,8 @@
    "checked_at": "2026-11-11T04:58:14.725Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "cd2469ee3e9f6dce1478a120af411e185487be8d325e4877432b21d12471cae5"
-  }
+  },
+  "display_name": "Arizona bill on risk assessments for businesses using frontier AI models"
  },
  {
   "type": "bill",
@@ -13797,7 +13887,8 @@
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  }
+  },
+  "display_name": "North Carolina AI Innovation Trust Fund and safety duties for AI developers"
  },
  {
   "id": 102,
@@ -15216,7 +15307,8 @@
    "checked_at": "2026-11-21T12:00:00Z",
    "reviewer": "session 21 Nov 2026 (section G.4 added)",
    "basis_sha256": "1d47886ba306f062fc992ec99d5ec0f7b4f9dd8631339437007a904963d68097"
-  }
+  },
+  "display_name": "June 2026 request that OpenAI limit the GPT-5.6 release to approved partners"
  },
  {
   "id": 109,
@@ -15343,7 +15435,8 @@
    "checked_at": "2026-11-21T12:00:00Z",
    "reviewer": "session 21 Nov 2026 (section G.4 added)",
    "basis_sha256": "03d5c6fb61676499fb42f12bb9deddd363cb696f870b1fd7fe8293789b21c275"
-  }
+  },
+  "display_name": "Sept 2026 request to hold new AI models from UK testers until US review"
  },
  {
   "id": 110,
@@ -21137,6 +21230,7 @@
    "checked_at": "2026-12-04T23:19:46Z",
    "reviewer": "claude-opus-5-5",
    "basis_sha256": "1f8fec506bf83951358ccc10960480d7a888a5c2764e5313bd830ca891eb8be6"
-  }
+  },
+  "display_name": "Frontier AI Safety Act (New Jersey)"
  }
 ]

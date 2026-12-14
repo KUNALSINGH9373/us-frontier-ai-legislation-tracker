@@ -687,7 +687,7 @@ export function methodologyView(C, L, excl) {
   const prose = { maxWidth: '75ch' };
   return h('div', { style: { display: 'flex', flexDirection: 'column', gap: 44 } },
     h('section', { id: 'm-def-s', 'aria-labelledby': 'm-def', style: { scrollMarginTop: 84, ...prose } },
-      H2('m-def', 'Scope and definition'),
+      H2('m-def', 'What the tracker covers'),
       h('p', { style: { margin: '0 0 10px', fontSize: 'calc(14px*var(--fs))', color: 'var(--ink-3)' } }, 'From the introduction of ' + I.title + ':'),
       ...I.paragraphs.map((p, i) => h('div', { key: 'p' + i }, mdP(p))),
       h('div', { key: 'v' }, mdP(I.verification_note, null, { margin: 0, color: 'var(--ink-2)' }))),

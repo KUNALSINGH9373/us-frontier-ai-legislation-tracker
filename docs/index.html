@@ -410,7 +410,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
     <sc-for list="{{results}}" as="x" hint-placeholder-count="6">
       <li style="display:flex;flex-direction:column;gap:4px;padding:calc(14px*var(--ps)) 2px;border-bottom:1px solid var(--line)">
         <a href="{{x.href}}" data-serif style="font-size:calc(18px*var(--fs));line-height:1.3;color:var(--ink);text-decoration:none;text-wrap:pretty;overflow-wrap:anywhere" style-hover="text-decoration:underline"><sc-for list="{{x.titleSegs}}" as="g"><sc-if value="{{g.m}}"><mark>{{g.t}}</mark></sc-if><sc-if value="{{g.n}}"><span>{{g.t}}</span></sc-if></sc-for></a>
-        <p style="margin:0;font-size:calc(15px*var(--fs));color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden"><sc-for list="{{x.leadSegs}}" as="g"><sc-if value="{{g.m}}"><mark>{{g.t}}</mark></sc-if><sc-if value="{{g.n}}"><span>{{g.t}}</span></sc-if></sc-for></p>
+        <p style="margin:0;font-size:calc(15px*var(--fs));color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden"><sc-for list="{{x.leadSegs}}" as="g"><sc-if value="{{g.m}}"><mark>{{g.t}}</mark></sc-if><sc-if value="{{g.n}}"><span>{{g.t}}</span></sc-if></sc-for></p>
         <span style="display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:calc(13.5px*var(--fs));color:var(--ink-3);font-variant-numeric:tabular-nums"><span style="color:var(--ink);font-weight:600"><span aria-hidden="true" style="color:{{x.sc}}">{{x.sg}}</span> {{x.sl}}</span><span aria-hidden="true">·</span><span>{{x.juris}}</span><span aria-hidden="true">·</span><span>{{x.kd}}</span><sc-if value="{{x.upd}}"><span style="color:var(--accent-ink);font-weight:600">Updated {{updLabel}}</span></sc-if></span>
       </li>
     </sc-for>
@@ -690,7 +690,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 
   <sc-if value="{{hasRel}}">
     <section aria-labelledby="b-rel" class="bp-card">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2 id="b-rel" class="bp-h2">Related</h2><a href="{{relHref}}" style="font-weight:700;font-size:calc(14.5px*var(--fs));min-height:calc(44px*var(--hs));display:inline-flex;align-items:center">See all relationships →</a></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2 id="b-rel" class="bp-h2">Related laws, bills and cases</h2><a href="{{relHref}}" style="font-weight:700;font-size:calc(14.5px*var(--fs));min-height:calc(44px*var(--hs));display:inline-flex;align-items:center">See all relationships →</a></div>
       <div style="display:flex;flex-direction:column;gap:16px">
       <sc-for list="{{relGroups}}" as="g">
         <section style="display:flex;flex-direction:column;gap:8px">
@@ -1217,8 +1217,9 @@ class Component extends DCLogic {
   csv(v) { return (v || '').split(',').filter(Boolean); }
   card(x, terms) {
     const L = this.L, t = terms || [];
-    const lead = x.summary || x.lead, snip = t.length ? L.snippet(x.mech, t) : null;
-    return { id: x.id, href: '#/bill/' + x.id, titleSegs: L.hl(x.title, t), short: x.short, sl: L.ST[x.status].l, sg: L.ST[x.status].g, sc: `var(--st-${x.status})`, tl: L.TYPES[x.type], juris: x.juris, kd: x.kdLabel,
+    // the one-sentence plain summary says what the entry does; the first clause of the legal description often does not
+    const lead = x.summary || (x.raw && x.raw.summary_line) || x.lead, snip = t.length ? L.snippet(x.mech, t) : null;
+    return { id: x.id, href: '#/bill/' + x.id, titleSegs: L.hl(this.listTitle(x), t), short: x.short, sl: L.ST[x.status].l, sg: L.ST[x.status].g, sc: `var(--st-${x.status})`, tl: L.TYPES[x.type], juris: x.juris, kd: x.kdLabel,
       leadSegs: L.hl(snip || lead, t), isDraft: !snip && !!x.summary, isMech: !snip && !x.summary, isSnip: !!snip, upd: x.U, open: () => this.go('/bill/' + x.id) };
   }
   filt(p) {
@@ -1551,7 +1552,7 @@ class Component extends DCLogic {
     if (!dts) return { hasDuties: false, dGroups: [], hasDNot: false, dNot: '', dBasis: '', dThirty: null, nums: [], hasNums: false };
     const MARK = { yes: ['var(--accent-soft)', 'var(--accent-ink)'], partial: ['var(--surface-2)', 'var(--ink)'], no: ['var(--surface-2)', 'var(--ink-3)'], not_in_bill: ['var(--surface-2)', 'var(--ink-3)'] };
     const row = (d) => { const v = dts[d.k], m = MARK[v.value] || MARK.not_in_bill; return { g: L.DUTY_VALUE[v.value].g, l: d.l, vl: L.DUTY_VALUE[v.value].l, t: this.pw(v.summary), sec: v.section || '', hasSec: !!v.section, q: this.pw(v.quote || ''), hasQ: !!v.quote, u: v.source_url || '', hasU: !!v.source_url, bg: m[0], fg: m[1] }; };
-    const dGroups = [['Duties', ['duty']], ['Who it covers', ['covers']], ['Teeth and timing', ['enforce', 'when']]].map(([h, kinds]) => ({ h, rows: L.DUTIES.filter(d => kinds.includes(d.kind)).map(row) }));
+    const dGroups = [['Duties', ['duty']], ['Who it covers', ['covers']], ['Penalties and effective date', ['enforce', 'when']]].map(([h, kinds]) => ({ h, rows: L.DUTIES.filter(d => kinds.includes(d.kind)).map(row) }));
     const notIn = L.DUTIES.filter(d => d.kind === 'duty' && dts[d.k].value === 'not_in_bill').map(d => d.l.toLowerCase());
     const has = (d) => dts[d.k] && (dts[d.k].value === 'yes' || dts[d.k].value === 'partial');
     const covers = L.DUTIES.filter(d => d.kind === 'covers' && has(d)).map(d => dts[d.k].summary);
@@ -1604,6 +1605,14 @@ class Component extends DCLogic {
   }
   // The name shown as the page title: entry.display_name when set; else the official short title after the number ("S.B. 53 —
   // Transparency in Frontier AI Act"), the quoted name of a "titled …" bill, or the case name; else the tracker's short name.
+  // The title a list shows: the bill number with the page's own name where the entry has one, so a list never shows a bare number
+  // or a label only the tracker's authors would recognise; otherwise the official title.
+  listTitle(x) {
+    const t = x.title.replace(/\s*⟨[^⟩]*⟩/g, ''), dn = x.raw && x.raw.display_name, i = t.indexOf(' — ');
+    if (!dn) return t;
+    const num = i > 0 ? t.slice(0, i) : '';
+    return /^(?:[A-Z]{1,4}\.?\s?){1,3}\d[\d\s/.&,A-Za-z()-]*$/.test(num) && !dn.includes(num) ? num + ' — ' + dn : dn;
+  }
   billName(x, kind) {
     const t = x.title, i = t.indexOf(' — '), dn = x.raw && x.raw.display_name;
     if (dn) return dn;
@@ -1634,7 +1643,7 @@ class Component extends DCLogic {
         facts: [f('Official title', x.title), f('Type', L.TYPES[x.type]), f('Jurisdiction', x.juris), f('Issued by', issuer), f('Lead agencies', kf.lead_agencies), f('Last checked', checked)] };
     }
     if (kind === 'lit') {
-      const m = /No\. ([^\s,()]+)(?:\s*\(([^)]+)\))?/.exec(t), sides = this.billName(x, kind).split(' v. ');
+      const m = /No\. ([^\s,()]+)(?:\s*\(([^)]+)\))?/.exec(t), sides = this.billName({ ...x, raw: null }, kind).split(' v. ');
       return { line: [m && 'No. ' + m[1], m && m[2], first && 'filed ' + L.fmt(first.d)].filter(Boolean).join(' · '),
         facts: [f('Official title', x.title), f('Case no.', m && m[1]), f('Type', 'Lawsuit'), f('Court', kf.court || (m && m[2])), f('Judge', kf.judge), f('Plaintiff', kf.plaintiff || sides[0]), f('Defendants', kf.defendants || sides[1]), f('Lawyers', kf.lawyers), f('Last checked', checked)] };
     }
@@ -1759,7 +1768,7 @@ class Component extends DCLogic {
       hbEl: this.V.handbookView({ C, ch: p.ch, all: p.all === '1', q: p.q || '', setQ: v => this.setP({ q: v }, true), showAll: v => this.setP({ all: v ? '1' : '' }) }) };
   }
   methodology() {
-    const excl = this.D.E.filter(x => x.section === 'J').map(x => ({ t: x.title, why: x.lead, href: '#/bill/' + x.id }));
+    const excl = this.D.E.filter(x => x.section === 'J').map(x => ({ t: this.listTitle(x), why: x.lead, href: '#/bill/' + x.id }));
     return { isMethodology: true, methEl: this.V.methodologyView(this.D.content, this.L, excl) };
   }
 }
