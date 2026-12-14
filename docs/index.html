@@ -610,15 +610,23 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
     <sc-if value="{{showMechText}}">
       <h2 id="b-mech" class="bp-h2">{{mechH}}</h2>
       <p style="margin:0;font-size:calc(16px*var(--fs));line-height:1.6;text-wrap:pretty;overflow-wrap:anywhere">{{bMech}}</p>
-      <p style="margin:0;font-size:calc(13px*var(--fs));font-weight:650;color:var(--ink-3)">The tracker’s own wording.</p>
+      <p style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">Our summary, not the official text.</p>
+    </sc-if>
+    <sc-if value="{{showMechOpen}}">
+      <sc-if value="{{noMechHeading}}"><h2 id="b-mech" class="bp-h2">{{mechH}}</h2></sc-if>
+      <div data-mech-open>
+        <sc-if value="{{foldMech}}"><p style="margin:0;padding:0 0 calc(6px*var(--ps));font-size:calc(15px*var(--fs));line-height:1.65;color:var(--ink-2);text-wrap:pretty;overflow-wrap:anywhere">{{bMech}}</p></sc-if>
+        <sc-for list="{{legal}}" as="r"><p style="margin:0;padding:0 0 calc(6px*var(--ps));font-size:calc(15px*var(--fs));line-height:1.65;color:var(--ink-2);text-wrap:pretty;overflow-wrap:anywhere"><strong style="color:var(--ink)">{{r.l}}:</strong> {{r.t}}</p></sc-for>
+        <p style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">Our summary, not the official text.</p>
+      </div>
     </sc-if>
     <sc-if value="{{showMechFold}}">
       <sc-if value="{{noMechHeading}}"><h2 id="b-mech" class="bp-h2">{{mechH}}</h2></sc-if>
       <details>
-        <summary style="cursor:pointer;font-weight:700;font-size:calc(15px*var(--fs));color:var(--accent-ink);min-height:calc(44px*var(--hs));display:flex;align-items:center">Show the full description in legal detail</summary>
+        <summary style="cursor:pointer;font-weight:700;font-size:calc(15px*var(--fs));color:var(--accent-ink);min-height:calc(44px*var(--hs));display:flex;align-items:center">More details</summary>
         <sc-if value="{{foldMech}}"><p style="margin:0;padding:0 0 calc(6px*var(--ps));font-size:calc(15px*var(--fs));line-height:1.65;color:var(--ink-2);text-wrap:pretty;overflow-wrap:anywhere">{{bMech}}</p></sc-if>
         <sc-for list="{{legal}}" as="r"><p style="margin:0;padding:0 0 calc(6px*var(--ps));font-size:calc(15px*var(--fs));line-height:1.65;color:var(--ink-2);text-wrap:pretty;overflow-wrap:anywhere"><strong style="color:var(--ink)">{{r.l}}:</strong> {{r.t}}</p></sc-for>
-        <p style="margin:0;font-size:calc(13px*var(--fs));font-weight:650;color:var(--ink-3)">The tracker’s own wording.</p>
+        <p style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">Our summary, not the official text.</p>
       </details>
     </sc-if>
   </section>
@@ -638,7 +646,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 
   <sc-if value="{{hasNews}}">
     <section aria-labelledby="b-news" class="bp-card">
-      <h2 id="b-news" class="bp-h2">In the news this month</h2>
+      <h2 id="b-news" class="bp-h2">News on this entry</h2>
       <ul style="list-style:none;margin:0;padding:0">
         <sc-for list="{{bNews}}" as="n"><li class="bp-row">
           <div style="min-width:0;display:flex;flex-direction:column;gap:3px"><span style="font-size:calc(13px*var(--fs));font-weight:700;color:var(--ink-3)"><span aria-hidden="true" style="color:{{n.kc}}">{{n.kg}}</span> {{n.date}} · {{n.kl}}</span><strong style="font-size:calc(15.5px*var(--fs))">{{n.title}}</strong><span style="font-size:calc(13.5px*var(--fs));color:var(--ink-2)">{{n.check}}</span></div>
@@ -706,7 +714,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
       <sc-if value="{{hasConf}}"><p data-confidence style="margin:0;align-self:flex-start;font-size:calc(12.5px*var(--fs));font-weight:750;padding:4px calc(9px*var(--ps));border-radius:6px;background:var(--surface-2);color:var(--ink-2);overflow-wrap:anywhere" title="{{confNote}}"><span aria-hidden="true" style="color:{{confC}}">● </span>{{confLabel}}</p></sc-if>
       <sc-if value="{{hasMarks}}"><ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px"><sc-for list="{{marks}}" as="m"><li style="font-size:calc(13.5px*var(--fs));color:var(--ink-2);display:flex;gap:8px"><span aria-hidden="true" style="color:var(--accent-ink)">●</span>{{m.t}}</li></sc-for></ul></sc-if>
       <sc-if value="{{hasBChecked}}"><p data-checked style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">{{bCheckedLine}}</p></sc-if>
-      <p data-checked-on style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">{{bCheckedOn}}Not legal advice: re-check the primary source before citing.</p>
+      <p data-made style="margin:0;font-size:calc(13px*var(--fs));color:var(--ink-3)">{{madeLine}} Not legal advice: re-check the primary source before citing.</p>
     </section>
 
     <section aria-labelledby="b-steps" data-where class="bp-card bp-side-card">
@@ -723,7 +731,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
         </sc-for>
       </ol></sc-if>
       <sc-if value="{{hasStatusText}}"><details data-status-text>
-        <summary style="cursor:pointer;font-weight:700;font-size:calc(13.5px*var(--fs));color:var(--accent-ink);min-height:calc(40px*var(--hs));display:flex;align-items:center">Full status as recorded</summary>
+        <summary style="cursor:pointer;font-weight:700;font-size:calc(13.5px*var(--fs));color:var(--accent-ink);min-height:calc(40px*var(--hs));display:flex;align-items:center">Status in full</summary>
         <p style="margin:0 0 4px;font-size:calc(12.5px*var(--fs));font-weight:700;color:var(--ink-3)">{{statusLabel}}</p>
         <p style="margin:0;font-size:calc(14px*var(--fs));line-height:1.6;color:var(--ink);text-wrap:pretty;overflow-wrap:anywhere">{{statusText}}</p>
       </details></sc-if>
@@ -789,7 +797,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
         <sc-if value="{{hasKindF}}"><button onClick="{{clearKinds}}" style="height:calc(40px*var(--hs));padding:0 calc(8px*var(--ps));border:0;background:transparent;color:var(--accent-ink);font-weight:700;font-size:calc(14px*var(--fs));cursor:pointer;text-decoration:underline;text-underline-offset:3px">Show all</button></sc-if>
       </div>
       <p aria-live="polite" style="margin:0 0 8px;font-size:calc(13.5px*var(--fs));font-weight:650;color:var(--ink-3)">{{uCount}}</p>
-      <sc-if value="{{uEmpty}}"><div role="status" style="padding:calc(28px*var(--ps));border-radius:min(20px,var(--r));border:1px dashed var(--line-2);text-align:center;color:var(--ink-2)">No updates of that kind this month.</div></sc-if>
+      <sc-if value="{{uEmpty}}"><div role="status" style="padding:calc(28px*var(--ps));border-radius:min(20px,var(--r));border:1px dashed var(--line-2);text-align:center;color:var(--ink-2)">No updates match these filters.</div></sc-if>
       <sc-for list="{{uGroups}}" as="g" hint-placeholder-count="3">
         <section style="display:flex;flex-direction:column">
           <h2 style="position:sticky;top:64px;z-index:2;margin:0;padding:calc(12px*var(--ps)) 0 6px;background:var(--bg);font-size:calc(14px*var(--fs));font-weight:800;letter-spacing:.04em;color:var(--ink-2);font-variant-numeric:tabular-nums">{{g.date}}</h2>
@@ -1048,9 +1056,21 @@ class Component extends DCLogic {
     const lc = st.last_change ? this.L.fmt(new Date(st.last_change + 'T12:00:00')) : null;
     return { hasChecked: true, checkedLine: `Checked for updates ${rel}${lc ? ` · Last change ${lc}` : ''}` };
   }
-  billChecked(key) {
-    const t = this.status && this.status.checked && this.status.checked[key], rel = t && this.ago(t);
-    return rel ? { hasBChecked: true, bCheckedLine: `Official record last checked ${rel}.` } : { hasBChecked: false, bCheckedLine: '' };
+  // How the entry was written, said plainly once per page. An entry the update run wrote or updated, or whose page text an AI reviewer
+  // checked (entry.origin, page_verification), says so; the rest are the project's own research notes.
+  madeLine(x) {
+    const r = x.raw || {}, pv = r.page_verification || {}, ai = (r.origin && r.origin !== 'authored') || pv.method === 'agent' || pv.method === 'session';
+    return ai ? 'The summaries on this page are written with AI and checked against the official record.' : 'The summaries on this page are the project’s own notes on the official record.';
+  }
+  // One "last checked" statement per entry, used everywhere on its page: the later of the update run's last read of the official record
+  // (status.json) and the entry's own check date. Two differently worded dates side by side read as a contradiction (review, Dec 2026).
+  billChecked(x) {
+    const t = this.status && this.status.checked && this.status.checked[x.v2key];
+    const polled = t ? new Date(t) : null, own = x.lastChecked ? new Date(x.lastChecked + 'T12:00:00') : null;
+    const last = polled && !isNaN(polled) && (!own || polled > own) ? polled : own;
+    if (!last) return { hasBChecked: false, bCheckedLine: '', bCheckedDate: '' };
+    const rel = last === polled ? this.ago(t) : null;
+    return { hasBChecked: true, bCheckedLine: `Official record last checked ${rel || 'on ' + this.L.fmt(last)}.`, bCheckedDate: this.L.fmt(last) };
   }
   // Local fixture hook: ?news=scripts/fixtures/<name>.json (web/scripts is never published, so on the live site
   // this path does not exist and the fetch fails loudly rather than silently showing test data).
@@ -1356,7 +1376,7 @@ class Component extends DCLogic {
   today() { const m = /[?&]today=(\d{4}-\d{2}-\d{2})\b/.exec(location.search); return m ? new Date(m[1] + 'T12:00:00') : new Date(); }
   autoCheck(n) {
     const v = n.verification || {};
-    return v.method === 'official-record' ? 'Read from the official record' + (v.checked_at ? ' on ' + this.L.fmt(new Date(String(v.checked_at).slice(0, 10) + 'T12:00:00')) : '') + ' and checked by code.' : '';
+    return v.method === 'official-record' ? 'Read from the official record' + (v.checked_at ? ' on ' + this.L.fmt(new Date(String(v.checked_at).slice(0, 10) + 'T12:00:00')) : '') + ' and checked automatically.' : '';
   }
   // Extra fields of an automated event card (pipeline/news/CONTRACT.md). A hand-written item gets auto: false and
   // renders exactly as before.
@@ -1503,12 +1523,18 @@ class Component extends DCLogic {
   // A new-bills entry (entry.plain, written by the pipeline's simple build): each line of what it does, who it covers, penalties and
   // when it takes effect, with the bill's exact words one click away (the same "Exact words" disclosure as the duty rows). Entries
   // without `plain` (every hand-written entry) are shown exactly as before. A facts-only entry shows a "description pending" note.
+  // Powers of ten as the official text prints them: "10^26" reads as "10²⁶". A quote read from a PDF loses the superscript ("greater than
+  // 1,026 integer or floating-point operations"), which reads as one thousand and twenty-six; the bill prints 10²⁶, so the quote shows that.
+  pw(t) {
+    const SUP = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' }, up = (e) => e.split('').map(c => SUP[c]).join('');
+    return String(t == null ? '' : t).replace(/\b10\^(\d{1,3})\b/g, (_, e) => '10' + up(e)).replace(/\b1,?0(2\d)(?=\s+(?:integer|floating|computational|operations)\b)/g, (_, e) => '10' + up(e));
+  }
   plainView(x) {
     const p = x.raw && x.raw.plain;
     if (!p) return { hasPlain: false, plainGroups: [], isFactsOnly: false };
     if (p.facts_only) return { hasPlain: false, plainGroups: [], isFactsOnly: true };
     const u = (x.srcLinks[0] || {}).u || '';
-    const it = (list) => (p.items[list] || []).map(i => ({ t: i.text, sec: i.sec || '', hasSec: !!i.sec, q: i.quote, lead: i.lead_in || '', hasLead: !!i.lead_in, u, hasU: !!u }));
+    const it = (list) => (p.items[list] || []).map(i => ({ t: this.pw(i.text), sec: i.sec || '', hasSec: !!i.sec, q: this.pw(i.quote), lead: this.pw(i.lead_in || ''), hasLead: !!i.lead_in, u, hasU: !!u }));
     const groups = [
       { h: 'What it does', items: [...it('duties'), ...it('other_provisions')] },
       { h: 'Who it covers', items: [...it('coverage'), ...it('definitions'), ...it('exclusions').map(i => ({ ...i, t: 'Excludes: ' + i.t }))] },
@@ -1524,7 +1550,7 @@ class Component extends DCLogic {
     const L = this.L, dts = x.raw && x.raw.duties;
     if (!dts) return { hasDuties: false, dGroups: [], hasDNot: false, dNot: '', dBasis: '', dThirty: null, nums: [], hasNums: false };
     const MARK = { yes: ['var(--accent-soft)', 'var(--accent-ink)'], partial: ['var(--surface-2)', 'var(--ink)'], no: ['var(--surface-2)', 'var(--ink-3)'], not_in_bill: ['var(--surface-2)', 'var(--ink-3)'] };
-    const row = (d) => { const v = dts[d.k], m = MARK[v.value] || MARK.not_in_bill; return { g: L.DUTY_VALUE[v.value].g, l: d.l, vl: L.DUTY_VALUE[v.value].l, t: v.summary, sec: v.section || '', hasSec: !!v.section, q: v.quote || '', hasQ: !!v.quote, u: v.source_url || '', hasU: !!v.source_url, bg: m[0], fg: m[1] }; };
+    const row = (d) => { const v = dts[d.k], m = MARK[v.value] || MARK.not_in_bill; return { g: L.DUTY_VALUE[v.value].g, l: d.l, vl: L.DUTY_VALUE[v.value].l, t: this.pw(v.summary), sec: v.section || '', hasSec: !!v.section, q: this.pw(v.quote || ''), hasQ: !!v.quote, u: v.source_url || '', hasU: !!v.source_url, bg: m[0], fg: m[1] }; };
     const dGroups = [['Duties', ['duty']], ['Who it covers', ['covers']], ['Teeth and timing', ['enforce', 'when']]].map(([h, kinds]) => ({ h, rows: L.DUTIES.filter(d => kinds.includes(d.kind)).map(row) }));
     const notIn = L.DUTIES.filter(d => d.kind === 'duty' && dts[d.k].value === 'not_in_bill').map(d => d.l.toLowerCase());
     const has = (d) => dts[d.k] && (dts[d.k].value === 'yes' || dts[d.k].value === 'partial');
@@ -1538,7 +1564,7 @@ class Component extends DCLogic {
     const nums = L.DUTIES.filter(d => d.k !== 'effective_date' && has(d)).map(d => { const m = NUM.exec(dts[d.k].summary || ''); return m ? { v: m[0].replace(/10\^(\d+)/, (_, e) => '10' + e.split('').map(c => SUP[c]).join('')).replace(/\$\s/, '$'), l: d.l } : null; }).filter(Boolean).slice(0, 6);
     const b = x.raw.duties_basis;
     return { hasDuties: true, dGroups, hasDNot: notIn.length > 0, dNot: notIn.join(', '), dThirty, nums, hasNums: nums.length >= 2,
-      dBasis: b ? 'Read from the official bill text on ' + L.fmt(new Date(b.checked_at)) + '. Every quote above is checked against that text by code; the plain-English lines are not legal advice.' : '' };
+      dBasis: b ? 'Read from the official bill text on ' + L.fmt(new Date(b.checked_at)) + '. Every quote above is matched word for word against that text; the plain-English lines are not legal advice.' : '' };
   }
   // An executive action's checklist (entry.exec_checklist) and a lawsuit's claims (entry.claims), in the same row shape as the duties.
   checkRows(x, kind) {
@@ -1547,7 +1573,7 @@ class Component extends DCLogic {
     const mk = (v) => MARK[v] || ['var(--surface-2)', 'var(--ink-3)'];
     if (kind === 'exec' && raw.exec_checklist) {
       const c = raw.exec_checklist;
-      const row = (d) => { const v = c[d.k], m = mk(v.value); return { g: L.DUTY_VALUE[v.value].g, l: d.l, vl: L.DUTY_VALUE[v.value].l, t: v.summary, sec: v.section || '', hasSec: !!v.section, q: v.quote || '', hasQ: !!v.quote, u: v.source_url || '', hasU: !!v.source_url, bg: m[0], fg: m[1] }; };
+      const row = (d) => { const v = c[d.k], m = mk(v.value); return { g: L.DUTY_VALUE[v.value].g, l: d.l, vl: L.DUTY_VALUE[v.value].l, t: this.pw(v.summary), sec: v.section || '', hasSec: !!v.section, q: this.pw(v.quote || ''), hasQ: !!v.quote, u: v.source_url || '', hasU: !!v.source_url, bg: m[0], fg: m[1] }; };
       const groups = [['Effect on companies', 'companies'], ['What government must do', 'government'], ['Reach', 'reach']].map(([h, kd]) => ({ h, rows: L.EXEC_QUESTIONS.filter(d => d.kind === kd).map(row) }));
       return { hasCheck: true, checkGroups: groups, reqH: 'What it orders', reqCap: 'the same questions on every executive action · open a row for the exact words' };
     }
@@ -1600,7 +1626,7 @@ class Component extends DCLogic {
     const kf = (x.raw && x.raw.key_facts) || {};
     const NS = 'Not stated in our record';
     const f = (l, v, none) => ({ l, v: v || none || NS, fg: v ? 'var(--ink)' : 'var(--ink-3)', fs: v ? 'normal' : 'italic' });
-    const checked = x.lastChecked ? L.fmt(new Date(x.lastChecked + 'T12:00:00')) : '';
+    const checked = this.billChecked(x).bCheckedDate;
     if (kind === 'exec') {
       const issuer = kf.issued_by || (!x.st && /^(?:EO|Executive Order)\b/.test(t) ? 'The President' : x.st && /\bEO\b|Executive Order/.test(t) ? 'Governor of ' + x.juris : '');
       const order = num || x.short;
@@ -1637,22 +1663,22 @@ class Component extends DCLogic {
     let next = true;
     const notLaw = ['pending', 'stalled', 'failed'].includes(x.status) && ['bill', 'draft', 'precursor', 'auditor', 'export'].includes(x.type);
     const steps = x.dated.filter(sg => !(x.status === 'failed' && this.sched(sg.d))).map(sg => { const fut = this.sched(sg.d), isNext = fut && next && !notLaw; if (fut) next = false; return { date: L.fmt(sg.d), t: this.withoutOwnDate(sg.t, sg.d), fut, tag: isNext ? 'Next' : fut ? (notLaw ? 'If enacted' : 'Scheduled') : '', dot: fut ? 'var(--surface)' : `var(--st-${x.status})`, bd: `2px solid var(--st-${x.status})` }; });
-    const rel = k ? D.edges.filter(e => e.from === k || e.to === k).map(e => { const o = e.from === k ? e.to : e.from, oid = D.keyToId[o]; return { t: e.type, name: R.actors[o] || R.short[o] || o, label: e.label, href: oid ? '#/bill/' + oid : '', isEntry: !!oid, isActor: !oid }; }) : [];
+    const rel = k ? D.edges.filter(e => e.from === k || e.to === k).map(e => { const o = e.from === k ? e.to : e.from, oid = D.keyToId[o]; return { t: e.type, name: R.actors[o] || R.short[o] || o, label: this.pw(e.label), href: oid ? '#/bill/' + oid : '', isEntry: !!oid, isActor: !oid }; }) : [];
     const relGroups = Object.keys(R.types).map(t => { const items = rel.filter(r => r.t === t).filter((r, j, a) => a.findIndex(o => o.name === r.name && o.label === r.label) === j); return { name: R.types[t].name, c: this.V.TYPE_COLOR[t] || 'var(--line-2)', n: String(items.length), items }; }).filter(g => g.items.length);
     const stx = x.statusText || { text: '', asOf: null };
-    // the entry's own last check against the official record (entry.last_checked), shown instead of the site-wide verification date
-    const checkedOn = x.lastChecked ? L.fmt(new Date(x.lastChecked + 'T12:00:00')) : '';
+    // when the status sentence was last written (entry.last_changed): the label of "Status in full"
+    const changedOn = x.raw && x.raw.last_changed ? L.fmt(new Date(x.raw.last_changed + 'T12:00:00')) : '';
     // news and official actions: the first link sits on the right of the row; any others stay under it
     const go = (f, label) => ({ ...f, hasGo: f.links.length > 0, goU: f.links.length ? f.links[0].u : '', goT: f.links.length ? f.links[0].t : '', goL: label, moreLinks: f.links.slice(1), hasMoreLinks: f.links.length > 1 });
     const news = D.N.filter(n => n.entryId === id && !L.isAuto(n)).map(n => go(this.feedItem(n), 'Source'));
     // Per-entry timeline: this entry's automated events (with their attached statements), oldest first.
     const tl = D.N.filter(n => n.entryId === id && L.isAuto(n)).sort((a, b) => a.d - b.d || a.i - b.i).map(n => go(this.feedItem(n), kind === 'lit' ? 'Court record' : 'Official record'));
     const following = this.state.follow.includes(id);
-    const marks = [x.U && 'Added or updated after the site’s first full check on ' + L.fmt(L.VERIFIED), x.R && 'Found through a targeted search for frontier AI bills', x.NCSL && 'Found through the NCSL legislation database'].filter(Boolean).map(t => ({ t }));
+    const marks = [x.R && 'Found through a targeted search for frontier AI bills', x.NCSL && 'Found through the NCSL legislation database'].filter(Boolean).map(t => ({ t }));
     const dv = this.dutyView(x), pv = this.plainView(x), facts = this.billFacts(x, kind), name = this.billName(x, kind);
     // In 30 seconds: only entry.thirty_seconds, written and passed by the reviewer (a stand-in built from the checklist misled: 12 Nov 2026)
     const ts = x.raw && x.raw.thirty_seconds, H = { bill: ['Who', 'Must do', 'Or else'], exec: ['Who it directs', 'What it orders', 'Binding on companies?'], request: ['Who asked', 'What was asked', 'What the company did'], lit: ['Who v. who', 'About', 'Where it is'], watch: ['What we watch', 'Why', 'Latest'] }[kind];
-    const box = (h, t) => ({ h, t: t || 'Not stated in the text', fg: t ? 'var(--ink)' : 'var(--ink-3)', fs: t ? 'normal' : 'italic' });
+    const box = (h, t) => ({ h, t: t ? this.pw(t) : 'Not stated in the text', fg: t ? 'var(--ink)' : 'var(--ink-3)', fs: t ? 'normal' : 'italic' });
     const thirty = ts ? H.map((h, j) => box(h, ts[['a', 'b', 'c'][j]])) : [];
     const line = (x.raw && x.raw.summary_line) || x.summary || '';
     const CONF = { HIGH: ['High confidence', 'var(--st-enacted)'], 'MED-HIGH': ['Medium-high confidence', 'var(--st-pending)'], MED: ['Medium confidence', 'var(--st-pending)'], MEDIUM: ['Medium confidence', 'var(--st-pending)'], LOW: ['Low confidence', 'var(--st-failed)'] };
@@ -1660,17 +1686,17 @@ class Component extends DCLogic {
     const basis = x.raw && x.raw.confidence && x.raw.confidence.basis ? ' · ' + x.raw.confidence.basis.replace(/_/g, ' ') : '';
     const hasMechHead = pv.hasPlain || pv.isFactsOnly;
     return {
-      isBill: true, bId: id, ...this.billChecked(x.v2key), bTitle: x.title, bShort: x.short, bName: name, bCheckedOn: checkedOn ? `Checked against the official record on ${checkedOn}. ` : '',
-      bNumLine: facts.line, hasBNumLine: !!facts.line, bLine: line, hasBLine: !!line, hasSummaryDraft: !!x.summary && !(x.raw && x.raw.summary_line),
+      isBill: true, bId: id, ...this.billChecked(x), bTitle: x.title, bShort: x.short, bName: name,
+      bNumLine: facts.line.replace(/^[a-z]/, c => c.toUpperCase()), hasBNumLine: !!facts.line, bLine: this.pw(line), hasBLine: !!line, hasSummaryDraft: !!x.summary && !(x.raw && x.raw.summary_line),
       bSec: x.sec, bSecHref: '#/explore?type=' + x.type, bJuris: x.juris, bType: L.TYPES[x.type],
       bSl: L.ST[x.status].l, bSg: L.ST[x.status].g, bSc: `var(--st-${x.status})`,
       nowLine: L.ST[x.status].l + (x.kd ? '. Latest: ' + x.kdLabel : ''),
       thirty, hasThirty: thirty.length > 0,
-      bMech: x.mech, srcLinks: x.srcLinks, hasSrcLinks: x.srcLinks.length > 0, noSrcLinks: !x.srcLinks.length && !x.moreLinks.length, moreLinks: x.moreLinks, hasMoreLinks: x.moreLinks.length > 0, nMoreLinks: x.moreLinks.length, bSource: x.source, bLink: x.link,
+      bMech: this.pw(x.mech), srcLinks: x.srcLinks, hasSrcLinks: x.srcLinks.length > 0, noSrcLinks: !x.srcLinks.length && !x.moreLinks.length, moreLinks: x.moreLinks, hasMoreLinks: x.moreLinks.length > 0, nMoreLinks: x.moreLinks.length, bSource: x.source, bLink: x.link,
       hasConf: !!conf, confLabel: conf ? conf[0] + basis : '', confC: conf ? conf[1] : '', confNote: x.confNote,
       facts: facts.facts,
       steps, hasSteps: steps.length > 0, noSteps: !steps.length && !stx.text,
-      statusText: stx.text, hasStatusText: !!stx.text, statusLabel: stx.asOf ? 'Recorded as of ' + stx.asOf : checkedOn ? 'Checked against the official record on ' + checkedOn : '',
+      statusText: stx.text, hasStatusText: !!stx.text, statusLabel: stx.asOf ? 'Recorded as of ' + stx.asOf : changedOn ? 'Written on ' + changedOn : '',
       relGroups, hasRel: rel.length > 0, relHref: k ? '#/insights?view=relations&c=' + k : '', bNews: news, hasNews: news.length > 0, bPress: ((x.raw && x.raw.press) || []).map((p) => ({ headline: p.headline, outlet: p.outlet, date: L.fmt(new Date(p.date + 'T12:00:00')), url: p.url })), hasPress: !!(x.raw && x.raw.press && x.raw.press.length), bTl: tl, hasTl: tl.length > 0, tlH: kind === 'lit' ? 'Docket' : 'Official actions and statements',
       ...dv, ...pv, ...this.billCompare(x, rel),
       ...(this.checkRows(x, kind) || { hasCheck: dv.hasDuties, checkGroups: dv.dGroups, reqH: 'What it requires', reqCap: 'the same 13 questions on every bill · open a row for the exact words' }),
@@ -1678,11 +1704,13 @@ class Component extends DCLogic {
       showMechText: !dv.hasDuties && !line && !pv.hasPlain && !pv.isFactsOnly && !!x.mech,
       // the tracker's own longer wording (description, thresholds, penalties, dates) stays on the page, folded
       ...(() => { const foldMech = (dv.hasDuties || !!line || hasMechHead) && !!x.mech, shown = !dv.hasDuties && !line && !pv.hasPlain && !pv.isFactsOnly && !!x.mech;
-        const legal = [['Who it covers', x.thresholds], ['Penalties and enforcement', x.penalties], ['Signed', x.signed], ['Effective', x.effective]].filter(r => r[1]).map(([l, t]) => ({ l, t }));
-        return { foldMech, legal, showMechFold: foldMech || legal.length > 0, noMechHeading: !hasMechHead && !shown }; })(),
+        const legal = [['Who it covers', x.thresholds], ['Penalties and enforcement', x.penalties], ['Signed', x.signed], ['Effective', x.effective]].filter(r => r[1]).map(([l, t]) => ({ l, t: this.pw(t) }));
+        // a couple of paragraphs are simply shown; only a long description is folded (review, Dec 2026)
+        const has = foldMech || legal.length > 0, long = (foldMech ? x.mech.length : 0) + legal.reduce((n, r) => n + r.t.length, 0) > 900;
+        return { foldMech, legal, showMechFold: has && long, showMechOpen: has && !long, noMechHeading: !hasMechHead && !shown }; })(),
       mechH: dv.hasDuties ? 'What else it does' : 'What it does',
-      hasAutoBadge: !!x.raw && x.raw.origin !== 'authored', autoTitle: 'The latest official actions on this entry were added automatically from the official record and checked by code.',
-      marks, hasMarks: marks.length > 0,
+      hasAutoBadge: !!x.raw && x.raw.origin !== 'authored', autoTitle: 'The latest official actions on this entry were added automatically from the official record.',
+      marks, hasMarks: marks.length > 0, madeLine: this.madeLine(x),
       following, followLabel: following ? '✓ Following' : '+ Follow', followBg: following ? 'var(--ink)' : 'var(--surface)', followFg: following ? 'var(--bg)' : 'var(--ink)',
       toggleFollowB: () => this.toggleFollow(id),
       share: () => { const u = location.href; const done = () => this.toastMsg('Link copied'); if (navigator.share && this.state.vw < 760) navigator.share({ title: x.short + ' · US Frontier Law', url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(done, () => this.toastMsg('Copy the address bar to share')); else this.toastMsg('Copy the address bar to share'); },
