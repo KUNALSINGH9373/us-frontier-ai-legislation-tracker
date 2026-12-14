@@ -46,7 +46,10 @@ const CODE_ONLY = new Set(['cosponsors_change']);
 // factory (llm/make.mjs) is how production runs get their AI clients (provider from config/models.json, spend saved, monthly cap);
 // config + apiKey + fetchImpl is the older direct Gemini path the tests use.
 // maxItems caps how many items one run sends to the AI (material changes first, then new-bill candidates); the rest wait for the next run.
-export async function runAgents({ runDir, entries, config, apiKey, fetchImpl, factory, today, now = new Date(), only, maxItems, memoFile = null, newEntriesOn = true, log = () => {} }) {
+// deadline (ms since the epoch, optional): no new item is started after it, so a run with a backlog ends in time and saves what it has
+// done. One item can take 20 minutes, so the deadline must leave that much before the job's own limit. The items not started are
+// "not_processed" and listed in summary.unread: update.mjs makes the grabber fetch them again on the next run.
+export async function runAgents({ runDir, entries, config, apiKey, fetchImpl, factory, today, now = new Date(), only, maxItems, memoFile = null, newEntriesOn = true, deadline = null, clock = () => Date.now(), log = () => {} }) {
   const memo = memoFile && fs.existsSync(memoFile) ? (() => { try { return JSON.parse(fs.readFileSync(memoFile, 'utf8')); } catch { return { items: {} }; } })() : { items: {} };
   const changeset = JSON.parse(fs.readFileSync(path.join(runDir, 'changeset.json'), 'utf8'));
   const diffs = JSON.parse(fs.readFileSync(path.join(runDir, 'diff.json'), 'utf8')).items;
@@ -82,9 +85,17 @@ export async function runAgents({ runDir, entries, config, apiKey, fetchImpl, fa
   const todo = maxItems ? all.slice(0, maxItems) : all;
   fs.mkdirSync(path.join(runDir, 'results'), { recursive: true });
 
-  const summary = { run_id: changeset.run_id, started_at: now.toISOString(), outcomes: {}, items: [], eligible_items: all.length, deferred_items: all.length - todo.length, stopped_by_budget: false, stopped_by_service_errors: false, proposals: [], not_reread: 0 };
+  const summary = { run_id: changeset.run_id, started_at: now.toISOString(), outcomes: {}, items: [], eligible_items: all.length, deferred_items: all.length - todo.length, stopped_by_budget: false, stopped_by_service_errors: false, stopped_by_time: false, unread: [], proposals: [], not_reread: 0 };
   let consecutiveServiceErrors = 0;
   for (const d of todo) {
+    if (deadline && clock() >= deadline) {
+      const rest = todo.slice(todo.indexOf(d));
+      summary.stopped_by_time = true; summary.unread = rest.map((x) => x.item_id);
+      rest.forEach((x) => summary.items.push({ item_id: x.item_id, outcome: 'not_processed', reason: "not read: the run's time budget for the AI step was used up; it is fetched again on the next run" }));
+      summary.outcomes.not_processed = (summary.outcomes.not_processed || 0) + rest.length;
+      log(`stopped: time budget reached, ${rest.length} item(s) left for the next run`);
+      break;
+    }
     const item = itemById.get(d.item_id);
     const raw = JSON.parse(fs.readFileSync(path.join(runDir, item.raw_path), 'utf8'));
     const memoWhy = d.verdict === 'new_entry_candidate' ? memoSkip(memo, item, raw, { newEntriesOn }) : null;

@@ -55,7 +55,9 @@ jobs:
     needs: decide
     if: needs.decide.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # The AI step stops starting new items 60 minutes into the run (config/publish.json ai_step.time_budget_minutes) and the run then
+    # saves what it has. This limit is only the backstop: a run it cancels saves nothing.
+    timeout-minutes: 120
     env:
       TZ: UTC
       NODE_OPTIONS: --max-old-space-size=4096
