@@ -1243,6 +1243,37 @@
    ],
    "added_by": "pipeline",
    "run_id": "run-20261214-1652-6a0d"
+  },
+  "ca-ab-1": {
+   "bills": [
+    {
+     "bill_id": 2166672,
+     "number": "AB1",
+     "state": "CA",
+     "session_id": 2290,
+     "session_name": "2027-2028 Regular Session",
+     "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1",
+     "legiscan_url": "https://legiscan.com/CA/bill/AB1/2027",
+     "year_end": 2028,
+     "session_open": true
+    }
+   ],
+   "status": "confirmed",
+   "entry_id": 121,
+   "short_name": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+   "checks": [
+    {
+     "number": "AB1",
+     "found": true,
+     "bill_id": 2166672,
+     "session": "2027-2028 Regular Session",
+     "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1",
+     "result": "match",
+     "note": "added by the pipeline from the LegiScan record the entry was drafted from (legiscan:2166672)"
+    }
+   ],
+   "added_by": "pipeline",
+   "run_id": "run-20261214-2008-6a6c"
   }
  }
 }

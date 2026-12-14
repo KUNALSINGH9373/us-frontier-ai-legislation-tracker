@@ -764,6 +764,12 @@
    "column": 2,
    "kind": "entry",
    "entry_key": "safe-ai-act-outline"
+  },
+  "AISSUREA": {
+   "name": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+   "column": 4,
+   "kind": "entry",
+   "entry_key": "ca-ab-1"
   }
  },
  "edges": [
@@ -2347,6 +2353,17 @@
    "src": "SAFEAIA",
    "col": "Sponsor(s)",
    "origin": "authored"
+  },
+  {
+   "from": "act-bauerkahan",
+   "to": "AISSUREA",
+   "type": "actor",
+   "label": "Sponsor",
+   "quote": "Rebecca Bauer-Kahan",
+   "source_url": "https://legiscan.com/CA/bill/AB1/2027",
+   "src": "AISSUREA",
+   "col": "record",
+   "origin": "automated"
   }
  ]
 }
