@@ -4982,11 +4982,11 @@
   "status": "pending",
   "title": "H.R. 9925 — FRONTIER Act (Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act)",
   "short_name": "H.R. 9925 FRONTIER Act",
-  "sponsor_text": "Rep. Jay Obernolte (R-CA), sponsor; original cosponsors Lori Trahan (D-MA), Franklin (R-FL), Peters (D-CA), Houchin (R-IN), Subramanyam (D-VA); 11 cosponsors in all (Congress.gov)",
+  "sponsor_text": "Rep. Jay Obernolte (R-CA), sponsor; original cosponsors Lori Trahan (D-MA), Franklin (R-FL), Peters (D-CA), Houchin (R-IN), Subramanyam (D-VA); 12 cosponsors in all (Congress.gov)",
   "mechanism": "Would create an Under Secretary of Commerce for AI Security with power to write rules. Large developers would have to publish a frontier AI framework, get an annual third-party compliance audit, publish transparency reports, and file a registration and disclosure statement naming beneficial owners. Very large developers would also have to retain a licensed independent verification organization (IVO) for ongoing assessment, with reports at least every 6 months. Incidents would have to be reported to the Under Secretary within 72 hours, and to law enforcement within 24 hours if death or injury is imminent. Developers would also file quarterly summaries of internal-use risks. Under Section 8, the Commerce Secretary could suspend or restrict development, deployment or internal use of a model found to pose an imminent catastrophic risk (provisional orders last 45 days; final orders 90 days, renewable). Orders would also cover fine-tuned or distilled copies. Only the federal district court in Washington, D.C. could review them, and this would be the only way any federal official, including the President, could restrict a model on those grounds. IVOs could not be sued except for willful misconduct causing death or serious injury. Civil penalties would be up to $1,000,000 per violation, and up to $10,000,000 per violation for breaching an emergency order; a willful breach of an emergency order would be a crime punishable by up to 10 years in prison. State attorneys general could opt in to receive reports and enforce. The Under Secretary could raise the thresholds but never lower them. False statements made in good faith would be excused, and transparency reports could be deferred for confidential deployments. The bill has no whistleblower title, although the June 2026 Great American AI Act discussion draft had one. Section 9 would bar states from adopting or enforcing laws that impose \"new substantive obligations\" on developers about catastrophic-risk transparency, third-party auditing or verification, or incident reporting, with exceptions for general laws, rules on deployers and uses, protections for minors, and state purchasing. There is no end date (the June draft had a 3-year limit). The sponsor's section-by-section says the preemption clause \"is aimed at\" California SB 53, New York's RAISE Act and Illinois SB 315. Registration violations carry a $10,000 civil penalty for each day of noncompliance.",
   "thresholds": "A frontier model is one trained with more than 10^26 operations, counting fine-tuning and reinforcement learning. Large developer: over $50M revenue and at least $1B in AI development spending over 36 months. Very large developer: over $5B revenue and at least $10B in spending. Catastrophic risk: death of, or serious injury to, more than 50 people, or more than $1B in property damage (not counting loss of share value).",
   "penalties": null,
-  "status_text": "Introduced July 23, 2026; referred to the House Energy and Commerce Committee and the House Science, Space, and Technology Committee. Cosponsors were added Sept 16, 2026 (Wilson R-SC, Vasquez D-NM), Sept 21, 2026 (Malliotakis R-NY, Correa D-CA) and Oct 1, 2026 (Gallagher R-CA, Quigley D-IL), for 11 cosponsors in all. As of Oct 27, 2026, no committee action had been recorded. Reuters linked a remark by President Trump on Aug 7, 2026 (a Punchbowl interview) that companies could be put \"out of business\" to this bill's audit requirement. On Nov 19, 2026 Rep. Trahan released a section-by-section summary of an updated FRONTIER Act; she said full bill text \"will follow in the coming weeks.\"",
+  "status_text": "Introduced July 23, 2026; referred to the House Energy and Commerce Committee and the House Science, Space, and Technology Committee. Cosponsors were added Sept 16, 2026 (Wilson R-SC, Vasquez D-NM), Sept 21, 2026 (Malliotakis R-NY, Correa D-CA) and Oct 1, 2026 (Gallagher R-CA, Quigley D-IL), for 11 cosponsors in all. As of Oct 27, 2026, no committee action had been recorded. Reuters linked a remark by President Trump on Aug 7, 2026 (a Punchbowl interview) that companies could be put \"out of business\" to this bill's audit requirement. On Nov 19, 2026 Rep. Trahan released a section-by-section summary of an updated FRONTIER Act; she said full bill text \"will follow in the coming weeks.\"; 12 cosponsors in all as of Dec 15, 2026 (Congress.gov)",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -5067,12 +5067,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-21T00:05:56Z",
-   "run_id": "update-20261121-0005",
-   "rounds": 1
+   "checked_at": "2026-12-15T00:00:00Z",
+   "run_id": "run-20261215-1206-3dc8",
+   "rounds": 0
   },
-  "last_checked": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_checked": "2026-12-15",
+  "last_changed": "2026-12-15",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-r-9925-frontier-act-frontier-risk-oversight-national-transparency-in",
    "section_name": "Federal frontier-AI bills introduced (none enacted)"
@@ -5205,6 +5205,11 @@
     "field": "status_text",
     "quote": "released a section-by-section summary of her updated Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting (FRONTIER) Act. Full bill text will follow in the coming weeks.",
     "source_url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871"
+   },
+   {
+    "field": "record_facts.cosponsors",
+    "quote": "\"count\": 12",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9925"
    }
   ],
   "summary_line": "Would require frontier AI developers to publish safety frameworks, report incidents and undergo audits, and let Commerce restrict models posing imminent catastrophic risk.",
@@ -5212,6 +5217,13 @@
    "a": "Developers of frontier models trained with more than 10^26 operations. Audits and frameworks apply to large developers; very large developers also need an independent verifier.",
    "b": "Publish a safety framework and transparency reports, register, get audited, and report incidents to the Under Secretary of Commerce within 72 hours.",
    "c": "Civil penalties up to $1,000,000 per violation, and up to $10,000,000 for breaching an emergency order. A willful breach could mean up to 10 years in prison."
+  },
+  "record_facts": {
+   "cosponsors": {
+    "count": 12,
+    "as_of": "2026-12-15",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9925"
+   }
   }
  },
  {
