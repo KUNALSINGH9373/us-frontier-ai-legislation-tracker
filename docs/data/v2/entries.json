@@ -10170,6 +10170,15 @@
     "clause": "the legislature then repealed and replaced it with SB 26-189 (May 14, 2026)",
     "inferred_year": false,
     "scheduled": false
+   },
+   {
+    "date": "2026-12-18",
+    "precision": "day",
+    "type": "Litigation",
+    "text": "Withdrawn: NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC (Yarger, Frederick)",
+    "clause": "NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC (Yarger, Frederick)",
+    "scheduled": false,
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
    }
   ],
   "sources": [
@@ -10199,13 +10208,15 @@
    "updated_after_verification": false,
    "found_via": "author"
   },
-  "origin": "authored",
+  "origin": "mixed",
   "verification": {
-   "method": "session",
-   "checked_at": "2026-10-28T12:00:00Z"
+   "method": "agent",
+   "checked_at": "2026-12-19T00:00:00Z",
+   "run_id": "update-20261219-0406",
+   "rounds": 0
   },
-  "last_checked": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_checked": "2026-12-19",
+  "last_changed": "2026-12-19",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-x-ai-llc-v-weiser-no-1-26-cv-01515-d-colo",
    "section_name": "Litigation and enforcement"
@@ -10244,7 +10255,19 @@
    "plaintiff": "X.AI LLC",
    "defendants": "Weiser"
   },
-  "display_name": "X.AI v. Weiser: xAI's challenge to Colorado's AI discrimination law"
+  "display_name": "X.AI v. Weiser: xAI's challenge to Colorado's AI discrimination law",
+  "evidence": [
+   {
+    "field": "events",
+    "quote": "NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC (Yarger, Frederick)",
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
+   }
+  ],
+  "identifiers": {
+   "external": {
+    "courtlistener_docket": "73171074"
+   }
+  }
  },
  {
   "id": 68,
@@ -10328,6 +10351,15 @@
     "clause": "NOTICE of Withdrawal filed by Susan J Hennessey, no longer appearing on behalf of Anthropic PBC in this case (Hennessey, Susan)",
     "scheduled": false,
     "source_url": "https://www.courtlistener.com/docket/72379655/"
+   },
+   {
+    "date": "2026-12-18",
+    "precision": "day",
+    "type": "Litigation",
+    "text": "Withdrawn: NOTICE of Withdrawal filed by Eric J Hamilton, no longer appearing on behalf of Paul S. Atkins, Scott Bessent, Frank J. Bisigano, Mary Anne Carter, Douglas A. Collins, Executive Office of…",
+    "clause": "NOTICE of Withdrawal filed by Eric J Hamilton, no longer appearing on behalf of Paul S. Atkins, Scott Bessent, Frank J. Bisigano, Mary Anne Carter, Douglas A. Collins, Executive Office of the President, Federal Housing Finance Agency, Federal Reserve Board of Governors, Edward C. Forst, General Services Administration, Peter B. Hegseth, Jared Isaacman, Robert F. Kennedy, Jr, Scott Kupor, Howard Lutnick, National Aeronautics and Space Administration, National Endowment for the Arts, Ho K. Nieh, Kristi Noem, Jerome H. Powell, William J. Pulte, Marco Rubio, Securities and Exchange Commission, U.S. Department of Commerce, U.S. Department of Energy, U.S. Department of Health and Human Services, U.S. Department of Homeland Security, U.S. Department of State, U.S. Department of Veterans Affairs, U.S. Department of War, U.S. Department of the Treasury, U.S. Nuclear Regulatory Commission, U.S. Office of Personnel Management, U.S. Social Security Administration, Chris Wright in this case (Hamilton, Eric)",
+    "scheduled": false,
+    "source_url": "https://www.courtlistener.com/docket/72379655/"
    }
   ],
   "sources": [
@@ -10375,12 +10407,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-06T00:00:00Z",
-   "run_id": "update-20261106-2135",
+   "checked_at": "2026-12-19T00:00:00Z",
+   "run_id": "update-20261219-0406",
    "rounds": 0
   },
-  "last_checked": "2026-11-26",
-  "last_changed": "2026-11-26",
+  "last_checked": "2026-12-19",
+  "last_changed": "2026-12-19",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-anthropic-pbc-v-u-s-department-of-war-et-al-no-3-26-cv-01996-n-d-cal",
    "section_name": "Litigation and enforcement"
@@ -10394,6 +10426,11 @@
    {
     "field": "events",
     "quote": "ORDER GRANTING MOTION FOR PRELIMINARY INJUNCTION 6 . Signed by Judge Rita F. Lin on 3/26/2026.",
+    "source_url": "https://www.courtlistener.com/docket/72379655/"
+   },
+   {
+    "field": "events",
+    "quote": "NOTICE of Withdrawal filed by Eric J Hamilton, no longer appearing on behalf of Paul S. Atkins, Scott Bessent, Frank J. Bisigano, Mary Anne Carter, Douglas A. Collins, Executive Office of the President, Federal Housing Finance Agency, Federal Reserve Board of Governors, Edward C. Forst, General Services Administration, Peter B. Hegseth, Jared Isaacman, Robert F. Kennedy, Jr, Scott Kupor, Howard Lutnick, National Aeronautics and Space Administration, National Endowment for the Arts, Ho K. Nieh, Kristi Noem, Jerome H. Powell, William J. Pulte, Marco Rubio, Securities and Exchange Commission, U.S. Department of Commerce, U.S. Department of Energy, U.S. Department of Health and Human Services, U.S. Department of Homeland Security, U.S. Department of State, U.S. Department of Veterans Affairs, U.S. Department of War, U.S. Department of the Treasury, U.S. Nuclear Regulatory Commission, U.S. Office of Personnel Management, U.S. Social Security Administration, Chris Wright in this case (Hamilton, Eric)",
     "source_url": "https://www.courtlistener.com/docket/72379655/"
    }
   ],
