@@ -9595,7 +9595,7 @@
   "mechanism": "A terminology order: \"to the maximum extent permitted by law, the executive branch shall use the terms 'Super Intelligence' and 'SI' in place of 'Artificial Intelligence' and 'AI' and will not acknowledge the usage of 'Artificial Intelligence' and 'AI' in any applicable setting\" (Sec. 1). It applies to official correspondence, communications, websites, reports and other non-statutory documents, without changing existing regulations, Presidential actions, contracts or grants (Sec. 2). \"Super Intelligence\" means the technologies covered by \"artificial intelligence\" as defined in 15 U.S.C. § 9401(3) (Sec. 3(a)). Within 60 days (by about Nov 28, 2026) the Assistant to the President for Science and Technology must propose legislative language for a federal definition of \"Super Intelligence,\" including whether it should replace the statutory AI definition, and conforming amendments (Sec. 3(b)). It contains no safety, testing, licensing, frontier-model or task-force provision. Signed the same day as the White House accord, it is the first federal AI executive order since EO 14409, but it changes no obligation on developers.",
   "thresholds": null,
   "penalties": null,
-  "status_text": "Date: Signed Sept 29, 2026; published Oct 2, 2026 (91 FR 63129). On Dec 14, 2026 the Federal Register published a proposed rule, \"Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule\" (FR Doc. 2026-25395), that refers to this order. On Dec 17, 2026 the Federal Register published a notice, \"Forensic Practices in Deepfake Detection\" (FR Doc. 2026-25733), that refers to this order.",
+  "status_text": "Date: Signed Sept 29, 2026; published Oct 2, 2026 (91 FR 63129). On Dec 14, 2026 the Federal Register published a proposed rule, \"Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule\" (FR Doc. 2026-25395), that refers to this order. On Dec 17, 2026 the Federal Register published a notice, \"Forensic Practices in Deepfake Detection\" (FR Doc. 2026-25733), that refers to this order. On Dec 21, 2026 the Federal Register published a proposed rule, \"Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing\" (FR Doc. 2026-25906), that refers to this order.",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -9634,6 +9634,15 @@
     "clause": "Forensic Practices in Deepfake Detection",
     "scheduled": false,
     "source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
+   },
+   {
+    "date": "2026-12-21",
+    "precision": "day",
+    "type": "Introduced / published",
+    "text": "Federal Register proposed rule: \"Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing\" (FR Doc. 2026-25906)",
+    "clause": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+    "scheduled": false,
+    "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
    }
   ],
   "sources": [
@@ -9666,12 +9675,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-12-17T00:00:00Z",
-   "run_id": "run-20261217-1206-71db",
+   "checked_at": "2026-12-21T00:00:00Z",
+   "run_id": "run-20261221-0007-328c",
    "rounds": 0
   },
-  "last_checked": "2026-12-17",
-  "last_changed": "2026-12-17",
+  "last_checked": "2026-12-21",
+  "last_changed": "2026-12-21",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-executive-order-14434-inaugurating-the-era-of-super-intelligence-u",
    "section_name": "Executive actions"
@@ -9751,6 +9760,11 @@
     "field": "events",
     "quote": "Forensic Practices in Deepfake Detection",
     "source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
+   },
+   {
+    "field": "events",
+    "quote": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
    }
   ],
   "display_name": "Executive Order 14434: renaming AI \"Super Intelligence\" in federal documents"
