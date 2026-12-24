@@ -2,7 +2,7 @@
  "version": 1,
  "sources": {
   "legiscan": {
-   "last_success": "2026-12-24T12:09:59Z",
+   "last_success": "2026-12-24T16:18:39Z",
    "cursor": null,
    "hashes": {
     "1893423": "d3385d1ecaa0c403856481e3854f2c82",
@@ -681,12 +681,12 @@
    },
    "quota": {
     "period": "run",
-    "used": 16,
+    "used": 19,
     "limit": 100
    }
   },
   "congress_gov": {
-   "last_success": "2026-12-24T12:09:55Z",
+   "last_success": "2026-12-24T16:18:31Z",
    "cursor": "2026-12-22T00:00:00Z",
    "hashes": {
     "119/hr/9925": "6a66aba047ab0e265c81d6eaecb35d5f63d5ea95208b94aae03edd007f0a7267",
@@ -1177,7 +1177,7 @@
    },
    "quota": {
     "period": "run",
-    "used": 280,
+    "used": 275,
     "limit": 400
    },
    "official_checked": {
@@ -2651,7 +2651,7 @@
     "119/s/4842": "ffdba1de9e6fefb15a84e45f553669735cd3b60df9ffea199ed866c27226586b",
     "119/s/4652": "aeb1552cea7745f5931553e4c03c0a7dd73fa82c57fc2f03074ac9fe3cc78c52",
     "119/hr/6504": "db907e3c110997c45a9dfd2dd1207934c1be261d3619b1bc664366ec6c737bc6",
-    "119/hr/11270": "201dc0e80feed15326eccd844a1cd7213fc065e7c31a0a6b427a114bae6ad38c",
+    "119/hr/11270": "cdb33f0a694fe09f2b52c7d7d7a2072429d0c5819a5a61f14375a9fa8790b4b6",
     "119/hr/2493": "cdb33f0a694fe09f2b52c7d7d7a2072429d0c5819a5a61f14375a9fa8790b4b6",
     "119/hr/1681": "cdb33f0a694fe09f2b52c7d7d7a2072429d0c5819a5a61f14375a9fa8790b4b6",
     "119/hr/7432": "4f0f028262fca9d6874ce0ad5d3ceb7a8425b1c3ddf6b749122fd8ce2aaac40e",
@@ -3804,7 +3804,7 @@
    }
   },
   "federal_register": {
-   "last_success": "2026-12-24T12:09:57Z",
+   "last_success": "2026-12-24T16:18:33Z",
    "cursor": "2026-12-24",
    "hashes": {
     "2026-20023": "2224a32ef5f0d63f651a4011e8f5a281337d66f5a905aab7b6d538cb235a4d7b",

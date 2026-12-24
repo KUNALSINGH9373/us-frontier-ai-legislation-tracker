@@ -10193,6 +10193,24 @@
     "clause": "NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC (Yarger, Frederick)",
     "scheduled": false,
     "source_url": "https://www.courtlistener.com/docket/73171074/"
+   },
+   {
+    "date": "2026-12-22",
+    "precision": "day",
+    "type": "Litigation",
+    "text": "Case closed: Civil Case Terminated pursuant to the notice of dismissal or stipulation to dismiss filed in this case on 12/18/2026",
+    "clause": "Civil Case Terminated pursuant to the notice of dismissal or stipulation to dismiss filed in this case on 12/18/2026. Text Only Entry",
+    "scheduled": false,
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
+   },
+   {
+    "date": "2026-12-23",
+    "precision": "day",
+    "type": "Litigation",
+    "text": "Withdrawn: NOTICE of Voluntary Dismissal of Case by Intervenor Plaintiff USA (Galbreath, Robert)",
+    "clause": "NOTICE of Voluntary Dismissal of Case by Intervenor Plaintiff USA (Galbreath, Robert)",
+    "scheduled": false,
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
    }
   ],
   "sources": [
@@ -10225,12 +10243,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-12-19T00:00:00Z",
-   "run_id": "update-20261219-0406",
+   "checked_at": "2026-12-24T00:00:00Z",
+   "run_id": "update-20261224-1606",
    "rounds": 0
   },
-  "last_checked": "2026-12-19",
-  "last_changed": "2026-12-19",
+  "last_checked": "2026-12-24",
+  "last_changed": "2026-12-24",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-x-ai-llc-v-weiser-no-1-26-cv-01515-d-colo",
    "section_name": "Litigation and enforcement"
@@ -10274,6 +10292,16 @@
    {
     "field": "events",
     "quote": "NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC (Yarger, Frederick)",
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
+   },
+   {
+    "field": "events",
+    "quote": "Civil Case Terminated pursuant to the notice of dismissal or stipulation to dismiss filed in this case on 12/18/2026. Text Only Entry",
+    "source_url": "https://www.courtlistener.com/docket/73171074/"
+   },
+   {
+    "field": "events",
+    "quote": "NOTICE of Voluntary Dismissal of Case by Intervenor Plaintiff USA (Galbreath, Robert)",
     "source_url": "https://www.courtlistener.com/docket/73171074/"
    }
   ],
