@@ -2,7 +2,7 @@
  "version": 1,
  "sources": {
   "legiscan": {
-   "last_success": "2026-12-25T16:20:12Z",
+   "last_success": "2026-12-25T18:53:56Z",
    "cursor": null,
    "hashes": {
     "1893423": "d3385d1ecaa0c403856481e3854f2c82",
@@ -672,7 +672,9 @@
     "2171189": "869193cb493e4c2859ab1b01c6fad943",
     "2171204": "9d0623c9d7d996e4a5152727647caf76",
     "2171238": "b71c5710832bb5c749218159855e0042",
-    "2171371": "b8557b1003360a409d9197d732fcefc7",
+    "2171343": "e991f502804f630b05ad7b9d2d42ccb5",
+    "2171371": "2869bf58577095cf2e5555e7519e3f3f",
+    "2171373": "cdee3508ff1ac32fff3d30c4e45cdcbe",
     "2171523": "306f24a1e0a2a6598f194904755ddd57",
     "2171532": "8d8f65f2aa36ca740a92dbf494e791dd",
     "2171534": "39130ec0d74f9200763a15b6d1df2745",
@@ -682,12 +684,12 @@
    },
    "quota": {
     "period": "run",
-    "used": 16,
+    "used": 19,
     "limit": 100
    }
   },
   "congress_gov": {
-   "last_success": "2026-12-25T16:20:05Z",
+   "last_success": "2026-12-25T18:53:47Z",
    "cursor": "2026-12-22T00:00:00Z",
    "hashes": {
     "119/hr/9925": "6a66aba047ab0e265c81d6eaecb35d5f63d5ea95208b94aae03edd007f0a7267",
@@ -1178,7 +1180,7 @@
    },
    "quota": {
     "period": "run",
-    "used": 278,
+    "used": 266,
     "limit": 400
    },
    "official_checked": {
@@ -3840,11 +3842,12 @@
     "119/hr/11617": "8048c5b512237988f34a6c6dc0ee7adf67e0c406c217e793108cad76f9417db0",
     "119/hr/11616": "b18c1213df2b9256d41ad9d408ee08376bdfdeee47c17873b166b9c43ebb21c5",
     "119/hr/11619": "e89dfcbbff3ab0b4d1846354f84171d25ded2bd764f1cd14311444329c8d3b41",
-    "119/hr/11618": "a1b130b227ddc190bb9fc9621fe788d24ad231a92406861b4a1c398c5508645e"
+    "119/hr/11618": "a1b130b227ddc190bb9fc9621fe788d24ad231a92406861b4a1c398c5508645e",
+    "119/hres/1": "32200617e64f7fc3c610d759470ecc39c532f435b72e4feccdbc4f685670bd9d"
    }
   },
   "federal_register": {
-   "last_success": "2026-12-25T16:20:07Z",
+   "last_success": "2026-12-25T18:53:49Z",
    "cursor": "2026-12-25",
    "hashes": {
     "2026-20023": "2224a32ef5f0d63f651a4011e8f5a281337d66f5a905aab7b6d538cb235a4d7b",
