@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-26T00:06:19.351Z",
+ "updated_at": "2026-12-26T00:26:29.191Z",
  "sources": {
   "congress_gov": {
-   "last_run": "2026-12-26T00:06:19.351Z",
-   "last_fetch": "2026-12-26T00:06:19.351Z",
-   "last_ok": "2026-12-26T00:06:19.351Z",
+   "last_run": "2026-12-26T00:26:29.191Z",
+   "last_fetch": "2026-12-26T00:26:29.191Z",
+   "last_ok": "2026-12-26T00:26:29.191Z",
    "ok": true,
-   "newest": "2026-12-22",
-   "run_newest": "2026-12-22",
+   "newest": "2026-12-24",
+   "run_newest": "2026-12-24",
    "replay": false,
-   "count": 249,
+   "count": 275,
    "counts": [
     149,
     149,
@@ -23,24 +23,23 @@
     149,
     149,
     149,
-    149,
-    249
+    249,
+    275
    ],
    "errors": [],
    "consecutive_failures": 0,
    "future_items": []
   },
   "legiscan": {
-   "last_run": "2026-12-26T00:06:19.351Z",
-   "last_fetch": "2026-12-26T00:06:19.351Z",
-   "last_ok": "2026-12-26T00:06:19.351Z",
+   "last_run": "2026-12-26T00:26:29.191Z",
+   "last_fetch": "2026-12-26T00:26:29.191Z",
+   "last_ok": "2026-12-26T00:26:29.191Z",
    "ok": true,
    "newest": "2027-02-01",
    "run_newest": null,
    "replay": false,
    "count": 0,
    "counts": [
-    0,
     0,
     1,
     0,
@@ -53,6 +52,7 @@
     0,
     3,
     0,
+    0,
     0
    ],
    "errors": [],
@@ -60,17 +60,17 @@
    "future_items": []
   },
   "courtlistener": {
-   "last_run": "2026-12-26T00:06:19.351Z",
-   "last_fetch": "2026-12-26T00:06:19.351Z",
-   "last_ok": "2026-12-26T00:06:19.351Z",
+   "last_run": "2026-12-26T00:26:29.191Z",
+   "last_fetch": "2026-12-26T00:26:29.191Z",
+   "last_ok": "2026-12-26T00:26:29.191Z",
    "ok": true,
    "newest": "2026-12-23",
    "run_newest": null,
    "replay": false,
    "count": 0,
    "counts": [
-    0,
     2,
+    0,
     0,
     0,
     0,
@@ -115,7 +115,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "whitehouse": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -144,7 +145,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "govinfo": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -173,7 +175,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "regulations_gov": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -202,7 +205,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "congress_extra": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -233,7 +237,8 @@
     "timeout https://api.congress.gov/v3/crsreport"
    ],
    "consecutive_failures": 2,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "nist": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -262,7 +267,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "cbo": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -291,7 +297,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "ca_ag": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -320,7 +327,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "nysenate": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -349,7 +357,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "openstates": {
    "last_run": "2026-12-25T20:06:01.575Z",
@@ -383,7 +392,7 @@
    ],
    "consecutive_failures": 1,
    "future_items": [],
-   "last_skipped": "2026-12-26T00:06:19.351Z"
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "nj_ag": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -412,7 +421,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   },
   "wa_ag": {
    "last_run": "2026-12-26T00:06:19.351Z",
@@ -441,7 +451,8 @@
    ],
    "errors": [],
    "consecutive_failures": 0,
-   "future_items": []
+   "future_items": [],
+   "last_skipped": "2026-12-26T00:26:29.191Z"
   }
  }
 }
