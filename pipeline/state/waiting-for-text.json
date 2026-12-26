@@ -1,13 +1,6 @@
 {
  "_note": "New Congress bills held because their text is not published yet; grabber/run.mjs asks for it each run and collects them when it appears.",
  "items": {
-  "congress_gov:119/hr/11046": {
-   "source_id": "119/hr/11046",
-   "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
-   "since": "2026-11-18",
-   "last_checked": "2026-12-22",
-   "checks": 202
-  },
   "congress_gov:119/hr/11251": {
    "source_id": "119/hr/11251",
    "title": "To amend the Export Control Reform Act of 2018 to establish the Office of Technology Security in the Bureau of Industry and Security of the Department of Commerce, and for other purposes.",
@@ -29,13 +22,6 @@
    "last_checked": "2026-12-22",
    "checks": 11
   },
-  "congress_gov:119/hr/11364": {
-   "source_id": "119/hr/11364",
-   "title": "To direct the Director of National Intelligence to submit to Congress a report assessing the risks to national security posed by foreign persons accessing network-connected surveillance camera systems and automated license plate reader systems.",
-   "since": "2026-12-14",
-   "last_checked": "2026-12-22",
-   "checks": 42
-  },
   "congress_gov:119/s/5950": {
    "source_id": "119/s/5950",
    "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
@@ -49,20 +35,6 @@
    "since": "2026-12-16",
    "last_checked": "2026-12-22",
    "checks": 39
-  },
-  "congress_gov:119/hr/11406": {
-   "source_id": "119/hr/11406",
-   "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
-   "since": "2026-12-16",
-   "last_checked": "2026-12-22",
-   "checks": 40
-  },
-  "congress_gov:119/hr/11466": {
-   "source_id": "119/hr/11466",
-   "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
-   "since": "2026-12-16",
-   "last_checked": "2026-12-22",
-   "checks": 31
   },
   "congress_gov:119/s/6010": {
    "source_id": "119/s/6010",
@@ -127,13 +99,6 @@
    "last_checked": "2026-12-22",
    "checks": 7
   },
-  "congress_gov:119/hr/11485": {
-   "source_id": "119/hr/11485",
-   "title": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes.",
-   "since": "2026-12-17",
-   "last_checked": "2026-12-22",
-   "checks": 7
-  },
   "congress_gov:119/hr/11495": {
    "source_id": "119/hr/11495",
    "title": "To direct the Secretary of Health and Human Services to conduct a study to assess the unintended impacts on the health and safety of people engaged in transactional sex, in connection with the enactment of the Allow States and Victims to Fight Online Sex Trafficking Act of 2017 and the loss of interactive computer services that host information related to sexual exchange, to direct the Attorney General to submit a report on human trafficking investigations and prosecutions in connection with the same, and for other purposes.",
@@ -144,13 +109,6 @@
   "congress_gov:119/hr/11487": {
    "source_id": "119/hr/11487",
    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
-   "since": "2026-12-17",
-   "last_checked": "2026-12-22",
-   "checks": 7
-  },
-  "congress_gov:119/hr/11497": {
-   "source_id": "119/hr/11497",
-   "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
    "since": "2026-12-17",
    "last_checked": "2026-12-22",
    "checks": 7
@@ -246,33 +204,26 @@
    "last_checked": "2026-12-21",
    "checks": 3
   },
-  "congress_gov:119/hres/1710": {
-   "source_id": "119/hres/1710",
-   "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
-   "since": "2026-12-22",
-   "last_checked": "2026-12-23",
-   "checks": 11
-  },
   "congress_gov:119/hr/11604": {
    "source_id": "119/hr/11604",
    "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
    "since": "2026-12-22",
-   "last_checked": "2026-12-25",
-   "checks": 32
+   "last_checked": "2026-12-26",
+   "checks": 33
   },
   "congress_gov:119/hr/11607": {
    "source_id": "119/hr/11607",
    "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
    "since": "2026-12-22",
-   "last_checked": "2026-12-25",
-   "checks": 32
+   "last_checked": "2026-12-26",
+   "checks": 33
   },
   "congress_gov:119/hr/11580": {
    "source_id": "119/hr/11580",
    "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.",
    "since": "2026-12-22",
-   "last_checked": "2026-12-25",
-   "checks": 32
+   "last_checked": "2026-12-26",
+   "checks": 33
   }
  }
 }
