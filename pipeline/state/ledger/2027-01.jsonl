@@ -17,3 +17,17 @@
 {"at":"2027-01-01T00:15:08.998Z","role":"auditor","model":"claude-sonnet-5-5","itemId":"completeness:2027-01-01","input":107664,"output":3168,"cost":0.347008}
 {"at":"2027-01-01T00:15:15.828Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2027-01-01","input":2631,"output":782,"cost":0.013082}
 {"at":"2027-01-01T00:15:22.076Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2027-01-01","input":12800,"output":672,"cost":0.03232}
+{"at":"2027-01-01T01:28:29.388Z","role":"screener","model":"claude-haiku-5-5","itemId":"intent-screen-0","input":3371,"output":1087,"cost":0.0008806}
+{"at":"2027-01-01T01:29:06.178Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/hr/2152","input":15980,"output":1121,"cost":0.04317}
+{"at":"2027-01-01T01:29:11.303Z","role":"writer","model":"claude-sonnet-5-5","itemId":"congress_gov:119/hr/8881","input":15065,"output":931,"cost":0.03944}
+{"at":"2027-01-01T01:29:17.246Z","role":"generator","model":"claude-sonnet-5-5","itemId":"pagefields:s-5856-monitor-act:w1","input":36784,"output":323,"cost":0.07679799999999999}
+{"at":"2027-01-01T01:29:29.265Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"pagefields:s-5856-monitor-act:r1","input":36354,"output":1341,"cost":0.172236}
+{"at":"2027-01-01T01:29:31.216Z","role":"generator","model":"claude-sonnet-5-5","itemId":"pagefields:s-5856-monitor-act:w2","input":36872,"output":305,"cost":0.076794}
+{"at":"2027-01-01T01:29:46.631Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"pagefields:s-5856-monitor-act:r2","input":36346,"output":1711,"cost":0.179604}
+{"at":"2027-01-01T01:29:49.259Z","role":"generator","model":"claude-sonnet-5-5","itemId":"pagefields:ca-sb-27:w1","input":19877,"output":323,"cost":0.042983999999999994}
+{"at":"2027-01-01T01:29:56.959Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"pagefields:ca-sb-27:r1","input":19465,"output":1047,"cost":0.0988}
+{"at":"2027-01-01T01:29:59.132Z","role":"generator","model":"claude-sonnet-5-5","itemId":"pagefields:ca-ab-1:w1","input":33135,"output":333,"cost":0.0696}
+{"at":"2027-01-01T01:30:15.219Z","role":"bill_reviewer","model":"claude-opus-5-5","itemId":"pagefields:ca-ab-1:r1","input":32735,"output":1691,"cost":0.16476000000000002}
+{"at":"2027-01-01T01:33:52.776Z","role":"screener","model":"claude-haiku-5-5","itemId":"news-screen","input":2214,"output":61,"cost":0.0002519}
+{"at":"2027-01-01T01:33:58.985Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:2027-01-01","input":2700,"output":801,"cost":0.01341}
+{"at":"2027-01-01T01:34:06.170Z","role":"lead_matcher","model":"claude-sonnet-5-5","itemId":"open-leads:cover:2027-01-01","input":15215,"output":742,"cost":0.03785}

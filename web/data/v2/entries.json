@@ -23478,6 +23478,21 @@
     ]
    },
    "text_problems": []
+  },
+  "summary_line": "Would require frontier AI developers to file safety plans, accept embedded monitoring, and get federal approval before deploying frontier models.",
+  "thirty_seconds": {
+   "a": "Frontier developers (models trained with not fewer than 10^26 operations) and covered developers, including any entity with at least $100,000,000 spent on a single AI model.",
+   "b": "Register, file safety plans, report incidents within 72 hours (24 hours if urgent), accept embedded monitors, and get Director approval before deploying.",
+   "c": "A civil penalty of not more than $1,000,000 per violation, with each day of a continuing violation counted separately, recovered by the Attorney General."
+  },
+  "key_facts": {
+   "enforced_by": "AI Assurance Office, Attorney General"
+  },
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2027-01-01T01:27:15Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "5ea6ab4aaee072319d057689105af59f5a77f4b08cfba68240e8dd736342fa1a"
   }
  },
  {
@@ -24693,6 +24708,21 @@
     "§ 22757.20(a)(1)(C)(i)(II) and (III) use 'Covered safety and security' and 'Covered research and development'; § 22757.11 defines 'Safety and security' and 'Covered research and development' but does not define 'Covered safety and security'.",
     "Sec. 10 says independent verification organizations begin reviewing reports by July 1, 2027, but § 22757.20(a)(2) starts the verification requirement on October 1, 2028."
    ]
+  },
+  "summary_line": "Would require very large frontier AI developers to publish monthly reports on their computing power use and capabilities, and would cap the share of computing power used for research and development.",
+  "thirty_seconds": {
+   "a": "Very large frontier developers: those that, with affiliates, spent more than $1,000,000,000 in the preceding 12 months on frontier model research or development.",
+   "b": "Publish a frontier visibility report on their website every month, and from April 1, 2027 stay under a computing power cap for research and development (the percentage is blank in the bill).",
+   "c": "Injunctive relief and civil penalties, up to the greater of $1,000,000 or a blank percentage of global annual revenue, per violation per day, in a civil action brought only by the Attorney General."
+  },
+  "key_facts": {
+   "enforced_by": "Attorney General"
+  },
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2027-01-01T01:27:15Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "8fd5ce9ab12053f89cc19dfb75ef15c7e0faeac5c43d059a021102e0b3410d84"
   }
  },
  {
@@ -27063,6 +27093,21 @@
     "B&P Code § 22757.15(a)-(b): the revenue percentage is left blank (____ percent), and the first tier prints both 'per violation' and 'per violation per day that the violation occurs'.",
     "B&P Code § 22757.15(a) refers to a statement 'in violation of subdivision (e) of Section 22757.12', but in the printed text subdivision (e) concerns redactions and the false-statement ban is in subdivision (h)."
    ]
+  },
+  "summary_line": "Would require large frontier AI developers to have state-assigned evaluators assess their models before release, publish safety frameworks, report incidents and protect whistleblowers.",
+  "thirty_seconds": {
+   "a": "Frontier AI developers, with extra duties for large frontier developers; a model counts if trained with more than 10^25 operations or if it has dangerous capabilities.",
+   "b": "Large developers must not use or release a frontier model affecting third parties until an embedded evaluator assigned by the Office of Emergency Services has evaluated it, and must publish a frontier AI framework.",
+   "c": "A large frontier developer faces a civil penalty of up to the greater of $1,000,000 or a blank percentage of global annual revenue per violation, recovered only by the Attorney General."
+  },
+  "key_facts": {
+   "enforced_by": "Attorney General"
+  },
+  "page_verification": {
+   "method": "agent",
+   "checked_at": "2027-01-01T01:27:15Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "a8cedbbd3725dc9ace2d29009e591b6371c3feb58919275173eb4e4ba17cf291"
   }
  }
 ]
