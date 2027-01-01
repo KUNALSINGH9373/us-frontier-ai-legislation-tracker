@@ -43,7 +43,7 @@
     "text": "OES anonymized reporting & annual reviews begin Jan 1, 2027",
     "clause": "OES anonymized reporting & annual reviews begin Jan 1, 2027",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    }
   ],
   "sources": [
@@ -274,7 +274,7 @@
     "text": "Jan 1, 2027 (Chapter 96 §3 replaced the original \"90th day\" effective clause)",
     "clause": "Jan 1, 2027 (Chapter 96 §3 replaced the original \"90th day\" effective clause)",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    }
   ],
   "sources": [
@@ -510,7 +510,7 @@
     "text": "Jan 1, 2027 (disclosure statements, incident reporting, whistleblower, transparency reports)",
     "clause": "Jan 1, 2027 (disclosure statements, incident reporting, whistleblower, transparency reports)",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    },
    {
     "date": "2028-01-01",
@@ -1429,14 +1429,14 @@
   "level": "state",
   "jurisdiction": "IL",
   "state": "IL",
-  "status": "stalled",
+  "status": "failed",
   "title": "H.B. 3506 — Artificial Intelligence Safety and Security Protocol Act (2025)",
   "short_name": "IL HB 3506 (2025)",
   "sponsor_text": "Rep. Daniel Didech (D); co-sponsor Rep. Matt Hanson (added Jan. 2026)",
   "mechanism": "Follows the original RAISE Act design, the same model as Michigan H.B. 4668. Developers would publish a safety and security protocol, a risk assessment report every 90 days, and a yearly third-party audit of protocol compliance, with rules on redaction, whistleblower protections and civil penalties. Committee Amendment No. 1 narrowed it to \"large developers\" and let employees sue for damages. This 2025 bill did not advance. In 2026 Illinois switched to the California TFAIA model, and S.B. 315, which became law, added audits back. A developer found guilty of violating Sections 15 or 25 may be assessed a civil penalty not to exceed $1,000,000.",
   "thresholds": "Floor Amendment No. 2: \"large developer\" = ≥$5M compute cost for a single model and ≥$100M aggregate compute cost over the preceding 12 months — the original-RAISE test. As introduced: \"developer\" = trained at least one foundation model with compute costing at least $100,000,000 at cloud market prices; critical risk = >100 deaths/serious injuries or >$1,000,000,000 damage",
   "penalties": null,
-  "status_text": "Filed Feb. 7, 2025. Passed the Cybersecurity, Data Analytics & IT Committee 7–4 on Mar. 20, 2025; held on second reading; sent back to the Rules Committee under Rule 19(a) on Apr. 11, 2025. Inactive, but not formally dead while the 104th General Assembly remains in session.",
+  "status_text": "Filed Feb. 7, 2025. Passed the Cybersecurity, Data Analytics & IT Committee 7–4 on Mar. 20, 2025; held on second reading; sent back to the Rules Committee under Rule 19(a) on Apr. 11, 2025. Inactive, but not formally dead while the 104th General Assembly remains in session. The 104th General Assembly ended without the bill passing (LegiScan lists that session as adjourned and the 105th General Assembly as begun, checked Jan 1, 2027); the last action on the IL Legislature's record is \"Added Co-Sponsor Rep. Matt Hanson\" (Jan 21, 2026).",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -1498,12 +1498,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-28T00:05:52Z",
-   "run_id": "update-20261128-0005",
-   "rounds": 1
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 0
   },
-  "last_checked": "2026-11-28",
-  "last_changed": "2026-11-28",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-b-3506-artificial-intelligence-safety-and-security-protocol-act-2025",
    "section_name": "Pending, stalled and failed state bills"
@@ -1598,9 +1598,9 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-28T00:05:52Z",
+   "checked_at": "2027-01-01T00:06:10Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "fa61aff24374de857907a5a9c73fae3bbd93d2e7cb24786340cbeeab46aa6bd1"
+   "basis_sha256": "ad6c8bbc34ca8e3e8796c6e67eef6d81007b365acaee7326102e33ab27be0873"
   },
   "identifiers": {
    "session": "104th General Assembly",
@@ -1615,13 +1615,18 @@
     "field": "mechanism",
     "quote": "A developer found guilty of violating Sections 15 or 25 may be assessed a civil penalty not to exceed $1,000,000.",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3506&GAID=18&DocTypeID=HB&LegId=162191&SessionID=114"
+   },
+   {
+    "field": "status",
+    "quote": "Added Co-Sponsor Rep. Matt Hanson",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3506&GAID=18&DocTypeID=HB&LegId=162191&SessionID=114"
    }
   ],
-  "summary_line": "Would have required large AI developers to publish safety protocols, risk reports every 90 days and yearly third-party audits, but the bill stalled in 2025.",
+  "summary_line": "Would have required large AI developers to publish a safety protocol, risk reports every 90 days and yearly third-party audits, but it did not advance.",
   "thirty_seconds": {
    "a": "Developers that trained a foundation model with compute costing at least $100,000,000 as introduced; a later amendment narrowed it to \"large developers\".",
-   "b": "Publish a safety and security protocol, a risk assessment report at least every 90 days, and hire a third-party auditor yearly to check compliance.",
-   "c": "A developer found guilty of violating Sections 15 or 25 may be assessed a civil penalty not to exceed $1,000,000. The Attorney General could also seek injunctive or declaratory relief."
+   "b": "Publish a safety and security protocol, a risk assessment report at least every 90 days, and get a yearly third-party audit of protocol compliance.",
+   "c": "A developer found guilty of violating Sections 15 or 25 may be assessed a civil penalty not to exceed $1,000,000. The bill did not pass."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
@@ -1635,14 +1640,14 @@
   "level": "state",
   "jurisdiction": "IL",
   "state": "IL",
-  "status": "stalled",
+  "status": "failed",
   "title": "S.B. 3444 — Artificial Intelligence Safety Act",
   "short_name": "IL SB 3444",
   "sponsor_text": "Sen. Bill Cunningham (D)",
   "mechanism": "A different design from S.B. 315: a liability shield. A developer would not be liable for critical harms, unless it acted with intent or recklessness, if it publishes a safety and security protocol and a transparency report. A developer bound by EU rules or a federal agency agreement would count as compliant. The shield would end if federal law creates overlapping requirements. The developer must also adhere to its protocol before release. A developer relying on a federal agency agreement shall file a certification with the Attorney General; a materially false or misleading statement in it is a violation.",
   "thresholds": "Frontier models defined by compute or cost: trained using greater than 10^26 computational operations, or compute cost that exceeds $100,000,000; critical harm = death or serious injury of 100 or more people or at least $1,000,000,000 of property damages",
   "penalties": null,
-  "status_text": "Introduced Feb 4, 2026; sent back to the Assignments Committee May 22, 2026 and stalled there. S.B. 315, which became law, took its place politically.",
+  "status_text": "Introduced Feb 4, 2026; sent back to the Assignments Committee May 22, 2026 and stalled there. S.B. 315, which became law, took its place politically. The 104th General Assembly ended without the bill passing (LegiScan lists that session as adjourned and the 105th General Assembly as begun, checked Jan 1, 2027); the last action on the IL Legislature's record is \"Rule 3-9(a) / Re-referred to Assignments\" (May 22, 2026).",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -1690,12 +1695,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-20T00:05:44Z",
-   "run_id": "update-20261120-0005",
-   "rounds": 1
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 0
   },
-  "last_checked": "2026-11-20",
-  "last_changed": "2026-11-20",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-b-3444-artificial-intelligence-safety-act",
    "section_name": "Pending, stalled and failed state bills"
@@ -1784,9 +1789,9 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-20T00:05:44Z",
+   "checked_at": "2027-01-01T00:06:10Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "e7a2db50db81fb3d3a751ee845a0957a2ea8314e86238902d1f05f6d3337b71f"
+   "basis_sha256": "3e865ce248d4163e1da6fa522fc499773fe24cf3aafb794225a567c410a4a6ee"
   },
   "evidence": [
    {
@@ -1803,6 +1808,11 @@
     "field": "mechanism",
     "quote": "It is a violation of this Act to make a materially false or misleading statement",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3444&GAID=18&DocTypeID=SB&LegId=166392&SessionID=114"
+   },
+   {
+    "field": "status",
+    "quote": "Rule 3-9(a) / Re-referred to Assignments",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3444&GAID=18&DocTypeID=SB&LegId=166392&SessionID=114"
    }
   ],
   "identifiers": {
@@ -1813,10 +1823,11 @@
     ]
    }
   },
+  "summary_line": "Would have shielded frontier AI developers from liability for critical harms if they publish a safety protocol and transparency report, absent intent or recklessness.",
   "thirty_seconds": {
-   "a": "Developers of frontier models: those trained with more than 10^26 operations or a compute cost above $100,000,000.",
-   "b": "To get the shield, publish a safety and security protocol and a transparency report, and follow the protocol before release.",
-   "c": "No fine is stated. Without meeting the conditions, a developer gets no shield; acting with intent or recklessness also voids it. A false certification is a violation."
+   "a": "Developers of frontier models, trained with more than 10^26 operations or at a compute cost above $100,000,000.",
+   "b": "To get the liability shield, publish a safety and security protocol and a transparency report, and follow the protocol before release.",
+   "c": "No fine is stated. Without meeting the conditions, a developer gets no shield from liability for critical harms. A false certification is called a violation."
   }
  },
  {
@@ -1827,14 +1838,14 @@
   "level": "state",
   "jurisdiction": "IL",
   "state": "IL",
-  "status": "stalled",
+  "status": "failed",
   "title": "S.B. 3312 — AI Safety Measures Act (original vehicle)",
   "short_name": "IL SB 3312",
   "sponsor_text": "Sen. Mary Edly-Allen (D); House companion H.B. 4799",
   "mechanism": "The standalone version of what became S.B. 315: a frontier AI framework, incident reports to the Illinois Emergency Management Agency, an \"ILCompute\" public cloud consortium, and a yearly review of definitions by the Department of Innovation & Technology, with civil penalties up to $1,000,000 per violation. S.B. 315's floor amendment built on this text and added audits, whistleblower protections and 72-hour incident reporting. S.B. 3312 itself stalled.",
   "thresholds": "10^26 integer or floating-point operations, including original training run and subsequent fine-tuning, reinforcement learning, or other material modifications to a preceding foundation model; large frontier developer = annual gross revenues in excess of $500,000,000 with affiliates in preceding calendar year",
   "penalties": null,
-  "status_text": "Introduced Feb 3, 2026 and assigned to the Executive Committee. Sent back to the Assignments Committee May 22, 2026 and stalled.",
+  "status_text": "Introduced Feb 3, 2026 and assigned to the Executive Committee. Sent back to the Assignments Committee May 22, 2026 and stalled. The 104th General Assembly ended without the bill passing (LegiScan lists that session as adjourned and the 105th General Assembly as begun, checked Jan 1, 2027); the last action on the IL Legislature's record is \"Rule 3-9(a) / Re-referred to Assignments\" (May 22, 2026).",
   "signed_text": null,
   "effective_text": null,
   "events": [
@@ -1873,12 +1884,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-20T00:05:44Z",
-   "run_id": "update-20261120-0005",
-   "rounds": 1
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 0
   },
-  "last_checked": "2026-11-20",
-  "last_changed": "2026-11-20",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-b-3312-ai-safety-measures-act-original-vehicle",
    "section_name": "Pending, stalled and failed state bills"
@@ -1983,9 +1994,9 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-20T00:05:44Z",
+   "checked_at": "2027-01-01T00:06:10Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "53a4d4ff9a0cf872d3508e81b0964bf0e8393ee1afcca0fa01005332df11693e"
+   "basis_sha256": "81c0cd903ea9f84043e122f28cdd1df994c6134244109635dd874e69a4705c8f"
   },
   "evidence": [
    {
@@ -2002,6 +2013,11 @@
     "field": "thresholds",
     "quote": "shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3312&GAID=18&DocTypeID=SB&LegId=166117&SessionID=114"
+   },
+   {
+    "field": "status",
+    "quote": "Rule 3-9(a) / Re-referred to Assignments",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3312&GAID=18&DocTypeID=SB&LegId=166117&SessionID=114"
    }
   ],
   "identifiers": {
@@ -2012,16 +2028,15 @@
     ]
    }
   },
-  "summary_line": "Would have required large frontier AI developers to publish a safety framework and report incidents, with civil penalties up to $1,000,000 per violation.",
   "thirty_seconds": {
-   "a": "Frontier developers of models trained with more than 10^26 operations; large ones have annual gross revenues in excess of $500,000,000 with affiliates.",
-   "b": "Large developers would publish a frontier AI framework and review it yearly. Frontier developers would publish transparency reports and report critical safety incidents within 15 days.",
-   "c": "Large developers would face a civil penalty up to $1,000,000 per violation, recovered only by the Attorney General. The bill stalled in the Assignments Committee."
+   "a": "Frontier developers of models trained with more than 10^26 operations; large ones, with over $500,000,000 in annual gross revenues, face extra duties.",
+   "b": "Publish transparency reports and report critical safety incidents within 15 days; large developers must also publish a frontier AI framework and review it yearly.",
+   "c": "Large frontier developers would face a civil penalty up to $1,000,000 per violation, recovered only by the Attorney General. The bill stalled and failed."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
   },
-  "display_name": "AI Safety Measures Act (first, standalone version of the enacted law)"
+  "summary_line": "Would have required frontier AI developers to report critical safety incidents, publish transparency reports, and have large developers publish safety frameworks, with civil penalties up to $1,000,000 per violation."
  },
  {
   "id": 10,
@@ -2031,14 +2046,14 @@
   "level": "state",
   "jurisdiction": "IL",
   "state": "IL",
-  "status": "stalled",
+  "status": "failed",
   "title": "H.B. 4705 — AI Public Safety and Child Protection Transparency Act",
   "short_name": "IL HB 4705 / SB 3261",
   "sponsor_text": "Rep. Daniel Didech (D); Senate companion S.B. 3261, sponsored by Sen. Mary Edly-Allen (D) and co-sponsors",
   "mechanism": "A hybrid bill. Large frontier developers and large chatbot providers would publish a public-safety and child-protection plan and post any changes within 30 days. Frontier developers would report critical safety incidents to the Attorney General within 15 days, or within 24 hours to an appropriate authority if there is imminent risk of death or serious physical injury. Chatbot providers would report child-safety incidents to the Attorney General within 15 days. It adds whistleblower protections, yearly third-party audits of large frontier developers, and Attorney General rulemaking. A large frontier developer could not use or deploy a frontier model if doing so would pose an unreasonable catastrophic risk. Civil penalties: up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers. Civil penalties are recovered in a civil action brought by the Attorney General.",
   "thresholds": "10²⁶ ops (computing for original training run plus any subsequent fine-tuning, reinforcement learning, or other material modifications); large frontier developer = ≥$500M annual revenue including affiliates; large chatbot provider = ≥$25M annual revenue including affiliates; a covered chatbot must also have ≥1M monthly active users and be foreseeably accessible by minors",
   "penalties": null,
-  "status_text": "H.B. 4705 was sent back to the Rules Committee Mar. 27, 2026; S.B. 3261 was sent back to the Assignments Committee May 22, 2026. Both are stalled.",
+  "status_text": "H.B. 4705 was sent back to the Rules Committee Mar. 27, 2026; S.B. 3261 was sent back to the Assignments Committee May 22, 2026. Both are stalled. The 104th General Assembly ended without the bill passing (LegiScan lists that session as adjourned and the 105th General Assembly as begun, checked Jan 1, 2027); the last action on the IL Legislature's record is \"Rule 3-9(a) / Re-referred to Assignments\" (May 22, 2026, IL SB3261).",
   "signed_text": null,
   "effective_text": "Would take effect January 1, 2027 (Section 99 of the introduced bill).",
   "events": [
@@ -2091,12 +2106,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-12-01T00:05:58Z",
-   "run_id": "update-20261201-0005",
-   "rounds": 1
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 0
   },
-  "last_checked": "2026-12-01",
-  "last_changed": "2026-12-01",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-h-b-4705-ai-public-safety-and-child-protection-transparency-act",
    "section_name": "Pending, stalled and failed state bills"
@@ -2221,6 +2236,11 @@
     "field": "mechanism",
     "quote": "A civil penalty described in this Section shall be recovered in a civil action brought by the Attorney General.",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4705&GAID=18&DocTypeID=HB&LegId=165724&SessionID=114"
+   },
+   {
+    "field": "status",
+    "quote": "Rule 3-9(a) / Re-referred to Assignments",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3261&GAID=18&DocTypeID=SB&LegId=166031&SessionID=114"
    }
   ],
   "identifiers": {
@@ -2711,7 +2731,7 @@
     "text": "Would have taken effect Jan. 1, 2027; the bill failed, so it will not",
     "clause": "not enacted. Would have been effective Jan. 1, 2027",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    }
   ],
   "sources": [
@@ -9915,7 +9935,7 @@
     "text": "RAISE Act and SB 315 take effect",
     "clause": "RAISE and SB 315 are not effective until Jan 1, 2027",
     "inferred_year": false,
-    "scheduled": true
+    "scheduled": false
    }
   ],
   "sources": [
@@ -13844,12 +13864,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-27T00:05:47Z",
-   "run_id": "update-20261127-0005",
-   "rounds": 1
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 0
   },
-  "last_checked": "2026-11-27",
-  "last_changed": "2026-11-27",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "tags": {
    "updated_after_verification": false,
    "found_via": "author"
@@ -13862,13 +13882,13 @@
   "section": "B",
   "jurisdiction": "NC",
   "state": "NC",
-  "status": "pending",
+  "status": "failed",
   "title": "S 735 — AI Innovation Trust Fund",
   "short_name": "NC S 735 AI Innovation Trust Fund",
   "sponsor_text": "Sens. Salvador, Garrett and Murdock (primary sponsors)",
   "mechanism": "Would create the North Carolina Artificial Intelligence Innovation Trust Fund in the Department of Commerce (grants for AI companies, $750,000 appropriated for 2025-26) and, in the same part, duties modelled on California's vetoed SB 1047 for developers of covered models: before training, cybersecurity protections, full-shutdown capability, a written safety and security protocol implemented as written, retained five years, reviewed annually and published in redacted form to the Attorney General (G.S. 143B-472.83B(c)); pre-deployment assessment of critical-harm capability, test records and safeguards (83B(d)); a ban on use or release with an unreasonable risk of critical harm (83B(e)); an annual independent third-party compliance investigation (83B(g)); an annual signed statement of compliance to the Attorney General (83B(h)); safety incident reports within 72 hours (83B(i)); know-your-customer and shutdown duties for computing-cluster operators (83C); Attorney General enforcement with penalties tied to training compute cost (83D) (investigators and cluster operators: $25,000 first offense, $50,000 subsequent, $5,000,000 aggregate); whistleblower protections and an anonymous internal process (83E); Secretary of Commerce regulations and annual threshold updates (83)",
   "thresholds": "Covered model = an AI model the Secretary of Commerce identifies as warranting oversight, considering computing power, training cost, scope and foreseeable risks; covered model derivative includes fine-tuning with up to 3 x 10^25 operations costing over $10,000,000; computing cluster = at least 10^20 operations per second; critical harm = mass casualties from CBRN weapons, or mass casualties or at least $500,000,000 of damage from cyberattacks on critical infrastructure or autonomous crime-like conduct (G.S. 143B-472.83A(b))",
-  "status_text": "Status: Filed Mar 26, 2025, referred to Senate Rules and Operations, then withdrawn from that committee and re-referred to Appropriations/Base Budget the same day. As of Nov 12, 2026, the official record showed no later action; the 2025-2026 session was still open, so the bill remained pending. Its stated effective date, July 1, 2025, has passed.",
+  "status_text": "Status: Filed Mar 26, 2025, referred to Senate Rules and Operations, then withdrawn from that committee and re-referred to Appropriations/Base Budget the same day. As of Nov 12, 2026, the official record showed no later action; the 2025-2026 session was still open, so the bill remained pending. Its stated effective date, July 1, 2025, has passed. The 2025-2026 Session ended without the bill passing (LegiScan lists that session as adjourned and the 2027-2028 Session as begun, checked Jan 1, 2027); the last action on the NC Legislature's record is \"Re-ref Com On Appropriations/Base Budget\" (Mar 26, 2025).",
   "events": [
    {
     "date": "2025-03-26",
@@ -14017,6 +14037,11 @@
    {
     "field": "mechanism",
     "quote": "($5,000,000) in the aggregate for related violations.",
+    "source_url": "https://www.ncleg.gov/BillLookUp/2025/S735"
+   },
+   {
+    "field": "status",
+    "quote": "Re-ref Com On Appropriations/Base Budget",
     "source_url": "https://www.ncleg.gov/BillLookUp/2025/S735"
    }
   ],
@@ -21388,7 +21413,7 @@
   "sponsor_text": "Sen. Adam B. Schiff (D-CA)",
   "mechanism": "Beginning on the later of 180 days after enactment or the Director publishing the subsection (e) criteria and procedures, a covered developer may not deploy a frontier model, or a model the Director determines may materially increase risk of severe harm, until an independent evaluation is complete and the Director approves deployment.; After the transition period ends, a previously deployed model described in section 9(h)(1) may stay deployed only if the Director has determined under section 9(f) that it may be deployed; the bill does not name the party bound.; A frontier developer may not restrict communications with the Office or an assigned monitor on matters within their purview, retaliate against an employee or contractor for such communications or for giving information to the Director, limit required access, condition monitor findings, pay a monitor (other than the Fund assessment) or base pay on findings, or impose non-disclosure terms other than those the Director prescribes.; A frontier developer may not select, hire, compensate or terminate an independent verification organization for monitoring it under the Act without the Director's approval.; A covered developer may not deploy a model approved subject to a condition except in accordance with that condition.; An entity may not serve as an independent verification organization under the Act unless the Director has licensed it under the licensing process.; An officer or employee of the Office may not monitor, examine or evaluate a covered developer if, during the preceding 1-year period, the officer or employee was employed by that covered developer or an affiliate of it.; A frontier developer must file with the Director a frontier AI safety compliance plan describing how it will satisfy the section 4 standards, within 90 days after the later of the Director first promulgating those standards or the entity becoming a frontier developer.; A frontier developer must review its compliance plan at least annually and file with the Director any revised plan resulting from the review.; A frontier developer must implement and comply with its plan as filed, including each threshold, mitigation, notification point and pause condition in it, until a revised or corrected plan is filed.; If its plan does not satisfy the conformance criteria, a frontier developer must file a corrected plan within 60 days after receiving the Director's findings letter.; Each frontier developer's compliance plan must, at a minimum, identify a senior officer responsible for implementing it and describe how the developer carries out, as of submission, or intends to carry out the activities listed in Sec. 5(b)(2).; The plan must describe how the developer handles: standards and best practices; risk thresholds for each category of risk of severe harm; mitigations and when it notifies the Director; pre-deployment and internal-use review, including conditions to pause development, internal use or deployment; third-party assessment; plan updates; cybersecurity; critical safety incident response; internal-use risk; checks for evasion or deception of the developer or any assigned monitor; and, if applicable, using AI models to monitor other models.; Each frontier developer must be subject to continuous embedded monitoring by its assigned monitor throughout frontier development activity.; Each frontier developer must give its assigned monitors continuous access, including to relevant models, personnel, records, training and post-training systems, evaluations and results, evaluation environments, logs, incident records, cybersecurity and weight-security systems, AI agents and tools, and relevant internal governance processes.; A covered developer seeking to deploy a model described in section 9(a) must submit an evaluation request to the Director and, if it is a frontier developer, to each of its assigned monitors, following the published procedures.; If a previously deployed model under evaluation is materially modified, has its capabilities or access conditions materially expanded, or gets a successor version subject to section 9(a), the covered developer must meet the pre-deployment evaluation requirements before deploying the modified or successor model.; Except where subparagraph (B) applies, each assigned monitor must maintain a resident monitoring team of not fewer than 2 personnel continuously assigned to the frontier developer, with a regular physical presence, to the extent reasonably necessary, at its facilities where development, evaluation, monitoring or risk-management occur.; Each assigned monitor must, for its assigned frontier developer, review material frontier model development, verify compliance with the section 4 standards and the section 5 plan, inspect training and evaluation environments, test or oversee testing of significant model capabilities, monitor internal use, identify deficiencies, report critical safety incidents, and promptly escalate evidence of imminent risk of severe harm that may require emergency intervention.; Each assigned monitor must submit to the Director and its assigned frontier developer, within 30 days after each calendar quarter, a comprehensive report on the developer's activities that includes the contents listed in clauses (i) to (viii) of the bill (such as risk assessments, automated-R&D assessment, and compliance findings).; If an assigned monitor determines that a material safety or compliance deficiency exists, a prior corrective action is no longer adequate or a prior finding is no longer valid, it must send the Director an out-of-cycle report with recommended remedial action within 7 days.; A model deployed before the applicability date that would otherwise need evaluation may stay deployed until the earlier of 180 days after that date or the Director's written determination, and must undergo the evaluation; the bill does not name the party bound.; If a critical safety incident poses an imminent or ongoing risk of death or serious bodily injury, or an imminent, ongoing or materialized threat to national security, public health or public safety, the covered developer must, as soon as practicable and within 24 hours, report it to the Director and disclose it and emergency-response information to each Federal, State or local authority with jurisdiction over the harm and, where needed to prevent or mitigate harm, to affected system, network or critical-infrastructure owners or operators.; Except for urgent incidents under subparagraph (B), a covered developer must report any critical safety incident involving its AI model to the Director within 72 hours after determining it occurred or learning facts sufficient to establish a reasonable belief that it occurred.; A covered developer that makes a critical safety incident report must supplement it as additional relevant facts become known to the developer.; An assigned monitor that becomes aware of a critical safety incident involving its assigned frontier developer must report it to the Director within 24 hours if it poses an imminent risk of death or serious bodily injury, or within 72 hours if it does not, counted from learning facts sufficient to establish a reasonable belief.; A frontier developer must publicly disclose the non-confidential portions of each plan it files, on its public website and through the Office database, within 30 days after filing.; A frontier developer may keep a confidential annex of sensitive plan details, but must provide the Director an unredacted copy of its plan upon request.; The public version of a frontier developer's plan must include a description of the character and justification of any redaction or omitted material.; An entity must register with the Office as a covered developer not later than 30 days after it qualifies as a covered developer.; An entity that intends to start training or substantial post-training of a model reasonably anticipated to be a frontier model must give the Director confidential advance notice at least 30 days before starting, unless it is already under continuous embedded monitoring under section 8.; A frontier developer must retain each superseded unredacted version of its compliance plan for not fewer than 5 years.; While an objection to a covered request is pending, the covered developer must preserve, and not alter or dispose of in a way that would impair compliance if the request is upheld, the models, weights, logs, records and other materials that are the subject of the objection.; The Director, with technical support from CAISSI, must promulgate minimum safety and security standards applicable to frontier developers and frontier development activity.; At least annually after the initial standards, the Director must review and, as necessary, update the minimum safety and security standards.; The Director's minimum standards must address, at a minimum, risk assessment and mitigation, weight and infrastructure security, training and testing-environment security, model-to-model communications, agentic and autonomous behavior, incident detection and response, internal use, and deployment measures against misuse.; The Director must review the frontier model definition within 180 days after enactment and at least every 180 days after, and if appropriate may, by notice and comment rulemaking, adjust, supplement or replace it with objective and administrable technical, capability or risk criteria.; The Director must review the covered developer definition within 180 days after enactment and at least every 365 days after, and if appropriate may adjust it by notice and comment rulemaking to account for changes in the cost and structure of AI development.; The Director must, by regulation, set criteria under which a frontier developer ceases to be one because of inactivity in frontier development.; The Director must, by rule, establish a process for entities to apply to be licensed as independent verification organizations.; The Director must, by rule, establish a formula for the assessments each frontier developer pays to the AI Monitoring Fund, taking into account developer size, the number of assigned monitors required and other factors related to oversight costs.; The Director, with CAISSI's technical support, must by rule establish and publish the criteria for required evaluations, evaluation requests and deployment approval, and procedures for submitting evaluation reports and issuing determinations.; Within 180 days after enactment, the Director must promulgate rules covering registration and periodic reporting, advance notice, incident reporting, automated-R&D reporting, IVO licensing and the assessment formula, developer status determinations, minimum standards, IVO assignment, compliance plans, embedded monitoring, pre-deployment evaluation, and security controls and non-disclosure terms.; The AI Assurance Office must administer and enforce the Act, including receiving reports, licensing, assigning and supervising independent verification organizations, investigating critical safety incidents and for-cause examinations with power to demand information, issuing corrective-action orders to covered developers, and using enforcement and emergency authorities.; CAISSI must serve as the technical standards and evaluation body and develop criteria to classify frontier models, safety and security standards and standardized evaluation methods and benchmarks for covered developers, and pre-deployment screening methods.; The Director must establish and maintain a centralized, publicly searchable database of the public versions of frontier AI safety compliance plans within 180 days after enactment.; The Director must review each complete compliance plan and issue a written result within 60 days after receipt; the review checks only that the plan has each required element and satisfies each minimum standard in effect.; The Director must review each critical safety incident report made under section 6(b).; The Director must investigate a critical safety incident if there is a reasonable basis to believe a material model failure remains unresolved or may recur, the incident may reflect a material violation of the Act, or material factual gaps prevent those determinations.; In an incident investigation, the Director may require from a covered developer information reasonably necessary for it, including logs, evaluation results, incident-response and security records, access to relevant models and systems, interviews with personnel and a root-cause analysis.; At least once each calendar year the Director must publish a report on trends in automation of AI research and development across covered developers, in a form that does not identify any covered developer or disclose information exempt under section 3(c)(1).; The Director must make each public-form summary submitted under section 6(a)(3)(G)(iv) available to the public within 30 days after receiving the report.; The Director may suspend or revoke an independent verification organization's license if it fails a professional or technical standard, knowingly falsifies or conceals material information, has an impairing conflict of interest, keeps inadequate documentation, shows conduct calling its integrity, objectivity or competence into question, or has a material cybersecurity deficiency.; The Director must assign one or more independent verification organizations to a frontier developer to carry out embedded monitoring for specified risk domains or functions, subject to the Office's interim monitoring role in paragraph (5).; If a frontier developer refuses, limits or conditions required monitor access, the Director may apply to a U.S. district court for a warrant authorizing that access.; The Director must determine whether a model satisfies the applicable Federal requirements for deployment, including the published criteria, and may approve deployment subject to conditions.; The Director must issue a written determination on whether the model may be deployed within 30 days after receiving the evaluation report.; The Director may order a frontier developer to implement corrective actions tied to monitor recommendations or the Director's incident findings, but only on written findings that the actions are reasonably necessary to prevent or materially reduce risk of severe harm or security risk, the developer failed to implement recommendations or remedy a condition, and no feasible, materially less burdensome alternative would give comparable protection.; Before issuing a corrective action order, the Director must give the frontier developer notice and not less than 14 days to respond in writing, and request and consider the assigned monitor's views on each proposed action.; On a written finding that an imminent risk of severe harm exists and delay would materially impair prevention or containment, the Director may order a frontier developer to implement corrective actions or cease activities, to the extent reasonably necessary to avert or materially reduce the risk.; Before issuing an emergency order, the Director must give notice and an opportunity to cure, unless the Director determines in writing that the imminence of the risk forecloses it, and serves that determination and its basis with the order.; The Director may issue an emergency order to a covered developer that is not a frontier developer.; In an emergency order the Director may halt or limit training, testing, internal use or deployment of a model; require isolation or containment; remove network, tool, credential or external-system access; require mitigations or more independent evaluation; restrict transfer of model weights; require preservation of models, logs and evidence; or restrict or recall deployment if necessary to address the identified risk.; The Director must publish each section 10 order and each continuation, narrowing or rescission, with redactions necessary to protect trade secrets, cybersecurity, public safety or national security or to comply with Federal law, and describe the character and justification of any redaction.; If an assigned monitor recommends specific action in a report, the Director must, within 45 days after receiving it, determine whether to issue a corrective action order and state in writing the reasons for any determination not to issue one.; Each covered developer must submit to the Director, within 45 days after each calendar quarter, a report on significant models under development, major training activity, aggregate computing resources and expenditures, material changes in safety and security practices, anticipated significant external deployments, and other information needed to determine frontier developer status.; The quarterly report to the Director must also cover the covered developer's use of AI systems to automate AI research and development in the period, with category-by-category measures and a public-disclosure summary as set out in clauses (i) to (iv) of the bill.; A covered developer must submit a confidential report to the Director describing a material shift in its use of AI systems to automate AI research and development, with related measures and its response, within 4 business days after the earlier of discovering it or the date its internal monitoring reasonably should have revealed it.; Each frontier developer must pay an annual assessment under the Director's formula, which is deposited into the AI Monitoring Fund.; A frontier developer must notify the Director of any bona fide conflict, security or competence concern about the independent verification organization assigned to it.; A covered developer must comply with any portion of a covered request to which it makes no objection.; An order under section 10 binds the frontier developer, each affiliate, successors and assigns, and any person that, with actual notice of the order, acts in concert or participation with them in an activity the order restricts.; A licensed independent verification organization must notify the Director within 30 days of any material change affecting its qualifications, ownership, funding, conflicts of interest, technical capacity or independence.; A recipient of information disclosed for official use under Sec. 3(c)(2)(A) must protect it from public disclosure and further dissemination except as authorized for official use.",
   "thresholds": "A frontier developer is an entity that, in the preceding 2 years, trained or began training a frontier model (or one reasonably anticipated to be one at the start of training), or that intends to begin training a model reasonably anticipated to be a frontier model.; A covered developer is a frontier developer, or an entity that, together with any affiliate, has incurred not less than $100,000,000 in aggregate expenditures on training, post-training, or development of a single AI model; the Director reviews this definition under subparagraph (B).; A frontier model is an AI model trained using not fewer than 10^26 integer or floating-point operations of computing resources, counting initial training and later fine-tuning, reinforcement learning or other substantial modification; the Director may adjust the definition under subparagraph (B).; To be licensed, an applicant must demonstrate competence: risk-assessment expertise, sufficient technical personnel (including biological and cybersecurity expertise where relevant), benchmarks and methods, documented procedures, capacity to protect model weights and sensitive information, and documentation of its findings.; To be licensed, an applicant must show policies ensuring independence: no relationship with a covered developer that would reasonably be expected to impair independence, no job-seeking with an assessed developer during or for 1 year after an assessment, no assignment of anyone employed by the developer in the preceding year on the subject matter, and freedom from developer control.; To be licensed, an applicant must disclose all material sources of funding and revenue, any material financial or business relationship with an AI developer or its affiliate, any conflict of interest of its personnel or leadership, and other information the Director requires to assess independence.; A critical safety incident is any of: (A) unauthorized access to, change of or exfiltration of unreleased model weights; (B) a model or system materially contributing to death, serious bodily injury or substantial property harm, or giving weapon assistance outside an evaluation or red-team exercise; (C) a model defeating a material control on its access, shutdown or monitoring; (D) a model materially contributing to damage to or unauthorized access to critical-infrastructure systems; (E) an unconsented or out-of-scope cyberattack by a model; (F) failure of a material control creating a substantial likelihood of (A)-(E); (G) any other incident the covered developer identifies, or reasonably should identify, as bearing materially on a risk of severe harm, a security risk, or a threat to national security, public health or public safety; (H) anything the Director designates by regulation.; A risk of severe harm is a reasonably foreseeable and material risk that a covered developer's model will materially contribute, in a single incident or course of conduct, to severe harm because the model gives expert-level CBRN weapon help; acts without meaningful human oversight in cyberattacks or murder, assault, extortion or theft; evades developer or user control; automates AI research without meaningful human oversight in a way that materially reduces the developer's ability to assess or control a resulting model; or does other Director-defined comparable behavior. Subparagraph (B) exclusions apply.; Severe harm is harm that is a serious threat to public health, public safety or U.S. national security, including death or serious bodily injury to multiple individuals, more than $1,000,000,000 in damage to or loss of property, significant damage to critical infrastructure, or comparable harm.; To deploy is to make an AI model, its capabilities or its model weights available in interstate or foreign commerce to a third party for use, modification, copying or combination with other software, including through an API or other access; subparagraph (B) excludes some cases.; Frontier development activity includes a frontier developer's training, post-training, evaluation, testing, internal use or substantial modification of a frontier model, a model reasonably anticipated to become one, or another model or system that shows Director-specified safety-relevant behaviors or is materially involved in developing, evaluating, securing or controlling a frontier model.; An assigned monitor is an independent verification organization assigned by the Director under section 7(c) to perform the section 8 embedded monitoring, and also includes the Office for a frontier developer and a risk domain or function the Office monitors under section 7(c)(5).; An independent verification organization is an entity federally licensed under section 7 to conduct AI monitoring, evaluation, audit or verification activities.. Excludes: A risk arising solely from model output that is otherwise publicly accessible in a substantially similar form from another source, or solely from lawful activity of the Federal Government, is not a risk of severe harm.; Making a model, its capabilities or its weights available to a third party for the primary purpose of developing or evaluating that model is not deployment.",
-  "penalties": "Any person that violates the Act, a rule under it or a lawful order of the Office is subject to a civil penalty of not more than $1,000,000 per violation, which the Attorney General may recover in a civil action in a U.S. district court.; For a continuing violation, each day the violation continues is a separate violation.; The Director may investigate any violation and enforce the Act, including by requiring production of records and information, administering oaths, issuing subpoenas, conducting investigations and Federal examinations or directing supplemental monitor procedures, and referring matters to the Attorney General for civil enforcement.; No civil penalty accrues for failing to comply with a Director subpoena while a good-faith challenge to it is pending.; An inadvertent filing error or omission that the covered developer corrects within 30 days after it discovers or reasonably should have discovered it is not a violation, unless it concealed a risk of severe harm, a security risk or a critical safety incident, or the developer already had notice of an investigation or inquiry into the affected information.; No civil penalty may be imposed for failing to comply with the part of a covered request that is the subject of a good-faith objection until the Director has issued a determination and, if a petition is timely filed, the court has ruled.; Any unpaid assessment of a frontier developer is a debt to the United States, subject to section 3717 of title 31, United States Code, and may be recovered in a civil action brought by the Attorney General.; An emergency order takes effect on service and expires 90 days later unless the Director, after notice and not less than 15 days to respond, continues it in whole or in part on the findings required under paragraph (1).; Violations subject to the civil penalty include failing to register or file, developing a model without required monitoring, denying or obstructing access (other than by good-faith objection), knowing or material misrepresentation, failing to report a critical safety incident on time, deploying in violation of section 9, violating a corrective or emergency order, and failing to comply with the section 5(f) plan.",
+  "penalties": "Any person that violates the Act, a rule under it or a lawful order of the Office is subject to a civil penalty of not more than $1,000,000 per violation, which the Attorney General may recover in a civil action in a U.S. district court.; For a continuing violation, each day the violation continues is a separate violation.; The Director may investigate any violation and enforce the Act, including by requiring production of records and information, administering oaths, issuing subpoenas, conducting investigations and Federal examinations or directing supplemental monitor procedures, and referring matters to the Attorney General for civil enforcement.; No civil penalty accrues for failing to comply with a Director subpoena while a good-faith challenge to it is pending.; An inadvertent filing error or omission that the covered developer corrects within 30 days after it discovers or reasonably should have discovered it is not a violation, unless it concealed a risk of severe harm, a security risk or a critical safety incident, or the developer already had notice of an investigation or inquiry into the affected information.; No civil penalty may be imposed for failing to comply with the part of a covered request that is the subject of a good-faith objection until the Director has issued a determination and, if a petition is timely filed, the court has ruled.; Any unpaid assessment of a frontier developer is a debt to the United States, subject to section 3717 of title 31, United States Code, and may be recovered in a civil action brought by the Attorney General.; An emergency order takes effect on service and expires 90 days later unless the Director, after notice and not less than 15 days to respond, continues it in whole or in part on the findings required under paragraph (1).; Violations subject to the civil penalty include failing to register or file, developing a model without required monitoring, denying or obstructing access (other than by good-faith objection), knowing or material misrepresentation, failing to report a critical safety incident on time, deploying in violation of section 9, violating a corrective or emergency order, and failing to comply with the section 5(f) plan. Penalty factors: severity, duration, degree of risk of severe harm, developer size, prior violations, remediation speed.",
   "status_text": "Introduced / status: Dec 3, 2026; Read twice and referred to the Committee on Commerce, Science, and Transportation (Dec 3, 2026)",
   "signed_text": null,
   "effective_text": "The compliance plan filing duty runs 90 days after the later of the Director first promulgating section 4 standards or the entity becoming a frontier developer.; The pre-deployment evaluation requirement applies beginning on the later of 180 days after the date of enactment or the date the Director publishes the criteria and procedures under section 9(e); the bill does not state the enactment date.; The registration duty runs 30 days after an entity qualifies as a covered developer.",
@@ -21408,6 +21433,11 @@
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856",
     "kind": "primary",
     "retrieved_at": "2026-12-14T16:52:24Z"
+   },
+   {
+    "label": "Bill text (official)",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856/text",
+    "kind": "primary"
    }
   ],
   "confidence": {
@@ -21895,51 +21925,6 @@
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
    },
    {
-    "field": "penalties",
-    "quote": "Any person that violates this Act, a rule promulgated under this Act, or a lawful order of the Office shall be subject to a civil penalty of not more than $1,000,000 per violation, which the Attorney General may recover in a civil action in an appropriate United States district court.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "For a continuing violation of this Act, a rule promulgated under this Act, or a lawful order of the Office, each day during which the violation continues shall constitute a separate violation.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "The Director shall have the authority to investigate any violation of and enforce this Act, including by-- (1) requiring production of any record, report, framework, audit material, or other information reasonably necessary to determine compliance or investigate a violation; (2) administering oaths or affirmations and issuing subpoenas requiring testimony or production of evidence; (3) conducting investigations; (4) conducting a Federal examination or directing supplemental procedures by an assigned monitor; and (5) referring matters to the Attorney General for civil enforcement.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "No civil penalty shall accrue for failure to comply with a subpoena issued pursuant to the authority granted under subsection (a) during the pendency of a good-faith challenge to the subpoena.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "An inadvertent error or omission in a registration, notice, report, plan, or other filing under this Act that the covered developer corrects by an amended filing not later than 30 days after the date on which the covered developer discovers or reasonably should have discovered the error or omission shall not be treated as a violation of this Act, unless-- (A) the error or omission concealed a risk of severe harm, a security risk, or a critical safety incident; or (B) before the correction, the covered developer had notice of an investigation, examination, or inquiry by the Office or an assigned monitor specifically concerning the accuracy or completeness of the information affected by the error or omission.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "No civil penalty may be imposed under subsection (c) for a failure to comply with the portion of a covered request that is the subject of an objection made in good faith under paragraph (2) of this subsection until-- (I) the Director has issued a determination under paragraph (3); and (II) if a petition is timely filed under paragraph (4), the court has ruled on the petition.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "Any unpaid assessment of a frontier developer under this subsection-- (A) shall be a debt to the United States, subject to section 3717 of title 31, United States Code; and (B) may be recovered in a civil action brought by the Attorney General.",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "An emergency order under this subsection shall take effect upon service on the frontier developer and expire 90 days after such service unless, after providing the frontier developer notice and not less than 15 days to respond in writing, the Director continues the emergency order in whole or in part upon the findings required under paragraph (1).",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
-    "field": "penalties",
-    "quote": "Violations subject to a civil penalty under paragraph (1) include-- (i) failing to register or file any material as required under this Act, a rule promulgated under this Act, or a lawful order of the Office; (ii) developing an artificial intelligence model without monitoring required under this Act; (iii) denying or obstructing access of the Office or an assigned monitor, other than through an objection made in good faith under subsection (d); (iv) making a knowing or material misrepresentation to an independent verification organization, the Office, or CAISSI; (v) failing to report a critical safety incident within the applicable timeframe required under section 6; (vi) deploying an artificial intelligence model in violation of section 9; (vii) violating a corrective action order issued by the Director under section 10(a); (viii) violating an emergency order issued by the Director under section 10(b); and (ix) failing to implement or comply with a frontier artificial intelligence safety compliance plan as required under section 5(f).",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
-   },
-   {
     "field": "effective_text",
     "quote": "Not later than 90 days after the later of the date on which the Director first promulgates standards under section 4 or the date on which an entity becomes a frontier developer,",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
@@ -22033,6 +22018,21 @@
     "field": "section",
     "quote": "(i) during the preceding 2 years, has trained or initiated the training of an artificial intelligence model that satisfies, or at the commencement of training was reasonably anticipated to satisfy, the definition of the term ``frontier model''; or (ii) intends to commence training of an artificial intelligence model reasonably anticipated to satisfy the definition of the term ``frontier model''.",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
+   },
+   {
+    "field": "penalties",
+    "quote": "In determining the amount of a civil penalty under paragraph (1) for a violation of",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856/text"
+   },
+   {
+    "field": "penalties",
+    "quote": "the court shall consider--",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856/text"
+   },
+   {
+    "field": "penalties",
+    "quote": "the degree of risk of severe harm created or increased by the violation",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856/text"
    }
   ],
   "origin": "automated",
@@ -22049,12 +22049,12 @@
   },
   "verification": {
    "method": "agent",
-   "checked_at": "2026-12-14T16:53:03Z",
-   "run_id": "run-20261214-1651-30b7",
-   "rounds": 3
+   "checked_at": "2027-01-01T00:06:10Z",
+   "run_id": "update-20270101-0006",
+   "rounds": 1
   },
-  "last_checked": "2026-12-14",
-  "last_changed": "2026-12-14",
+  "last_checked": "2027-01-01",
+  "last_changed": "2027-01-01",
   "duties": {
    "framework": {
     "value": "yes",

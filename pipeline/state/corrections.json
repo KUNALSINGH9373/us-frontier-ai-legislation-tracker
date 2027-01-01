@@ -1,6 +1,6 @@
 {
  "_note": "Self-correction state (correct/run.mjs): the text each entry was last checked against and the outcome. Do not edit by hand.",
- "last_run": "2026-12-14",
+ "last_run": "2027-01-01",
  "items": {
   "h-r-9925-frontier-act": {
    "text_sha": "23c093a5a52488c819a4ad60817deb064bb466e07952e88856f36d542bf764e5",
@@ -465,6 +465,32 @@
    "outcome": "clean",
    "retry": false,
    "retries": 0
+  },
+  "ca-ab-1": {
+   "text_sha": "ec887a4a4ea96bbb99ac9ce84146a5639d8facd10927e4f9a25c95c781cee028",
+   "text_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1",
+   "checked_at": "2027-01-01",
+   "outcome": "clean",
+   "retry": false,
+   "retries": 0
+  },
+  "ca-sb-27": {
+   "text_sha": "c1e0d34f47e9db4601c001e873529b65c70182e52424c9c69e9468e7cc03d28c",
+   "text_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27",
+   "checked_at": "2027-01-01",
+   "outcome": "rejected",
+   "retry": true,
+   "retries": 1,
+   "reason": "not confirmed: SOURCE shows \"10^26 10^25\" with no markup indicating which figure is struck and which inserted, so the claim that 10^26 is struck and 10^25 inserted is not stated in SOURCE; fixing the threshold at 10^25 is an unsupported inference."
+  },
+  "s-5856-monitor-act": {
+   "text_sha": "6b284ce0f6d442807523a22ca86801811e044f7821185f534d79c0d6ab63ce89",
+   "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856/text",
+   "checked_at": "2027-01-01",
+   "outcome": "corrected",
+   "retry": false,
+   "retries": 0,
+   "reason": "code check: the new text adds duty wording (\"required\") that no evidence quote contains; figures the new text adds or uses again that no evidence quote contains: 10"
   }
  }
 }
