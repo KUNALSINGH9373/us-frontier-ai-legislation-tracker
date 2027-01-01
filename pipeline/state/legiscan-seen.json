@@ -6003,12 +6003,12 @@
  },
  "2045328": {
   "verdict": "no",
-  "reason": "Baby Olivia Act is a child-related bill with no AI or computing connection shown in title",
+  "reason": "Baby Olivia Act; no AI or computing connection in title",
   "title": "Enact the Baby Olivia Act",
   "state": "OH",
   "number": "HB485",
-  "hash": "616599c4ded14679a7429e24df4bfe82",
-  "checked_at": "2026-12-02T21:42:49Z"
+  "hash": "139540ddc70eb5d1683910dff45a3086",
+  "checked_at": "2027-01-01T22:20:15Z"
  },
  "2045357": {
   "verdict": "other_jurisdiction",
@@ -20856,6 +20856,15 @@
   "hash": "d109464cc033e56e344520c610c96ba0",
   "checked_at": "2026-12-16T00:09:52Z"
  },
+ "2169315": {
+  "verdict": "no",
+  "reason": "voter information list requirements; elections, no AI connection",
+  "title": "Revise statewide voter information list requirements",
+  "state": "MT",
+  "number": "SB121",
+  "hash": "a23dc1a38bd710f8a64ad4ec29150528",
+  "checked_at": "2027-01-01T22:20:15Z"
+ },
  "2169461": {
   "verdict": "other_jurisdiction",
   "title": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
@@ -21103,5 +21112,13 @@
   "number": "HB11580",
   "hash": "0d3951b804b9e72da690e185ad1bb8cc",
   "checked_at": "2026-12-24T16:18:33Z"
+ },
+ "2173320": {
+  "verdict": "other_jurisdiction",
+  "title": "To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes.",
+  "state": "US",
+  "number": "HB11639",
+  "hash": "6060cb049381d663f11fba059e6b5ebd",
+  "checked_at": "2027-01-01T22:20:15Z"
  }
 }
