@@ -2254,19 +2254,19 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-12-01T00:05:58Z",
+   "checked_at": "2027-01-01T08:06:19Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "9f5d0759c1f642f39cf8e5c3e4ab85de56cb438dacadb5def53c163566858e64"
+   "basis_sha256": "5ba8dc37fdfeb36b8b09e7998026467492b49039926d7a81ca2e8b73e9390def"
   },
+  "summary_line": "Would have required large frontier AI developers and large chatbot providers to publish safety and child-protection plans and report safety incidents to the Attorney General.",
   "thirty_seconds": {
-   "a": "Large frontier developers (at least $500,000,000 annual revenue) and large chatbot providers (at least $25,000,000 annual revenue, 1M monthly users, accessible by minors).",
-   "b": "Publish a public safety and child protection plan, report incidents to the Attorney General within 15 days, and get a yearly third-party audit (frontier developers).",
-   "c": "Civil penalties of up to $1,000,000 per violation for frontier developers and $50,000 for chatbot providers, recovered by the Attorney General."
+   "a": "Large frontier developers (at least $500,000,000 annual revenue) and large chatbot providers (at least $25,000,000 annual revenue). The bill stalled and did not pass.",
+   "b": "Publish a public-safety and child-protection plan, and report critical safety incidents to the Attorney General within 15 days. Large frontier developers would also get yearly third-party audits.",
+   "c": "Civil penalties of up to $1,000,000 per violation for frontier developers and $50,000 for large chatbot providers, recovered in a civil action by the Attorney General."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  },
-  "summary_line": "Would require large frontier AI developers and large chatbot providers to publish safety plans, report serious incidents to the Attorney General, and face civil penalties."
+  }
  },
  {
   "id": 11,
@@ -10274,9 +10274,9 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-27T12:05:56Z",
+   "checked_at": "2027-01-01T08:06:19Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "f5ceff3d7ccd40a3034d76ddf2fe99e39c35c61760eb4fa13531646c2c56727b"
+   "basis_sha256": "f1c8c58f7ad51838189e4ff644a3784d0de8efaa1f363b86a8284a7943a3c55d"
   },
   "claims": [
    {
@@ -10295,18 +10295,6 @@
     "note": "No ruling on the merits is recorded; the preliminary-injunction motion has not yet been filed."
    }
   ],
-  "summary_line": "Challenges Colorado's algorithmic-discrimination law SB 24-205 as xAI sues to block it, with the Justice Department joining the suit.",
-  "thirty_seconds": {
-   "a": "X.AI LLC sued Colorado (Weiser) in federal court in Colorado; the Justice Department's Civil Rights Division intervened on April 24, 2026.",
-   "b": "xAI challenges Colorado SB 24-205, an algorithmic-discrimination law, on First Amendment, Equal Protection and dormant Commerce Clause grounds. It is not a frontier AI law.",
-   "c": "Paused. The court approved a joint agreement on April 27, 2026 barring enforcement and pausing deadlines. The legislature replaced the law with SB 26-189 on May 14, 2026."
-  },
-  "key_facts": {
-   "court": "D. Colo.",
-   "plaintiff": "X.AI LLC",
-   "defendants": "Weiser"
-  },
-  "display_name": "X.AI v. Weiser: xAI's challenge to Colorado's AI discrimination law",
   "evidence": [
    {
     "field": "events",
@@ -10328,7 +10316,12 @@
    "external": {
     "courtlistener_docket": "73171074"
    }
-  }
+  },
+  "key_facts": {
+   "court": "D. Colo.",
+   "plaintiff": "X.AI LLC"
+  },
+  "summary_line": "Challenged Colorado's SB 24-205 algorithmic-discrimination law; xAI sued, DOJ joined, and the case was dismissed in December 2026 after the law was repealed and replaced."
  },
  {
   "id": 68,
@@ -14008,9 +14001,9 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-27T00:05:47Z",
+   "checked_at": "2027-01-01T08:06:19Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "52693ff259119c43f97fbec36090bf5b76a6128deddf7570bc0837c6470f91c0"
+   "basis_sha256": "47616c643b86548c19d9cd238304e75363b0ab660f374cc48b49010967e9fd03"
   },
   "identifiers": {
    "session": "2025-2026 Session",
@@ -14042,16 +14035,15 @@
     "source_url": "https://www.ncleg.gov/BillLookUp/2025/S735"
    }
   ],
-  "summary_line": "Would create an AI Innovation Trust Fund in the Department of Commerce and impose safety, testing, reporting and shutdown duties on developers of covered AI models.",
+  "summary_line": "Would have created an AI Innovation Trust Fund in the Department of Commerce and set SB 1047-style safety duties for developers of covered AI models.",
   "thirty_seconds": {
-   "a": "Developers of covered AI models, which the Secretary of Commerce identifies, plus computing-cluster operators and third-party investigators.",
-   "b": "Developers would need a written safety protocol, shutdown capability, an annual independent audit, a signed compliance statement, and safety incident reports within 72 hours.",
-   "c": "The Attorney General could seek civil penalties of up to 5% of training compute cost for a first violation and 15% for later ones, plus injunctions and damages."
+   "a": "Developers of covered AI models, as identified by the Secretary of Commerce, and operators of computing clusters of at least 10^20 operations per second.",
+   "b": "Developers would have had to adopt a written safety protocol, keep a full-shutdown capability, get an annual third-party audit, and report safety incidents within 72 hours.",
+   "c": "The Attorney General could have sought civil penalties of up to 5% of training compute cost for a first violation and 15% for later ones, plus injunctions and damages."
   },
   "key_facts": {
    "enforced_by": "Attorney General"
-  },
-  "display_name": "North Carolina AI Innovation Trust Fund and safety duties for AI developers"
+  }
  },
  {
   "id": 102,
