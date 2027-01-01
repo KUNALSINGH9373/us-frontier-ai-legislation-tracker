@@ -5200,10 +5200,10 @@
    "checked_at": "2026-10-26T17:18:08Z"
   },
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-26T12:30:00Z",
-   "reviewer": "manual update 26 Nov 2026",
-   "basis_sha256": "1105f8d389e904b6e920359c46e73dbd80db232e9e5a120d3abf3ee55d26d925"
+   "method": "agent",
+   "checked_at": "2027-01-01T04:06:13Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "ae310bfd611a2ab29ca9a44afcdd8eb4c12875407a17f64145adbb7ebe5b16de"
   },
   "evidence": [
    {
@@ -5232,18 +5232,18 @@
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9925"
    }
   ],
-  "summary_line": "Would require frontier AI developers to publish safety frameworks, report incidents and undergo audits, and let Commerce restrict models posing imminent catastrophic risk.",
-  "thirty_seconds": {
-   "a": "Developers of frontier models trained with more than 10^26 operations. Audits and frameworks apply to large developers; very large developers also need an independent verifier.",
-   "b": "Publish a safety framework and transparency reports, register, get audited, and report incidents to the Under Secretary of Commerce within 72 hours.",
-   "c": "Civil penalties up to $1,000,000 per violation, and up to $10,000,000 for breaching an emergency order. A willful breach could mean up to 10 years in prison."
-  },
   "record_facts": {
    "cosponsors": {
     "count": 12,
     "as_of": "2026-12-15",
     "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9925"
    }
+  },
+  "summary_line": "Would require frontier AI developers to report incidents and larger ones to publish safety frameworks and get audited, and would let Commerce restrict models posing imminent catastrophic risk.",
+  "thirty_seconds": {
+   "a": "All frontier developers (models trained with more than 10^26 operations) have some duties. Large and very large developers, set by revenue and AI spending, have more.",
+   "b": "Report incidents within 72 hours. Large developers publish a safety framework, get an annual audit and register. Very large ones also retain a licensed independent verifier.",
+   "c": "Civil penalties up to $1,000,000 per violation, and up to $10,000,000 for breaking an emergency order. A willful breach of such an order would be a crime, up to 10 years in prison."
   }
  },
  {
@@ -9705,20 +9705,11 @@
    "permalink": "https://usfrontierlaw.com/#rec-executive-order-14434-inaugurating-the-era-of-super-intelligence-u",
    "section_name": "Executive actions"
   },
-  "summary_line": "Directs the executive branch to use the terms \"Super Intelligence\" and \"SI\" in place of \"Artificial Intelligence\" and \"AI\" in official, non-statutory documents.",
-  "thirty_seconds": {
-   "a": "The executive branch, and the Assistant to the President for Science and Technology, who must propose legislative language on a federal definition.",
-   "b": "Agencies must use \"Super Intelligence\" and \"SI\" instead of \"Artificial Intelligence\" and \"AI\" in correspondence, websites and reports, to the maximum extent permitted by law.",
-   "c": "It changes no obligation on developers. It leaves existing regulations, Presidential actions, contracts and grants unchanged, and has no safety, testing or licensing provisions."
-  },
-  "key_facts": {
-   "lead_agencies": "Assistant to the President for Science and Technology"
-  },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-12T08:05:45Z",
+   "checked_at": "2027-01-01T04:06:13Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "199ceabc6cfaa1a797e14f0c1796f083f02a4c4fd93c4f2c282c95723f709608"
+   "basis_sha256": "099d5ac0dfd368ef8cf9ea051fb11eb84d1cf55e42a0ffed393906ff202c7d32"
   },
   "exec_checklist": {
    "binding": {
@@ -9787,7 +9778,15 @@
     "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
    }
   ],
-  "display_name": "Executive Order 14434: renaming AI \"Super Intelligence\" in federal documents"
+  "summary_line": "Directs the executive branch to use \"Super Intelligence\" and \"SI\" instead of \"Artificial Intelligence\" and \"AI\" in official communications and documents.",
+  "thirty_seconds": {
+   "a": "The executive branch, plus the Assistant to the President for Science and Technology, who must propose legislative language within 60 days.",
+   "b": "Use \"Super Intelligence\" and \"SI\" in place of \"Artificial Intelligence\" and \"AI\" in official correspondence, websites, reports and other non-statutory documents, to the maximum extent permitted by law.",
+   "c": "No. It imposes no duties or penalties on private companies and only addresses terminology used within the executive branch."
+  },
+  "key_facts": {
+   "lead_agencies": "Assistant to the President for Science and Technology"
+  }
  },
  {
   "id": 63,
@@ -10501,24 +10500,11 @@
     "courtlistener_docket": "72379655"
    }
   },
-  "summary_line": "Anthropic challenges its federal supply-chain-risk designation and related measures; the court granted summary judgment largely for Anthropic and the government has appealed.",
-  "thirty_seconds": {
-   "a": "Anthropic PBC sued the U.S. Department of War and many other federal agencies and named officials.",
-   "b": "It challenges a \"supply chain risk\" designation under § 3252, pleaded as never before applied to a domestic company, and alleges retaliation, denial of due process and unauthorized sanctions.",
-   "c": "On Aug 27, 2026 Judge Rita F. Lin granted summary judgment largely for Anthropic. The government filed a notice of appeal to the Ninth Circuit on Oct 26, 2026."
-  },
-  "key_facts": {
-   "court": "N.D. Cal.",
-   "judge": "Rita F. Lin",
-   "plaintiff": "Anthropic PBC",
-   "defendants": "U.S. Department of War et al.",
-   "lawyers": "WilmerHale"
-  },
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-26T12:00:00Z",
-   "reviewer": "manual update 26 Nov 2026",
-   "basis_sha256": "f0eadef7f107ce28365c20eec3d8692876cc5a84b224269840dcadf523ea6b57"
+   "method": "agent",
+   "checked_at": "2027-01-01T04:06:13Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "c3f74d7da0b09306973f513f09e0bbecfcc705f558c3ddca68b7b73cfc21f602"
   },
   "claims": [
    {
@@ -10552,7 +10538,18 @@
     "source_url": "https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv01996/465515/1"
    }
   ],
-  "display_name": "Anthropic v. Department of War: the supply-chain-risk designation"
+  "summary_line": "Anthropic challenges the federal government's \"supply chain risk\" designation and related measures against it, alleging they were unlawful and retaliatory.",
+  "thirty_seconds": {
+   "a": "Anthropic PBC sued the Department of War and many other federal agencies and named officials.",
+   "b": "It challenges a \"supply chain risk\" designation under § 3252, claiming First Amendment retaliation, due process violations and APA violations.",
+   "c": "On Aug 27, 2026 Judge Rita F. Lin granted summary judgment largely for Anthropic. On Oct 26, 2026 the government filed a new notice of appeal to the Ninth Circuit."
+  },
+  "key_facts": {
+   "court": "N.D. Cal.",
+   "judge": "Rita F. Lin",
+   "plaintiff": "Anthropic PBC",
+   "lawyers": "WilmerHale"
+  }
  },
  {
   "id": 69,
