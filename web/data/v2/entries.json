@@ -6496,8 +6496,8 @@
   "title": "S. 5576 — Artificial Intelligence Risk Management and Security Act of 2026",
   "short_name": "S. 5576 Warner–Schatz–Kim AI Risk Management and Security Act",
   "sponsor_text": "Sen. Mark Warner (D-VA), Sen. Brian Schatz (D-HI), Sen. Andy Kim (D-NJ)",
-  "mechanism": "Would set up an Artificial Intelligence Safety Board within Commerce, within 30 days of enactment, drawing on NIST, CISA, the NSA, the Treasury and independent technical experts. The Board would assess risks and set technical safety and security standards, proposing them within 90 days of being set up. Frontier model developers would have to give the Board access at least 45 days before public release, including model weights, configuration files, runtimes and software libraries. They would also have to publish Model Safety Plans naming a responsible corporate officer, and report incidents within 30 days, or within 72 hours for an imminent threat to national security, critical infrastructure or public safety. The bill would also create a national AI incident database, the Secretary may seek to use secure computing environments from NSA and Energy Department resources, and documentation standards for autonomous AI agents. Civil penalties would be up to $250,000 per violation of the duties in Section 3(c), each day a separate violation. It follows Sen. Warner's earlier S. 5061 (NSA pre-release testing) with a broader board and standards system. This summary was first written from the sponsors' text released before introduction; the introduced text (Sept 29, 2026) is on Congress.gov.",
-  "thresholds": "Capability-based, no compute figure: \"frontier artificial intelligence model\" = a model \"that exhibits or could be modified to exhibit high levels of performance at tasks that pose a serious risk to national security, national economic security, or public health or safety\"",
+  "mechanism": "Would set up an Artificial Intelligence Safety Board within Commerce, within 30 days of enactment, drawing on NIST, CISA, the NSA, the Treasury and independent technical experts. The Board would assess risks and set technical safety and security standards, proposing them within 90 days of being set up. Frontier model developers would have to give the Board access at least 45 days before public release, including model weights, configuration files, runtimes and software libraries. They would also have to publish Model Safety Plans naming a responsible corporate officer, and report incidents within 30 days, or within 72 hours for an imminent threat to national security, critical infrastructure or public safety. The bill would also create a national AI incident database, the Secretary may seek to use secure computing environments from NSA and Energy Department resources, and documentation standards for autonomous AI agents. Civil penalties would be up to $250,000 per violation of the duties in Section 3(c), each day a separate violation. It follows Sen. Warner's earlier S. 5061 (NSA pre-release testing) with a broader board and standards system. This summary was first written from the sponsors' text released before introduction; the introduced text (Sept 29, 2026) is on Congress.gov. Each developer shall comply with each standard the Secretary adopts; the Secretary enforces compliance, and the Attorney General may sue to enjoin violations.",
+  "thresholds": "Capability-based, no compute figure: \"frontier artificial intelligence model\" = an artificial intelligence model, or system combining multiple artificial intelligence models, \"that exhibits or could be modified to exhibit high levels of performance at tasks that pose a serious risk to national security, national economic security, or public health or safety\"",
   "penalties": null,
   "status_text": "The sponsors announced the bill and spoke about it on the Senate floor Sept 24, 2026. It was introduced as S. 5576 on Sept 29, 2026, read twice and referred to the Senate Commerce, Science, and Transportation Committee. No further action recorded. News reports (The Hill and others) say Sen. Ted Cruz objected on Sept 29, 2026 to a unanimous-consent request to pass the bill; the objection is not listed in the Congress.gov actions.",
   "signed_text": null,
@@ -6576,12 +6576,12 @@
   "origin": "mixed",
   "verification": {
    "method": "agent",
-   "checked_at": "2026-11-15T00:05:45Z",
-   "run_id": "update-20261115-0005",
+   "checked_at": "2027-01-02T00:06:10Z",
+   "run_id": "update-20270102-0006",
    "rounds": 1
   },
-  "last_checked": "2026-11-15",
-  "last_changed": "2026-11-15",
+  "last_checked": "2027-01-02",
+  "last_changed": "2027-01-02",
   "legacy": {
    "permalink": "https://usfrontierlaw.com/#rec-s-5576-artificial-intelligence-risk-management-and-security-act-of-202",
    "section_name": "Federal frontier-AI bills introduced (none enacted)"
@@ -6681,30 +6681,35 @@
   },
   "page_verification": {
    "method": "agent",
-   "checked_at": "2026-11-15T00:05:45Z",
+   "checked_at": "2027-01-02T00:06:10Z",
    "reviewer": "claude-opus-5-5",
-   "basis_sha256": "a0a4e6e4a94d6092ff55854d7089b83aa8a3079d117487df31a9d112dcc49c1f"
+   "basis_sha256": "39a6dd8e23c6f3fe69cf7a99b1130a1ee075efbabd335414a4dce935775b5f92"
   },
   "evidence": [
    {
     "field": "mechanism",
-    "quote": "the Secretary may--",
+    "quote": "Each developer shall comply with each standard adopted under subsection (b)(2)",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text"
    },
    {
     "field": "mechanism",
-    "quote": "seek to utilize secure computing environments, on a",
+    "quote": "The Secretary shall enforce compliance with this section.",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text"
+   },
+   {
+    "field": "mechanism",
+    "quote": "The Attorney General may, at the request of the Secretary, bring a civil action",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text"
+   },
+   {
+    "field": "thresholds",
+    "quote": "an artificial intelligence model, or system combining multiple artificial intelligence models, that exhibits or could be modified to exhibit high levels of performance",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text"
    }
   ],
-  "summary_line": "Would set up an AI Safety Board at Commerce to set safety standards and require frontier AI developers to give it pre-release access, publish safety plans and report incidents.",
+  "summary_line": "Would create an AI Safety Board within Commerce to set safety standards and require frontier AI developers to give pre-release access, publish safety plans and report incidents.",
   "key_facts": {
-   "enforced_by": "Commerce Secretary, Attorney General"
-  },
-  "thirty_seconds": {
-   "a": "Frontier model developers, meaning models that exhibit or could be modified to exhibit high levels of performance at tasks posing serious risk to national security, economic security, or public health or safety.",
-   "b": "They would have to give the Board access at least 45 days before release, publish Model Safety Plans, and report incidents within 30 days, or 72 hours for an imminent threat.",
-   "c": "Violating the duties in Section 3(c) would carry a civil penalty of up to $250,000 per violation, with each day a separate violation."
+   "enforced_by": "Secretary, Attorney General"
   }
  },
  {
@@ -12753,7 +12758,7 @@
   "title": "S. 5601 — Insider Threat Reporting and Security Guidance Act of 2026",
   "short_name": "S. 5601 Insider Threat Reporting Act",
   "sponsor_text": "Sen. Jim Banks (R-IN), sponsor; Sen. Kirsten Gillibrand (D-NY), original cosponsor",
-  "mechanism": "Applies only to Department of Defense contractors. Within 180 days, DoD would issue regulations requiring large AI contractors to report their personnel vetting, insider-threat, access-control and model-weight theft protections with every bid, and to re-certify every 90 days. They would have to notify DoD within 72 hours of any acute national security risk (model-weight theft, exfiltration, poisoning, or \"materially concerning model behavior\" such as cyber-offense uplift, deception or unauthorized autonomous action), and DoD would tell the Armed Services committees within 7 days. DoD would forward incident notices to, among others, the NSA's Artificial Intelligence Security Center. The bill also calls for voluntary insider-threat guidance for these contractors.",
+  "mechanism": "Applies only to Department of Defense contractors. Within 180 days, DoD would issue regulations requiring large AI contractors to report their personnel vetting, insider-threat, access-control and model-weight theft protections with every bid, and to re-certify every 90 days. They would have to notify DoD within 72 hours of any acute national security risk (model-weight theft, exfiltration, poisoning, or \"materially concerning model behavior\" such as cyber-offense uplift, deception or unauthorized autonomous action), and DoD would tell the Armed Services committees within 7 days. DoD would forward incident notices to, among others, the NSA's Artificial Intelligence Security Center. The bill also calls for voluntary insider-threat guidance for these contractors. DoD would report to the congressional defense committees within 1 year on implementation.",
   "thresholds": "DoD AI contracts worth at least $100,000,000, and at least $1,000,000,000 in AI R&D over the prior 3 years (with affiliates), or use of a model from a developer that meets that spending test",
   "penalties": null,
   "status_text": "Status: Introduced Sept 29, 2026; read twice and referred to Senate Armed Services; no further action",
@@ -12783,6 +12788,11 @@
     "label": "Bill text and status — Congress.gov",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601",
     "kind": "primary"
+   },
+   {
+    "label": "Bill text (official)",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601/text",
+    "kind": "primary"
    }
   ],
   "source_label": "Bill text and status — Congress.gov",
@@ -12797,41 +12807,6 @@
   },
   "evidence": [
    {
-    "field": "mechanism",
-    "quote": "issue regulations establishing reporting requirements for covered artificial intelligence contractors",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "as part of any offer, proposal, bid, or other response to a solicitation for a contract",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "Not less frequently than once every 90 days",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "not later than 72 hours after becoming aware of any information, incident, or development that presents an acute national security risk",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "any materially concerning model behavior, including materially increased capability for a cyber offense, evasion of safeguards, deceptive behavior, unauthorized autonomous action",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "not later than 7 days after the date on which the notification was received",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
-    "field": "mechanism",
-    "quote": "shall issue voluntary guidance for covered artificial intelligence contractors to reduce insider threat",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
-   },
-   {
     "field": "thresholds",
     "quote": "with a total value of not less than $100,000,000, with the Department of Defense",
     "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
@@ -12843,28 +12818,30 @@
    },
    {
     "field": "mechanism",
-    "quote": "the Artificial Intelligence Security Center of the National Security Agency",
-    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601"
+    "quote": "Not later than 1 year after the date of the enactment of this Act, the Secretary of Defense shall submit to the congressional defense committees an unclassified",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5601/text"
    }
   ],
-  "origin": "authored",
+  "origin": "mixed",
   "verification": {
-   "method": "session",
-   "checked_at": "2026-10-26T12:00:00Z"
+   "method": "agent",
+   "checked_at": "2027-01-02T00:06:10Z",
+   "run_id": "update-20270102-0006",
+   "rounds": 1
   },
-  "last_checked": "2026-10-31",
-  "last_changed": "2026-10-31",
-  "summary_line": "Would require large AI contractors with Department of Defense contracts to report insider-threat protections and notify DoD within 72 hours of acute national security risks.",
-  "thirty_seconds": {
-   "a": "Large AI contractors with DoD AI contracts worth at least $100,000,000 and at least $1,000,000,000 in AI R&D over the prior 3 years (with affiliates), or those using a model from a developer meeting that spending test.",
-   "b": "If enacted, DoD regulations issued within 180 days would require these contractors to report vetting, insider-threat, access-control and model-weight protections with every bid, re-certify every 90 days, and give 72-hour notice of acute risks.",
-   "c": "No fines are stated. Pending in Senate Armed Services since Sept 29, 2026."
-  },
+  "last_checked": "2027-01-02",
+  "last_changed": "2027-01-02",
   "page_verification": {
-   "method": "session",
-   "checked_at": "2026-11-12T12:00:00Z",
-   "reviewer": "site review 12 Nov 2026",
-   "basis_sha256": "a12a2f639e764d2b4265d9f23784157dd9db10c533ca71a94033e05e46d9f3df"
+   "method": "agent",
+   "checked_at": "2027-01-02T00:06:10Z",
+   "reviewer": "claude-opus-5-5",
+   "basis_sha256": "c6375d41b420f9faac12fc993e24a0f4391ed215cb1c604ea0b7e09fc0c9ea6e"
+  },
+  "summary_line": "Would require large AI contractors of the Department of Defense to report insider-threat and model-weight security with bids and to notify DoD within 72 hours of acute national security risks.",
+  "thirty_seconds": {
+   "a": "Department of Defense contractors with DoD AI contracts worth at least $100,000,000 and at least $1,000,000,000 in AI R&D over the prior 3 years (with affiliates), or that use a model from such a developer.",
+   "b": "Report vetting, insider-threat, access-control and model-weight theft protections with every bid, re-certify every 90 days, and notify DoD within 72 hours of any acute national security risk.",
+   "c": ""
   }
  },
  {
